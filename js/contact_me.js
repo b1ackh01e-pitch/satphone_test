@@ -50,7 +50,7 @@ $(function() {
                     $('#success').html("<div class='alert alert-danger'>");
                     $('#success > .alert-danger').html("<button type='button' class='close' data-dismiss='alert' aria-hidden='true'>&times;")
                         .append("</button>");
-                    $('#success > .alert-danger').append("<strong>Извините, " + firstName + " похоже почтовый сервер не отвечает...</strong> Но вы можете нам написать прямо на <a href='mailto:info@satphone.com.ua>info@satphone.com.ua</a> ? Извините за временное неудобство!");
+                    $('#success > .alert-danger').append("<strong>Извините, " + firstName + " похоже почтовый сервер не отвечает...</strong> Но вы можете нам написать прямо на info@satphone.com.ua Извините за временное неудобство!");
                     $('#success > .alert-danger').append('</div>');
                     //clear all fields
                     $('#contactForm').trigger("reset");
