@@ -47,5 +47,5 @@ $msg =
 
 smail("a.bub@me.com", "Заказ товара SATPHONE", $msg);
 
-header("Location: done.html");
+header("Location: done.php");
 exit;
