@@ -98,24 +98,24 @@
         <div class="row">
             <div class="col-md-8">
                 <h3>Обратная связь</h3>
-                <form method="post" action="bin/contact_me.php" novalidate>
+                <form method="post" action="zakaz.php" novalidate>
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Имя:</label>
-                            <input type="text" class="form-control" name="name" required data-validation-required-message="Ваше имя">
+                            <input type="text" class="form-control" name="u_name" required data-validation-required-message="Ваше имя">
                             <p class="help-block"></p>
                         </div>
                     </div>
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Номер телефона:</label>
-                            <input type="tel" class="form-control" name="phone" required data-validation-required-message="Ваш номер телефона">
+                            <input type="tel" class="form-control" name="u_tel" required data-validation-required-message="Ваш номер телефона">
                         </div>
                     </div>
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Email:</label>
-                            <input type="email" class="form-control" name="email" required data-validation-required-message="Ваш контактный Email">
+                            <input type="email" class="form-control" name="u_mail" required data-validation-required-message="Ваш контактный Email">
                         </div>
                     </div>
                     <div class="control-group form-group">
