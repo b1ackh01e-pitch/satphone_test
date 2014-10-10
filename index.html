@@ -13,8 +13,8 @@
     <LINK REL="SHORTCUT ICON" href="favicon.ico">
 
     <!-- Bootstrap Core CSS -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/style.css" rel="stylesheet">
+    <link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
 
     <!-- Custom CSS -->
     <link href="css/modern-business.css" rel="stylesheet">
@@ -32,7 +32,7 @@
 </head>
 
 <body>
-<?php include ("include/header.htm"); ?>
+<?php echo file_get_contents('include/header.htm') ?>
     <!-- Header Carousel -->
     <header id="myCarousel" class="carousel slide">
         <!-- Indicators -->
