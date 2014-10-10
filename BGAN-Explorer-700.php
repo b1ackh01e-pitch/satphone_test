@@ -43,7 +43,7 @@
 				Cпутниковый терминал BGAN Explorer 700
                 </h3>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Cпутниковый терминал BGAN Explorer 700</li>
                 </ol>
