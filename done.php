@@ -44,7 +44,7 @@
 				<h3>Благодарим за обращение! Ваш заказ принят в обработку! В ближайшее время с Вами свяжется наш специалист для обсуждения деталей заказа. </h3>
 				<br>
 				<br>
-				<p align="center"><a href="index.html"><button type="button" class="btn btn-success"><b>На главную</b></button></a></p>
+				<p align="center"><a href="/"><button type="button" class="btn btn-success"><b>На главную</b></button></a></p>
 			</div>
 			
 		</div>
