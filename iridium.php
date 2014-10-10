@@ -42,7 +42,7 @@
                     <small>Оператор</small>
                 </h1>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Iridium</li>
                 </ol>
