@@ -42,7 +42,7 @@
 				Морской WiFi спутниковый Терминал Iridium Aurora
                 </h3>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Морской WiFi спутниковый Терминал Iridium Aurora</li>
                 </ol>
