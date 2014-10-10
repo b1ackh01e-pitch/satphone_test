@@ -43,7 +43,7 @@
 				Спутниковая накладка Thuraya SatSleeve
                 </h3>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Спутниковая накладка Thuraya SatSleeve</li>
                 </ol>
