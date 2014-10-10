@@ -32,7 +32,7 @@
 </head>
 
 <body>
-<?php echo file_get_contents('/include/header.html') ?>
+<?php echo file_get_contents('include/header.html') ?>
     <!-- Header Carousel -->
     <header id="myCarousel" class="carousel slide">
         <!-- Indicators -->
