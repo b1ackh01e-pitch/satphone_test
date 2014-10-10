@@ -206,7 +206,7 @@
                     <p>Если Вы не нашли ничего подходящего под Ваш запрос, или не нашли то, что искали — оставьте заявку, мы свяжимся с Вами и найдем решение.</p>
                 </div>
                 <div class="col-md-4">
-                    <a class="btn btn-lg btn-default btn-block" href="contact.html#sos">Оставить заявку</a>
+                    <a class="btn btn-lg btn-default btn-block" href="contact.php#sos">Оставить заявку</a>
                 </div>
             </div>
         </div>
