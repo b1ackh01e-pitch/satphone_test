@@ -30,7 +30,7 @@
 </head>
 
 <body>
-   <?php include ("/"); ?>
+   <?php include ("include/header.htm"); ?>
 
     <!-- Page Content -->
     <div class="container">
