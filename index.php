@@ -94,7 +94,7 @@
                     </div>
                     <div class="panel-body">
                         <p>Мы поможем Вам подобрать наиболее подходящий вариант спутникового телефона под Ваши нужды и бюджет. Расскажем о нюансах каждого аппарата, предоставим поддержку 24/7 и доставим по всей Украине.</p>
-                        <div style="text-align:center"><a href="phone.html" class="btn btn-primary">Подробнее</a></div>
+                        <div style="text-align:center"><a href="phone.php" class="btn btn-primary">Подробнее</a></div>
                     </div>
                 </div>
             </div>
@@ -105,7 +105,7 @@
                     </div>
                     <div class="panel-body">
                         <p>Подберем оборудование для любых целей — работы на воде, на земле, над землей и под водой. При необходимости поможем с установкой и обслуживанием оборудования. Постоянная профессиональная поддержка.</p>
-                         <div style="text-align:center"><a href="wae.html" class="btn btn-primary">Подробнее</a></div>
+                         <div style="text-align:center"><a href="wae.php" class="btn btn-primary">Подробнее</a></div>
                     </div>
                 </div>
             </div>
@@ -116,7 +116,7 @@
                     </div>
                     <div class="panel-body">
                         <p>У нас Вы можете купить или пополнить карту таких операторов: Iridium, Thuarya, Inmarsat, Globalstar. <br /> Для постоянных клиентов возможность кредита и скидки.</p>
-                         <div style="text-align:center"><a href="simandbalans.html" class="btn btn-primary">Подробнее</a></div>
+                         <div style="text-align:center"><a href="simandbalans.php" class="btn btn-primary">Подробнее</a></div>
                     </div>
                 </div>
             </div>
@@ -129,19 +129,19 @@
             </div>
             <div class="col-md-4 col-sm-6">
             	<h4 class="text-center"> Спутниковая накладка Thuraya SatSleeve </h4>
-                <a href="Satsleeve.html">
+                <a href="Satsleeve.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya-SatSleeve.jpg" alt="Thuraya-SatSleeve">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6" >
             <h4 class="text-center"> Спутниковый телефон Iridium 9575 Extreme </h4>
-                <a href="Iridium-9575-Extreme.html">
+                <a href="Iridium-9575-Extreme.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extreme.jpg" alt="Iridium 9575 Extreme">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6">
                 <h4 class="text-center"> Спутниковый телефон Inmarsat IsatPhone2 </h4>
-                <a href="IsatPhone2.html">
+                <a href="IsatPhone2.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/isatphone2.jpg" alt="IsatPhone2">
                 </a>
             </div>
@@ -150,19 +150,19 @@
         	<div class="row"> 
             <div class="col-md-4 col-sm-6">
             <h4 class="text-center"> Спутниковый телефон Thuraya XT </h4>
-                <a href="Thuraya-XT.html">
+                <a href="Thuraya-XT.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya XT.png" alt="Thuraya XT">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6">
             <h4 class="text-center"> Спутниковый модем Thuraya IP </h4>
-                <a href="Thuraya-IP.html">
+                <a href="Thuraya-IP.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/ThurayaIp.jpg" alt="Thuraya IP">
                 </a>
             </div>
              <div class="col-md-4 col-sm-6">
             <h4 class="text-center"> Спутниковый терминал Iridium Pilot </h4>
-                <a href="Iridium-Pilot.html">
+                <a href="Iridium-Pilot.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/iridiumpilot.jpg" alt="Iridium Pilot">
                 </a>
             </div>
@@ -189,7 +189,7 @@
                 </ul>
                 <br />
                 <br />
-                <p style="text-align:center"><a href="GSP-1700.html" class="btn btn-primary btn-lg">Подробнее</a></p>
+                <p style="text-align:center"><a href="GSP-1700.php" class="btn btn-primary btn-lg">Подробнее</a></p>
             </div>
             <div class="col-md-4" style="margin-left:100px">
                 <img class="img-responsive" src="img/gs1.jpg" alt="">
