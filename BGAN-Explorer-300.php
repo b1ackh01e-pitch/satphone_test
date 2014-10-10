@@ -30,7 +30,7 @@
 </head>
 
 <body>
-   <?php echo file_get_contents('include/header.html') ?>
+   <?php echo file_get_contents('include/header.htm') ?>
 
     <!-- Page Content -->
     <div class="container">
