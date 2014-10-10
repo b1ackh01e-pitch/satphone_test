@@ -43,7 +43,7 @@
                     <small>с нами</small>
                 </h1>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Контакты</li>
                 </ol>
@@ -69,7 +69,7 @@
                     ул. Владимирская 83
                 </p>
                 <p><i class="fa fa-phone"></i> 
-                    <abbr title="Phone"></abbr>: (097) 392-2619</p>
+                    <abbr title="Phone"></abbr>: (066) 956-41-47</p>
                 <p><i class="fa fa-envelope-o"></i> 
                     <abbr title="Email"></abbr>: <a href="mailto:name@example.com">info@satphone.com.ua</a>
                 </p>
@@ -82,7 +82,7 @@
                     ул. Канатная 57-А
                 </p>
                 <p><i class="fa fa-phone"></i> 
-                    <abbr title="Phone"></abbr>: (093) 409-1003</p>
+                    <abbr title="Phone"></abbr>: (093) 409-09-64</p>
                 <p><i class="fa fa-envelope-o"></i> 
                     <abbr title="Email"></abbr>: <a href="mailto:name@example.com">info@satphone.com.ua</a>
                 </p>
