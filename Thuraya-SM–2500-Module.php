@@ -41,7 +41,7 @@
 				Модем Thuraya SM – 2500 Module
                 </h3>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Спутниковый модем Thuraya IP</li>
                 </ol>
