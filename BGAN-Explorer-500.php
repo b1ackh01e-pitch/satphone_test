@@ -30,7 +30,7 @@
 </head>
 
 <body>
-   <?php echo file_get_contents('include/header.html') ?>
+   <?php echo file_get_contents('include/header.htm') ?>
     <!-- Page Content -->
     <div class="container">
 
@@ -41,7 +41,7 @@
 				Cпутниковый терминал BGAN Explorer 500
                 </h3>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Cпутниковый терминал BGAN Explorer 500</li>
                 </ol>
