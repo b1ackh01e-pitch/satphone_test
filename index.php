@@ -214,7 +214,7 @@
         
         <!-- Footer -->
         <footer>
-        <?php include ("include/footer.htm"); ?>
+        <?php echo file_get_contents('/include/footer.htm') ?>
         </footer>
 
     </div>
