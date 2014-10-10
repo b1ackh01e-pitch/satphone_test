@@ -42,7 +42,7 @@
 				Спутниковый терминал Iridium Go
                 </h3>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Спутниковый терминал Iridium Go</li>
                 </ol>
