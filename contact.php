@@ -126,7 +126,7 @@
                     </div>
                     <div id="success"></div>
                     <!-- For success/fail messages -->
-                    <button type="submit" class="btn btn-primary">Отправить</button>
+                    <button type="submit" class="btn btn-primary" method="post" action="bin/contact_me.php">Отправить</button>
                 </form>
             </div>
 
