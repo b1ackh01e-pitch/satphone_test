@@ -43,7 +43,7 @@
                     <small>и пополнения</small>
                 </h1>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Сим карты и пополнения</li>
                 </ol>
@@ -58,20 +58,20 @@
                     <img class="img-responsive img-rounded" src="img/sim.jpg" alt="">
                 </a>
                 <h3 align="center"> Купить сим-карту:<br>
-                	 <a href="iridium.html">Iridium</a> <br>
-                	 <a href="inmarsat.html">Inmarsat</a> <br>
-                	 <a href="thuraya.html">Thuraya</a> <br>
-                	 <a href="globalstar.html">Globalstar</a>
+                	 <a href="iridium.php">Iridium</a> <br>
+                	 <a href="inmarsat.php">Inmarsat</a> <br>
+                	 <a href="thuraya.php">Thuraya</a> <br>
+                	 <a href="globalstar.php">Globalstar</a>
                 
                 </h3>
                 
             </div>
             <div class="col-md-6 img-portfolio">
-                <a href="balans.html">
+                <a href="balans.php">
                     <img class="img-responsive img-rounded" src="img/balans.jpg" alt="">
                 </a>
                 <h3 align="center">
-                    <a href="balans.html">Пополнить сим-карту</a>
+                    <a href="balans.php">Пополнить сим-карту</a>
                 </h3>
             
             </div>
