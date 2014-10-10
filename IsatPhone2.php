@@ -41,7 +41,7 @@
 				Спутниковый телефон IsatPhone 2
                 </h3>
                 <ol class="breadcrumb">
-                    <li><a href="index.html">Главная</a>
+                    <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Спутниковый телефон IsatPhone2</li>
                 </ol>
