@@ -124,7 +124,7 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="Thuraya-XT.html">
+            <a href="Thuraya-XT.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya XT/prev.png" alt="">
                     <div class="caption">
