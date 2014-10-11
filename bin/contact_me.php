@@ -1,46 +1,26 @@
 <?php
-error_reporting(0);
-
-if(count($_POST) == 0) {
-	header("Location: /");
-	exit;
-}
-
-include("include/class.phpmailer.php");
-include("include/class.smtp.php");
-
-function smail($to, $subject, $message, $from_name = "Обратная связь Satphone") {
-	 $from_name = iconv("UTF-8", "windows-1251",  $from_name);
-	 $subject = iconv("UTF-8", "windows-1251",  $subject);
-	 $message = iconv("UTF-8", "windows-1251",  $message);
-
-	$mail             = new PHPMailer();
-	$mail->IsSMTP();
-	$mail->SMTPAuth   = true;
-	$mail->Host       = "ssl://smtp.gmail.com";
-	$mail->Port       = 465;
-	$mail->Username   = "phonebub@gmail.com";
-	$mail->Password   = "leshaya90";
-	//$mail->From       = $from_addr;
-	$mail->FromName   = $from_name;
-	$mail->Subject    = $subject;
-	$mail->Body       = $message;
-	$mail->CharSet    = 'windows-1251';
-	$mail->AddAddress($to);
-
-	return $mail->Send();
-}
-
-
-$msg =
-	'Имя: ' . $_POST['name'] . "\r\n" .
-	'Телефон: ' . $_POST['phone'] . "\r\n" .
-	'Почта: ' . $_POST['email'] . "\r\n\r\n" .
-	"------------------------------" . "\r\n" .
-	'Сообщение: ' . $_POST['message'];
-
-
-smail("a.bub@me.com", "Обратная связь SATPHONE", $msg);
-
-header("Location: done.php");
-exit;
+// check if fields passed are empty
+if(empty($_POST['name'])  		||
+   empty($_POST['phone']) 		||
+   empty($_POST['email']) 		||
+   empty($_POST['message'])	||
+   !filter_var($_POST['email'],FILTER_VALIDATE_EMAIL))
+   {
+	echo "Заполнены не все поля!";
+	return false;
+   }
+	
+$name = $_POST['name'];
+$phone = $_POST['phone'];
+$email_address = $_POST['email'];
+$message = $_POST['message'];
+	
+// create email body and send it	
+$to = 'a.bub@me.com'; // PUT YOUR EMAIL ADDRESS HERE
+$email_subject = "Satphone обратная связь от:  $name"; // EDIT THE EMAIL SUBJECT LINE HERE
+$email_body = "Сообщение отправлено через форму обратной связи.\n\n"."Детали:\n\nName: $name\n\nPhone: $phone\n\nEmail: $email_address\n\nMessage:\n$message";
+$headers = "From: noreply@satphone.com.ua\n";
+$headers .= "Reply-To: $email_address";	
+mail($to,$email_subject,$email_body,$headers);
+return true;			
+?>
