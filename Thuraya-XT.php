@@ -93,7 +93,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup>$</sup>1290<sup>00</sup></span>
-                        <span class="period"><strong></strong></span>
+                        <span class="period"><strong>Нашли дешевле?</strong><small>Покажите где и получите дешевле найденного!</small></span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>
@@ -112,7 +112,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup>$</sup>1250<sup>00</sup></span>
-                        <span class="period"><strong></strong></span>
+                        <span class="period"><strong>Нашли дешевле?</strong><small>Покажите где и получите дешевле найденного!</small></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
@@ -133,7 +133,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup>$</sup>1200<sup>00</sup></span>
-                        <span class="period"><strong></strong></span>
+                        <span class="period"><strong>Нашли дешевле?</strong><small>Покажите где и получите дешевле найденного!</small></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
