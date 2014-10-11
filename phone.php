@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-   <title>Спутниковая связь, спутниковые телефоны Thuraya, Inmarsat, Iridium</title>
+   <title>Спутниковая связь, спутниковые телефоны Thuraya, Inmarsat, Iridium, Globalstar</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -53,6 +53,7 @@
         <!-- Intro Content -->
         <div class="row">
             <div class="col-md-6">
+                <br>
                 <br>
                 <img class="img-responsive" src="img/stphone.jpg" alt="Спутниковый телефон">
             </div>
