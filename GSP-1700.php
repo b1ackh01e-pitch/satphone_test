@@ -92,7 +92,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup> 925<sup>00</sup></span>
+                        <span class="price"><sup>$</sup> 900<sup>00</sup></span>
                         <span class="period"><small>Нашли дешевле?</small> <strong>Покажите где и получите дешевле найденного!</strong></span>
                     </div>
                     <ul class="list-group">
@@ -111,7 +111,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup> 900<sup>00</sup></span>
+                        <span class="price"><sup>$</sup> 850<sup>00</sup></span>
                         <span class="period"><small>Нашли дешевле?</small> <strong>Покажите где и получите дешевле найденного!</strong></span>
                     </div>
                     <ul class="list-group">
@@ -132,7 +132,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup> 850<sup>00</sup></span>
+                        <span class="price"><sup>$</sup> 800<sup>00</sup></span>
                         <span class="period"><small>Нашли дешевле?</small> <strong>Покажите где и получите дешевле найденного!</strong></span>
                     </div>
                     <ul class="list-group">
