@@ -56,7 +56,9 @@
             
             
            </div> 
-
+         </div>  
+        </div>
+       </div> 
         <!-- Footer -->
         <footer>
       <?php include ("include/footer.htm"); ?>
