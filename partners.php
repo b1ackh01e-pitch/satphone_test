@@ -50,7 +50,7 @@
             </div>
               
             <div class="col-md-4 text-center">
-            
+            <a href='http://audi-driver.ru/audi8' title='Audi A8 фото. ТО для ауди. Обои для Audi.'><img src='http://audi-driver.ru/audi-driver88x31.gif' alt='Audi A8 фото. ТО для ауди. Обои для Audi.' border='0'></a>
             </div>
             <div class="col-md-4 text-center">
             
