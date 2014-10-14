@@ -6,6 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="msvalidate.01" content="346EDE379B6DBC08498E0B04EDFB76F1" />
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
     <meta name="description" content="Лучшие цены на спутниковые телефоны Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны Iridium 9555, Iridium 9575 Extreme, Thuraya XT, IsatPhone 2, Satsleeve, Globalstar">
