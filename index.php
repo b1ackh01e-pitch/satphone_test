@@ -131,19 +131,19 @@
             <div class="col-md-4 col-sm-6">
             	<h4 class="text-center"> Спутниковая накладка Thuraya SatSleeve </h4>
                 <a href="Satsleeve.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya-SatSleeve.jpg" alt="Thuraya-SatSleeve">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya-SatSleeve.jpg" alt="Спутниковая накладка Thuraya-SatSleeve">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6" >
             <h4 class="text-center"> Спутниковый телефон Iridium 9575 Extreme </h4>
                 <a href="Iridium-9575-Extreme.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extreme.jpg" alt="Iridium 9575 Extreme">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extreme.jpg" alt="Спутниковый телефон Iridium 9575 Extreme">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6">
                 <h4 class="text-center"> Спутниковый телефон Inmarsat IsatPhone2 </h4>
                 <a href="IsatPhone2.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/isatphone2.jpg" alt="IsatPhone2">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/isatphone2.jpg" alt="Спутниковый телефон IsatPhone2">
                 </a>
             </div>
         </div>
@@ -152,19 +152,19 @@
             <div class="col-md-4 col-sm-6">
             <h4 class="text-center"> Спутниковый телефон Thuraya XT </h4>
                 <a href="Thuraya-XT.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya XT.png" alt="Thuraya XT">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya XT.png" alt="Спутниковый телефон Thuraya XT">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6">
             <h4 class="text-center"> Спутниковый модем Thuraya IP </h4>
                 <a href="Thuraya-IP.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/ThurayaIp.jpg" alt="Thuraya IP">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/ThurayaIp.jpg" alt="Спутниковый модем Thuraya IP">
                 </a>
             </div>
              <div class="col-md-4 col-sm-6">
             <h4 class="text-center"> Спутниковый терминал Iridium Pilot </h4>
                 <a href="Iridium-Pilot.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/iridiumpilot.jpg" alt="Iridium Pilot">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/iridiumpilot.jpg" alt="Спутниковый терминал Iridium Pilot">
                 </a>
             </div>
         </div>
