@@ -10,7 +10,7 @@
     <meta name="description" content="Лучшие цены на спутниковые телефоны Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны Iridium 9555, Iridium 9575 Extreme, Thuraya XT, IsatPhone 2, Satsleeve, Globalstar">
     <meta name="keywords" content="спутниковый телефон, купить спутниковый телефон, спутниковый телефон цена, спутниковый телефон iridium, спутниковый телефон иридиум, спутниковый телефон 9555, спутниковый телефон iridium 9555, спутниковый телефон украина, телефон спутниковой связи, спутниковые телефоны тарифы, спутниковая связь телефон, спутниковый телефон thuraya, спутниковый телефон турайя, спутниковый мобильный телефон, продажа спутниковых телефонов, спутниковый интернет телефон, купить спутниковый телефон в украине, спутниковый телефон лучший, сотовый спутниковый телефон, сотовый спутниковый телефон, спутниковый телефон iridium 9575, спутниковый телефон thuraya xt, спутниковые телефоны глобалстар, телефон спутниковый extreme 9575 iridium, спутниковый телефон qualcomm, спутниковый телефон globalstar, спутниковый телефон киев, магазин спутниковых телефонов, iridium, thuraya, инмарсат, иридиум, иридиум 9555, thuraya xt, спутниковая связь, спутниковый интернет, Iridium">
 
-    <title>Спутниковая связь, спутниковые телефоны Thuraya, Inmarsat, Iridium, Globalstar</title>
+    <title>Спутниковые телефоны Thuraya, Inmarsat, Iridium, Globalstar по лучшим ценам в Украине.</title>
     <LINK REL="SHORTCUT ICON" href="favicon.ico">
 
     <!-- Bootstrap Core CSS -->
@@ -84,9 +84,9 @@
         <!-- Marketing Icons Section -->
         <div class="row">
             <div class="col-lg-12">
-                <h2 class="page-header">
-                Официальный диллер в Украине
-                </h2>
+                <h1 class="page-header">
+                Спутниковые телефоны и оборудование. Официальный диллер в Украине
+                </h1>
             </div>
             <div class="col-md-4">
                 <div class="panel panel-default">
