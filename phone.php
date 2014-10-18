@@ -86,7 +86,7 @@
             <div class="col-md-4 text-center">
             <a href="Iridium-9575-Extreme.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/9575 Extreme/prev.jpg" alt="">
+                    <img class="img-responsive" src="img/Iridium 9575 Extreme.jpg" alt="">
                     <div class="caption">
                         <h3><small>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
                     </div>
