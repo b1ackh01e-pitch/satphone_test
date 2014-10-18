@@ -46,7 +46,7 @@
                 <h2 class="page-header">Наши партнеры</h2>
             </div>
             <div class="col-md-4 text-center">
-            <a href="http://8500.ru/">каталог сайтов 8500.RU</a>
+            <a href="#">каталог сайтов 8500.RU</a>
             </div>
               
             <div class="col-md-4 text-center">
