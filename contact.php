@@ -64,6 +64,7 @@
             <!-- Contact Details Column -->
             <div class="col-md-4">
             	<br>
+                <br>
                 <h3>Наши офисы</h3>
                 <p>
                     Киев, ул. Владимирская 83
@@ -73,8 +74,8 @@
                 </p>
                 <p><i class="fa fa-phone"></i> 
                     <abbr title="Phone"></abbr>: (066) 956-41-47 <br>
-                                                 (093) 409-09-64
-                                                 (097) 392-26-19</p>
+                    <abbr title="Phone"></abbr>: (093) 409-09-64 <br>
+                    <abbr title="Phone"></abbr>: (097) 392-26-19 </p>
                 <p><i class="fa fa-envelope-o"></i> 
                     <abbr title="Email"></abbr>: <a href="mailto:name@example.com">info@satphone.com.ua</a>
                 </p>
