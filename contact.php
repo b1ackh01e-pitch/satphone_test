@@ -73,9 +73,9 @@
                     Одесса, ул. Канатная 57-А
                 </p>
                 <p><i class="fa fa-phone"></i> 
-                    <abbr title="Phone"></abbr>: (066) 956-41-47 <br>
-                    <abbr title="Phone"></abbr>: (093) 409-09-64 <br>
-                    <abbr title="Phone"></abbr>: (097) 392-26-19 </p>
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (066) 956-41-47 <br>
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (093) 409-09-64 <br>
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (097) 392-26-19 </p>
                 <p><i class="fa fa-envelope-o"></i> 
                     <abbr title="Email"></abbr>: <a href="mailto:name@example.com">info@satphone.com.ua</a>
                 </p>
