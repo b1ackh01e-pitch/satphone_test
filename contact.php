@@ -79,7 +79,7 @@
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (097) 392-26-19 
                 </p>
                 <p><i class="fa fa-envelope-o"></i> 
-                    <abbr title="Email"></abbr>: <a href="mailto:name@example.com">info@satphone.com.ua</a>
+                    <abbr title="Email"></abbr>: <a href="mailto:info@satphone.com.ua">info@satphone.com.ua</a>
                 </p>
                 <p><i class="fa fa-clock-o"></i> 
                     <abbr title="Hours"></abbr>: Работаем 24/7</p>
