@@ -197,7 +197,7 @@
                 <p>Спутниковый телефон IsatPhone Pro предназначен для работы в самой современной сети мобильной спутниковой связи, функционирующей на основе трех спутников четвертого поколения Инмарсат I4. Обеспечивается практически глобальное покрытие Земли – спутниковый телефон будет работать во всех странах мира.
                 <br>
                 <br>
-                <a href="https://www.youtube.com/watch?v=Gqe-6HF2vZc" target="_blank">Видео обзор Inmarsat IsatPhone 2</a> </p>
+                <a href="https://www.youtube.com/watch?v=Gqe-6HF2vZc" target="_blank">Видео обзор Inmarsat IsatPhone 2</a> </p> 
 
             </div>
             <div class="col-md-4">

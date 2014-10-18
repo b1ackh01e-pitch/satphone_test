@@ -198,7 +198,7 @@
                 <p>Высокий уровень сигнала обеспечивается особенностями данного телефона и посредством работы спутников Globalstar (Глобалстар).
                 <br>
                 <br>
-                <a href="https://www.youtube.com/watch?v=w35LuqNymPs" target="_blank">Видео обзор Globalstar GSP-1700</a></p>
+                <a href="https://www.youtube.com/watch?v=w35LuqNymPs" target="_blank">Видео обзор Globalstar GSP-1700</a></p> 
                 
             </div>
             <div class="col-md-4">
