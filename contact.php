@@ -55,7 +55,7 @@
         <div class="row">
             <!-- Map Column -->
                <div class="col-lg-12" align="center">
-            <h3>Доставка по всей Украине</h3>
+            <h3>Бесплатная доставка по всей Украине</h3>
         </div>
             <div class="col-md-8">
                 <!-- Embedded Google Map -->
