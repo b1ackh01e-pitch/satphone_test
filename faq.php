@@ -236,6 +236,7 @@
                             </div>
                         </div>
                     </div>
+                   </div> 
                     <!-- /.panel -->
                 </div>
                 <!-- /.panel-group -->
