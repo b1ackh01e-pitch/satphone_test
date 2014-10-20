@@ -55,7 +55,7 @@
         <div class="row">
             <!-- Map Column -->
                <div class="col-lg-12" align="center">
-            <h3>Доставка по всей Украине</h3>
+            <h3>Бесплатная доставка по всей Украине</h3>
         </div>
             <div class="col-md-8">
                 <!-- Embedded Google Map -->
@@ -64,30 +64,24 @@
             <!-- Contact Details Column -->
             <div class="col-md-4">
             	<br>
-                <h3>г. Киев</h3>
+                <br>
+                <br>
+                <h3>Наши офисы</h3>
                 <p>
-                    ул. Владимирская 83
+                    <b>Одесса</b>, ул. Канатная 57-А
                 </p>
-                <p><i class="fa fa-phone"></i> 
-                    <abbr title="Phone"></abbr>: (066) 956-41-47</p>
+                <p>
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (066) 956-41-47 <br>
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (093) 409-09-64 <br>
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (097) 392-26-19 
+                </p>
                 <p><i class="fa fa-envelope-o"></i> 
-                    <abbr title="Email"></abbr>: <a href="mailto:name@example.com">info@satphone.com.ua</a>
+                    <abbr title="Email"></abbr>: <a href="mailto:info@satphone.com.ua">info@satphone.com.ua</a>
                 </p>
                 <p><i class="fa fa-clock-o"></i> 
                     <abbr title="Hours"></abbr>: Работаем 24/7</p>
                     <br>
                     
-                    <h3>г. Одесса</h3>
-                <p>
-                    ул. Канатная 57-А
-                </p>
-                <p><i class="fa fa-phone"></i> 
-                    <abbr title="Phone"></abbr>: (093) 409-09-64</p>
-                <p><i class="fa fa-envelope-o"></i> 
-                    <abbr title="Email"></abbr>: <a href="mailto:name@example.com">info@satphone.com.ua</a>
-                </p>
-                <p><i class="fa fa-clock-o"></i> 
-                    <abbr title="Hours"></abbr>: Работаем 24/7</p>
             </div>
             </div>
         <!-- /.row -->

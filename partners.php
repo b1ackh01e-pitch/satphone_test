@@ -46,14 +46,14 @@
                 <h2 class="page-header">Наши партнеры</h2>
             </div>
             <div class="col-md-4 text-center">
-            <a href="http://8500.ru/">каталог сайтов 8500.RU</a>
+            <a href="#">каталог сайтов 8500.RU</a>
             </div>
               
             <div class="col-md-4 text-center">
-            <a href='http://audi-driver.ru/audi8' title='Audi A8 фото. ТО для ауди. Обои для Audi.'><img src='http://audi-driver.ru/audi-driver88x31.gif' alt='Audi A8 фото. ТО для ауди. Обои для Audi.' border='0'></a>
+            <a href='#' title='Audi A8 фото. ТО для ауди. Обои для Audi.'>Audi А8 фото</a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="http://webplus.info/index.php?page=47&add_top_url=145733">Каталог webplus.info</a>
+            <a href="#">Каталог webplus.info</a>
             
            </div> 
          </div>  
