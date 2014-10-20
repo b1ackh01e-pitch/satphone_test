@@ -179,19 +179,6 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseNine">Русифицированы ли спутниковые телефоны?</a>
-                            </h4>
-                        </div>
-                        <div id="collapseNine" class="panel-collapse collapse">
-                            <div class="panel-body">
-                            Это зависит от спутниковой сети и модели спутникового телефона. Под "русификацией" спутниковых телефонов понимается только наличие русского меню пользователя, русские буквы на клавиатуре всех спутниковых телефонов отсутствуют. Из наиболее распространенных спутниковых телефонов русское меню пользователя имеют следующие модели: Qualcomm GSP-1700 (сеть Globalstar), Iridium 9555, Iridium 9575, Inmarsat IsatPhone 2, Thuraya XT.
-                            </div>
-                        </div>
-                    </div>
-                    <!-- /.panel -->
-                    <div class="panel panel-default">
-                        <div class="panel-heading">
-                            <h4 class="panel-title">
                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseNine">Чем отличаются спутниковые телефоны геостационарных и низкоорбитальных сетей?</a>
                             </h4>
                         </div>
