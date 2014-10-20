@@ -166,19 +166,6 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSeven">У меня украли / Я потерял спутниковый телефон. Что мне делать?</a>
-                            </h4>
-                        </div>
-                        <div id="collapseSeven" class="panel-collapse collapse">
-                            <div class="panel-body">
-                            Немедленно сообщите нам об этом. Ваш спутниковый телефон и/или SIM-карта будут заблокированы.
-                            </div>
-                        </div>
-                    </div>
-                    <!-- /.panel -->
-                    <div class="panel panel-default">
-                        <div class="panel-heading">
-                            <h4 class="panel-title">
                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseEight">Если у меня сломался спутниковый телефон, куда мне обращаться?</a>
                             </h4>
                         </div>
