@@ -176,13 +176,12 @@
                         </div>
                     </div>
                     <!-- /.panel -->
+                 </div>   
                 <!-- /.panel-group -->
             </div>
             <!-- /.col-lg-12 -->
         </div>
         <!-- /.row -->
-
-        <hr>
 
         <!-- Footer -->
         <footer>

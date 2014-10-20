@@ -149,8 +149,6 @@
         </div>
         <!-- /.row -->
 
-        <hr>
-
         <!-- Footer -->
         <footer>
             <?php include ("include/footer.htm"); ?>
