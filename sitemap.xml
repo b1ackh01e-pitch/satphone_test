@@ -1,154 +1,225 @@
 <?xml version="1.0" encoding="UTF-8"?>
-		<!--	created with www.mysitemapgenerator.com	-->
-		<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
-	<loc>http://satphone.com.ua/</loc>
-	<lastmod>2014-10-13T15:56:12+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/phone.php</loc>
-	<lastmod>2014-10-13T15:56:14+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/phone.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/internet.php</loc>
-	<lastmod>2014-10-13T15:56:16+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/internet.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/earth.php</loc>
-	<lastmod>2014-10-13T15:56:18+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/earth.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/water.php</loc>
-	<lastmod>2014-10-13T15:56:20+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/water.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/avia.php</loc>
-	<lastmod>2014-10-13T15:56:22+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/avia.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/simandbalans.php</loc>
-	<lastmod>2014-10-13T15:56:24+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/simandbalans.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/iridium.php</loc>
-	<lastmod>2014-10-13T15:56:26+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/iridium.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/thuraya.php</loc>
-	<lastmod>2014-10-13T15:56:29+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/thuraya.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/inmarsat.php</loc>
-	<lastmod>2014-10-13T15:56:31+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/inmarsat.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/globalstar.php</loc>
-	<lastmod>2014-10-13T15:56:33+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/globalstar.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/balans.php</loc>
-	<lastmod>2014-10-13T15:56:35+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/faq.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/contact.php</loc>
-	<lastmod>2014-10-13T15:56:37+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/balans.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/wae.php</loc>
-	<lastmod>2014-10-13T15:56:39+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/contact.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Satsleeve.php</loc>
-	<lastmod>2014-10-13T15:56:41+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/faq-iridium.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Iridium-9575-Extreme.php</loc>
-	<lastmod>2014-10-13T15:56:43+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/faq-inmarsat.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/IsatPhone2.php</loc>
-	<lastmod>2014-10-13T15:56:44+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/faq-thuraya.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Thuraya-XT.php</loc>
-	<lastmod>2014-10-13T15:56:45+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/faq-globalstar.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Thuraya-IP.php</loc>
-	<lastmod>2014-10-13T15:56:46+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/wae.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Iridium-Pilot.php</loc>
-	<lastmod>2014-10-13T15:56:48+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/Satsleeve.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/GSP-1700.php</loc>
-	<lastmod>2014-10-13T15:56:48+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/Iridium-9575-Extreme.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Thuraya-XT-Dual.php</loc>
-	<lastmod>2014-10-13T15:56:50+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/IsatPhone2.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Iridium-9555.php</loc>
-	<lastmod>2014-10-13T15:56:50+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/Thuraya-XT.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Thuraya-Hot-Spot.php</loc>
-	<lastmod>2014-10-13T15:56:52+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/Thuraya-IP.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Iridium-go.php</loc>
-	<lastmod>2014-10-13T15:56:52+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/Iridium-Pilot.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/BGAN-Explorer-500.php</loc>
-	<lastmod>2014-10-13T15:56:56+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/GSP-1700.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/BGAN-Explorer-300.php</loc>
-	<lastmod>2014-10-13T15:56:56+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/service-one</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/BGAN-Explorer-700.php</loc>
-	<lastmod>2014-10-13T15:56:58+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/TranSAT-RST620.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/TranSAT-RST620.php</loc>
-	<lastmod>2014-10-13T15:56:58+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/Iridium-Aurora.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 <url>
-	<loc>http://satphone.com.ua/Iridium-Aurora.php</loc>
-	<lastmod>2014-10-13T15:57:00+01:00</lastmod>
-	<priority>1.0</priority>
+<loc>http://satphone.com.ua/BGAN-Explorer-700.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/BGAN-Explorer-500.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/BGAN-Explorer-300.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/Thuraya-Hot-Spot.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/Iridium-go.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/Thuraya-SM–2500-Module.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/Thuraya-XT-Dual.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/Iridium-9555.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
 </url>
 </urlset>
