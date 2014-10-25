@@ -78,7 +78,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/IsatPhone2/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый телефон</small> <br> IsatPhone2</h3>
+                        <h3><small>Спутниковый телефон</small> <br>Inmarsat IsatPhonePro 2</h3>
                        
                     </div>
                 </div>
