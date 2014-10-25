@@ -140,10 +140,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Куда можно звонить со спутникового телефона?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSix">Куда можно звонить со спутникового телефона?</a>
                             </h4>
                         </div>
-                        <div id="collapseFive" class="panel-collapse collapse">
+                        <div id="collapseSix" class="panel-collapse collapse">
                             <div class="panel-body">
                             Куда угодно - на обычные городские телефоны, на сотовые телефоны любых стандартов, на дугие спутниковые телефоны, на абонентские номера цифровых телефонных сетей.
                             </div>
@@ -153,10 +153,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSix">Сколько стоит спутниковый телефон и какова стоимость разговоров?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSeven">Сколько стоит спутниковый телефон и какова стоимость разговоров?</a>
                             </h4>
                         </div>
-                        <div id="collapseSix" class="panel-collapse collapse">
+                        <div id="collapseSeven" class="panel-collapse collapse">
                             <div class="panel-body">
 							Спутниковый телефон стоит дороже сотового, но это качественно другая связь. Стоимость минуты разговора по спутниковой связи в общем случае зависит от спутниковой сети, выбранного Вами тарифного плана, от Вашего местонахождения и от направления звонка. 
 							<br> За подробностями и помощью в подборе тарифного плана обращайтесь к нашим специалистам.</div>
