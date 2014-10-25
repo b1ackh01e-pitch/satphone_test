@@ -67,7 +67,7 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseOne">Как позвонить со спутникового телефона Глобалстар?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseOne">Как позвонить со спутникового телефона Globalstar?</a>
                             </h4>
                         </div>
                         <div id="collapseOne" class="panel-collapse collapse">
@@ -78,7 +78,7 @@
                             + [код страны] [код города] [номер телефона] [Вызов]
                             <br>
                             <br>
-                            Данная форма набора номера является универсальной и годится для использования как в домашней сети, когда Вы находитесь со спутниковым телефоном в Украине, так и при роуминге. Если Вы находитесь в Украине и звоните на украинский телефонный номер, Вы можете также использовать и сокращенную форму набора:
+                            Данная форма набора номера является универсальной и подходит для использования как в домашней сети (Глобалстар), когда Вы находитесь со спутниковым телефоном в Украине, так и при роуминге. Если Вы находитесь в Украине и звоните на украинский телефонный номер, Вы можете также использовать и сокращенную форму набора:
                             <br>
                             <br>
                             [0] [код города] [номер телефона] [Вызов]
@@ -89,7 +89,7 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Как позвонить на спутниковый телефон Глобалстар?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Как позвонить на спутниковый телефон Globalstar?</a>
                             </h4>
                         </div>
                         <div id="collapseTwo" class="panel-collapse collapse">
@@ -105,12 +105,12 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Как тарифицируются звонки при разговоре по спутниковому телефону Глобалстар?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Как тарифицируются звонки при разговоре по спутниковому телефону Globalstar?</a>
                             </h4>
                         </div>
                         <div id="collapseThree" class="panel-collapse collapse">
                             <div class="panel-body">
-                           В Глобалстаре округление времени разговора происходит в большую сторону с точностью до 1 минуты, а тарификация звонков начинается с момента установления соединения. <a href="globalstar.php">Тарифы Globalstar</a>
+                           Округление времени разговора происходит в большую сторону с точностью до 1 минуты, а тарификация звонков начинается с момента установления соединения. <a href="globalstar.php">Подробнее о тарифах Globalstar</a>.
                             </div>
                         </div>
                     </div>
@@ -118,12 +118,12 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Насколько хорошо спутниковые телефоны сети Глобалстар защищены от прослушивания?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Возможно ли прослушать спутниковый телефон Globalstar?</a>
                             </h4>
                         </div>
                         <div id="collapseFour" class="panel-collapse collapse">
                             <div class="panel-body">
-                            Система спутниковой связи Globalstar обеспечивает хорошую защищенность от прослушивания за счет применения технологии CDMA (кодовое разделение каналов). Cегмент системы Globalstar имеют сертификаты информационной безопасности.
+                            Система спутниковой связи Глобалстар обеспечивает хорошую защищенность от прослушивания за счет применения технологии CDMA (кодовое разделение каналов). Cегмент системы Globalstar имеют сертификаты информационной безопасности.
                             </div>
                         </div>
                     </div>
@@ -144,7 +144,7 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSix">Какие дополнительные устройства можно подключать к спутниковым телефонам Глобалстар?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSix">Какие дополнительные устройства можно подключать к спутниковым телефонам Globalstar?</a>
                             </h4>
                         </div>
                         <div id="collapseSix" class="panel-collapse collapse">

@@ -67,15 +67,15 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseOne">Как позвонить со спутникового телефона Иридиум?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseOne">Как позвонить со спутникового телефона Iridium?</a>
                             </h4>
                         </div>
                         <div id="collapseOne" class="panel-collapse collapse">
                             <div class="panel-body">
-                            Независимо от Вашего местонахождения, звонок со спутникового телефона Иридиум всегда выполняется следующим образом:
+                            Звонок со спутникового телефона Иридиум всегда выполняется следующим образом:
                             <br>
                             <br>
-							+ [код страны] [код города] [номер телефона] [Send]
+							[+] или [00] [код страны] [код города] [номер телефона] [Вызов]
                             </div>
                         </div>
                     </div>
@@ -83,18 +83,32 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Как позвонить на спутниковый телефон Иридиум?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Как позвонить на спутниковый телефон Iridium?</a>
                             </h4>
                         </div>
                         <div id="collapseTwo" class="panel-collapse collapse">
                             <div class="panel-body">
-                            Звонок на спутниковый телефон Иридиум из некоторых российских сетей мобильной сотовой связи, а также из-за границы:
+                            Звонок на спутниковый телефон Иридиум из сетей мобильной сотовой связи, а также из-за границы:
 							<br>
 							<br>
-							+ [ 8 8 1 6 ] [номер спутникового телефона] [Send]
+							[+] или [00] [ 8 8 1 6 ] [номер спутникового телефона] [Вызов]
 							<br>
 							<br>
 							Если оператор Вашей связи не поддерживает набор на международный код Иридиум +8816 — наберите номер + 1 480 768 2500 и следуйте инструкциям системы. Вас попросят ввести в тональном режиме абонентский номер Иридиум, а также PIN-код, который соответствует последним четырем цифрам номера SIM-карты.
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.panel -->
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Настройка SMS в сети Iridium</a>
+                            </h4>
+                        </div>
+                        <div id="collapseTwo" class="panel-collapse collapse">
+                            <div class="panel-body">
+                            <p> Для отправки SMS со спутникового телефона Iridium необходимо настроить SMS-центр: Меню/Menu -> Сообщения/Messages -> Установки/Settings -> Сервис-центр/Service Center введите номер SMS центра: +881662900005. </p>
 
                             </div>
                         </div>
@@ -108,7 +122,30 @@
                         </div>
                         <div id="collapseThree" class="panel-collapse collapse">
                             <div class="panel-body">
-                            При разговоре по спутниковому телефону Иридиум округление времени разговора происходит с точностью до 20 сек. в большую сторону. Тарификация звонков начинается с момента установки соединения.
+                           <p> При разговоре по спутниковому телефону Иридиум округление времени разговора происходит с точностью до 20 сек. в большую сторону. Тарификация звонков начинается с момента установки соединения. Округление: с точностью до 20 секунд в большую сторону. </p>
+                           <p> Расходуются юниты следующим образом: К примеру, SIM карта на 500 мин. = 30 000 сек. = 30 000 юнитов. <br>
+                           Звонок на любой городской или мобильный телефон по всему миру: 1 мин. (или 60 сек.) = 60 юнитов. <br>
+                           Звонок на другой телефон Iridium или голосовую почту: 1 мин. = 30 юнитов. <br>
+                           Звонок на спутниковый телефон другого оператора (Globalstar, Thuraya, Inmarsat, и др.): 1 мин. = 540 юнитов. <br>
+                           Отправка одного SMS сообщения: 30 юнитов. <br>
+							Передача данных: 1 мин. = 60 юнитов. <br>
+							</p>
+                            
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.panel -->
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Как проверить баланс на спутниковом телефоне Iridium?</a>
+                            </h4>
+                        </div>
+                        <div id="collapseThree" class="panel-collapse collapse">
+                            <div class="panel-body">
+                           <p> Отправить со спутникового телефона пустое SMS-сообщение на номер +2888 или 002888.  </p>
+                           <p> Или набрать со спутникового телефона номер "2888" и прослушать информацию о состоянии баланса (на английском). </p>
+                            
                             </div>
                         </div>
                     </div>

@@ -67,7 +67,7 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseOne">Как позвонить со спутникового телефона Инмарсат?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseOne">Как позвонить со спутникового телефона Inmarsat?</a>
                             </h4>
                         </div>
                         <div id="collapseOne" class="panel-collapse collapse">
@@ -89,50 +89,14 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Как позвонить на спутниковый телефон Инмарсат?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Как позвонить на спутниковый телефон Inmarsat?</a>
                             </h4>
                         </div>
                         <div id="collapseTwo" class="panel-collapse collapse">
                             <div class="panel-body">
-                            Порядок набора номера в этом случае зависит от того, откуда Вы звоните на телефон Инмарсат:
-                            <br>
-                            <p><b>1)</b> Звонок на спутниковый телефон Инмарсат с обычного стационарного проводного телефона.
-							Сценарий набора номера такой же, как и при обычных звонках за границу, хотя есть и небольшие отличия:
-							<br>
-							<br>
-							[ 0 ] -- дождаться гудка -- [ 1 0 ] [ код спутника ] [ абонентский номер телефона Инмарсат]
-							<br>
-							<br>
-							Затем Вас вежливо попросят ввести Ваш персональный PIN-код - Вы переключаете телефон в тональный режим и набираете PIN-код, после чего устанавливается соединение. PIN-код необходим для звонков на спутниковые телефоны Инмарсат из российских телефонных сетей общего пользования. Иногда у Вас могут запросить PIN-код и при звонке с сотового телефона - в этом случае советуем Вам уточнить у своего сотового оператора порядок осуществления звонков на спутниковые телефоны Инмарсат.
-							<br>
-							<br>
-							Код спутника - это трехзначный номер, уникальный для каждого спутника Инмарсат, их всего четыре:
-							<br>
-							Название спутника и код:
-							<br>
-							Индоокеанский спутник (IOR) — 873
-							<br>
-							Тихоокеанский спутник (POR) — 872
-							<br>
-							Восточно-Атлантический спутник (AORE) — 871
-							<br>
-							Западно-Атлантический спутник (AORW) — 874
-							<br>
-							<br>
-							Если заранее неизвестно, на какой спутник настроен вызываемый спутниковый телефон, в качестве кода набирайте универсальный код Инмарсата 870.</p>
-							<p><b>2)</b> Звонок на спутниковый телефон Инмарсат с сотового телефона.
-							<br>
-							В общем случае форма набора номера следующая:
-							<br>
-							<br>
-							+ [код спутника] [номер спутникового телефона] [Вызов]
-							<br>
-							<br>
-							В зависимости от сотовой сети и от типа Вашего контракта с сотовым оператором, звонки на спутниковые телефоны Инмарсат могут осуществляться как по PIN-коду, так и без него (см. также предыдущий пункт). Если после набора номера у Вас запросят PIN-код и Вы его введете, владельцу PIN-кода будет выставлен счет за входящий звонок на спутниковый телефон Инмарсат. Если Ваш сотовый оператор соединит Вас без PIN-кода, то оператор сам выставит Вам счет за такой звонок, а для владельца спутникового телефона этот звонок будет бесплатным.
-							<br>
-							<br>
-							<strong>Важно!Как правило, звонки с сотовых на спутниковые телефоны Инмарсат без PIN-кода стоят в несколько раз дороже звонков по PIN-коду.</strong>
-							</p>
+                            <p>С мобильного телефона: [+870] [номер спутникового телефона: 9 цифр] [вызов].</p>
+                            <p>С городского телефона: [0] [10870] [номер спутникового телефона: 9 цифр] [вызов]. Звонок возможен если на телефоне, с которого совершается звонок, открыт доступ к услуге международной связи.</p>
+                            <p>Всегда узнавайте у своего оператора стоимость звонков на спутниковый телефон: звонок может тарифицироваться по очень высокой стоимости.</p>
                             </div>
                         </div>
                     </div>
@@ -140,7 +104,21 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">С какой точностью можно определить местонахождение спутникового телефона Инмарсат?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Как проверить состояние счета на спутниковом телефоне Inmarsat?</a>
+                            </h4>
+                        </div>
+                        <div id="collapseTwo" class="panel-collapse collapse">
+                            <div class="panel-body">
+                            <p>На спутниковом телефоне Инмарсат набрать *106#</p>
+                            <p>Или позвонить с любого телефона по номеру  8 870 772 000 521. Внимание! Звонок на этот номер тарифицируется как международный звонок, уточняйте стоимость у своего оператора.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.panel -->
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">С какой точностью можно определить местонахождение спутникового телефона Inmarsat?</a>
                             </h4>
                         </div>
                         <div id="collapseThree" class="panel-collapse collapse">
@@ -153,7 +131,7 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Какие дополнительные устройства я могу подключать к своему спутниковому телефону Инмарсат?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Какие дополнительные устройства я могу подключать к своему спутниковому телефону Inmarsat?</a>
                             </h4>
                         </div>
                         <div id="collapseFour" class="panel-collapse collapse">
@@ -166,7 +144,7 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Как осуществляется тарификация звонков в спутниковой сети Инмарсат?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Как осуществляется тарификация звонков в спутниковой сети Inmarsat?</a>
                             </h4>
                         </div>
                         <div id="collapseFive" class="panel-collapse collapse">

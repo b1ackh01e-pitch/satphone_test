@@ -75,7 +75,7 @@
                             Независимо от Вашего местонахождения, звонок со спутникового телефона Турая осуществляется следующим образом:
                             <br>
                             <br>
-                            + [код страны] [код города] [номер телефона] [Вызов]
+                            [+] или [00] [код страны] [код города] [номер телефона] [Вызов]
                             </div>
                         </div>
                     </div>
@@ -108,6 +108,33 @@
                         <div id="collapseThree" class="panel-collapse collapse">
                             <div class="panel-body">
               			 При разговоре по спутниковому телефону Thuraya округление времени разговора происходит с точностью до 1 минуты в большую сторону. Тарификация звонков начинается с момента установки соединения. <a href="thuraya.php">Тарифы Турая</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.panel -->
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Как проверить баланс счета в спутниковой сети Thuraya?</a>
+                            </h4>
+                        </div>
+                        <div id="collapseThree" class="panel-collapse collapse">
+                            <div class="panel-body">
+                            <p>Набрать *151#</p>
+                            <p>Позвонить по номеру 151. <br> Бесплатно можно сделать 1 запрос в течение 24 часов, все последующие запросы платные и составляют от $0,5 до $1,0)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.panel -->
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Настройка SMS в спутниковой сети Thuraya?</a>
+                            </h4>
+                        </div>
+                        <div id="collapseThree" class="panel-collapse collapse">
+                            <div class="panel-body">
+                            <p>Настройка SMS центра: Меню/Menu -> Сообщения/Messages -> Настройки/Settings -> Сервис-центр/Service Center введите номер SMS центра: +882161900000</p>
                             </div>
                         </div>
                     </div>
