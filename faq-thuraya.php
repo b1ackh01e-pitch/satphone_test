@@ -115,10 +115,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Как проверить баланс счета в спутниковой сети Thuraya?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Как проверить баланс счета в спутниковой сети Thuraya?</a>
                             </h4>
                         </div>
-                        <div id="collapseThree" class="panel-collapse collapse">
+                        <div id="collapseFour" class="panel-collapse collapse">
                             <div class="panel-body">
                             <p>Набрать *151#</p>
                             <p>Позвонить по номеру 151. <br> Бесплатно можно сделать 1 запрос в течение 24 часов, все последующие запросы платные и составляют от $0,5 до $1,0)</p>
@@ -129,10 +129,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Настройка SMS в спутниковой сети Thuraya?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Настройка SMS в спутниковой сети Thuraya?</a>
                             </h4>
                         </div>
-                        <div id="collapseThree" class="panel-collapse collapse">
+                        <div id="collapseFive" class="panel-collapse collapse">
                             <div class="panel-body">
                             <p>Настройка SMS центра: Меню/Menu -> Сообщения/Messages -> Настройки/Settings -> Сервис-центр/Service Center введите номер SMS центра: +882161900000</p>
                             </div>
@@ -142,10 +142,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Как можно определить местонахождение спутникового телефона Thuraya и с какой точностью?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSix">Как можно определить местонахождение спутникового телефона Thuraya и с какой точностью?</a>
                             </h4>
                         </div>
-                        <div id="collapseFour" class="panel-collapse collapse">
+                        <div id="collapseSix" class="panel-collapse collapse">
                             <div class="panel-body">
                             Спутниковый телефон Thuraya имеет встроенный навигационный GPS-приемник, позволяющий определять свои координаты с точностью от 20 до 100 м. Эта информация доступна персоналу наземной станций Thuraya, поскольку она необходима для корректной тарификации спутниковых звонков. Владелец спутникового телефона Thuraya может посмотреть свои координаты на дисплее спутникового телефона.
                             </div>
@@ -155,10 +155,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Какие внешние устройства я могу подлючать к спутниковым телефонам Thuraya?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSeven">Какие внешние устройства я могу подлючать к спутниковым телефонам Thuraya?</a>
                             </h4>
                         </div>
-                        <div id="collapseFive" class="panel-collapse collapse">
+                        <div id="collapseSeven" class="panel-collapse collapse">
                             <div class="panel-body">
                             Обе модели портативных спутниковый телефонов Thuraya позволяют подключать компьютеры через последовательный COM-интерфейс.
                             </div>
