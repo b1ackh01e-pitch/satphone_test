@@ -103,10 +103,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Настройка SMS в сети Iridium</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Настройка SMS в сети Iridium</a>
                             </h4>
                         </div>
-                        <div id="collapseTwo" class="panel-collapse collapse">
+                        <div id="collapseThree" class="panel-collapse collapse">
                             <div class="panel-body">
                             <p> Для отправки SMS со спутникового телефона Iridium необходимо настроить SMS-центр: Меню/Menu -> Сообщения/Messages -> Установки/Settings -> Сервис-центр/Service Center введите номер SMS центра: +881662900005. </p>
 
@@ -117,10 +117,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Как тарифицируются звонки в спутниковой сети Иридиум?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Как тарифицируются звонки в спутниковой сети Иридиум?</a>
                             </h4>
                         </div>
-                        <div id="collapseThree" class="panel-collapse collapse">
+                        <div id="collapseFour" class="panel-collapse collapse">
                             <div class="panel-body">
                            <p> При разговоре по спутниковому телефону Иридиум округление времени разговора происходит с точностью до 20 сек. в большую сторону. Тарификация звонков начинается с момента установки соединения. Округление: с точностью до 20 секунд в большую сторону. </p>
                            <p> Расходуются юниты следующим образом: К примеру, SIM карта на 500 мин. = 30 000 сек. = 30 000 юнитов. <br>
@@ -138,10 +138,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Как проверить баланс на спутниковом телефоне Iridium?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Как проверить баланс на спутниковом телефоне Iridium?</a>
                             </h4>
                         </div>
-                        <div id="collapseThree" class="panel-collapse collapse">
+                        <div id="collapseFive" class="panel-collapse collapse">
                             <div class="panel-body">
                            <p> Отправить со спутникового телефона пустое SMS-сообщение на номер +2888 или 002888.  </p>
                            <p> Или набрать со спутникового телефона номер "2888" и прослушать информацию о состоянии баланса (на английском). </p>
@@ -153,10 +153,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Как можно определить местонахождение спутникового телефона Иридиум и с какой точностью?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSix">Как можно определить местонахождение спутникового телефона Иридиум и с какой точностью?</a>
                             </h4>
                         </div>
-                        <div id="collapseFour" class="panel-collapse collapse">
+                        <div id="collapseSix" class="panel-collapse collapse">
                             <div class="panel-body">
                             В телефоне Иридиум модели 9575 имеет встроенные средства навигации. В предыдущих моделях GPS приемника нет (9555, 9505 и т.д.)
                             </div>
@@ -166,10 +166,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Какие внешние устройства я могу подключать к спутниковому телефону Иридиум?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSeven">Какие внешние устройства я могу подключать к спутниковому телефону Иридиум?</a>
                             </h4>
                         </div>
-                        <div id="collapseFive" class="panel-collapse collapse">
+                        <div id="collapseSeven" class="panel-collapse collapse">
                             <div class="panel-body">
                             К спутниковому телефону Иридиум можно подключить компьютер с помощью специального адаптера.
                             <br>

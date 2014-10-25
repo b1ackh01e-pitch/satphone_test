@@ -104,10 +104,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseTwo">Как проверить состояние счета на спутниковом телефоне Inmarsat?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">Как проверить состояние счета на спутниковом телефоне Inmarsat?</a>
                             </h4>
                         </div>
-                        <div id="collapseTwo" class="panel-collapse collapse">
+                        <div id="collapseThree" class="panel-collapse collapse">
                             <div class="panel-body">
                             <p>На спутниковом телефоне Инмарсат набрать *106#</p>
                             <p>Или позвонить с любого телефона по номеру  8 870 772 000 521. Внимание! Звонок на этот номер тарифицируется как международный звонок, уточняйте стоимость у своего оператора.</p>
@@ -118,10 +118,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseThree">С какой точностью можно определить местонахождение спутникового телефона Inmarsat?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">С какой точностью можно определить местонахождение спутникового телефона Inmarsat?</a>
                             </h4>
                         </div>
-                        <div id="collapseThree" class="panel-collapse collapse">
+                        <div id="collapseFour" class="panel-collapse collapse">
                             <div class="panel-body">
                             Местонахождение спутниковых телефонов Мини-М и М4 сети Инмарсат можно определить лишь с точностью до континента. Т.е. можно сказать, например, что спутниковый телефон с таким-то номером находится в Европе, или в Южной Африке. Эта информация доступна только техническому персоналу береговых земных станций Инмарсат (находящихся за границей) и не подлежит разглашению. В сети Инмарсат также существует пользовательское оборудование со встроеным приемником сигналов навигационной спутниковой системы Navstar/GPS. Наример, оборудование Инмарсат-С, которое не поддерживает телефонную связь и предназначено для построения систем диспетчерского контроля. Местонахождение терминала Инмарсат-С можно определять с точностью 20 - 100 метров.
                             </div>
@@ -131,10 +131,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Какие дополнительные устройства я могу подключать к своему спутниковому телефону Inmarsat?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Какие дополнительные устройства я могу подключать к своему спутниковому телефону Inmarsat?</a>
                             </h4>
                         </div>
-                        <div id="collapseFour" class="panel-collapse collapse">
+                        <div id="collapseFive" class="panel-collapse collapse">
                             <div class="panel-body">
                             К бытовым спутниковым телефонам можно подключать персональные компьютеры для передачи данных и доступа в Интернет, факсимильные аппараты, а также обычные внешние телефоны или радиотелефоны.
                             </div>
@@ -144,10 +144,10 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
-                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Как осуществляется тарификация звонков в спутниковой сети Inmarsat?</a>
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseSix">Как осуществляется тарификация звонков в спутниковой сети Inmarsat?</a>
                             </h4>
                         </div>
-                        <div id="collapseFive" class="panel-collapse collapse">
+                        <div id="collapseSix" class="panel-collapse collapse">
                             <div class="panel-body">
                            Вкратце цены на спутниковую связь Инмарсат и других операторов Вы можете посмотреть <a href="inmarsat.php">тут</a>. Более подробную информацию можно узнать у наших специалистов.
                             </div>
