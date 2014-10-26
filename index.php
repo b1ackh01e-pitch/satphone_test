@@ -139,7 +139,7 @@
             <div class="col-md-4 col-sm-6" >
             <h4 class="text-center"> Спутниковый телефон Iridium 9575 Extreme </h4>
                 <a href="Iridium-9575-Extreme.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extreme.jpg" alt="Спутниковый телефон Iridium 9575 Extreme">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extreme.png" alt="Спутниковый телефон Iridium 9575 Extreme">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6">
