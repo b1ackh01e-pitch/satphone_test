@@ -44,6 +44,8 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
+                    <li><a href="phone.php">Спутниковые телефоны</a>
+					</li>
                     <li class="active">Спутниковый телефон Thuraya XT (Турайя)</li>
                 </ol>
             </div>

@@ -45,6 +45,8 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
+                    <li><a href="phone.php">Спутниковые телефоны</a>
+					</li>
                     <li class="active">Спутниковая накладка Thuraya SatSleeve</li>
                 </ol>
             </div>
