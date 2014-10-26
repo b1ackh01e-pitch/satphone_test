@@ -54,6 +54,7 @@
         <div class="row">
             <div class="col-md-6">
             <br>
+            <br>
                 <img class="img-responsive" src="img/stphone.jpg" alt="Спутниковый телефон">
             </div>
             <div class="col-md-6"> 
