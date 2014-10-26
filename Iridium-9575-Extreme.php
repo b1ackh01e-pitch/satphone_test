@@ -198,8 +198,8 @@
                 <br>  
                 <p>
                 <a href="https://www.youtube.com/watch?v=--dfHnEVBxw" target="_blank">Видео обзор Iridium 9575 Extreme</a> </p>
-                <p><h4>Доступные аксессуары:</h4>
                 <br>
+                <p><h4>Доступные аксессуары:</h4>
                 <a href="beamdrivedock.php" target="_blank">Компактная hands-free док-станция Beam DriveDOCK для спутникового телефон Иридиум 9575. Пригодится в дороге.</a>
                 </p>
                 
