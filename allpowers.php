@@ -70,7 +70,7 @@
                             <img class="img-responsive" src="img/allpowers/1.jpg" alt="allpowers">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/allpowers/2.png" alt="allpowers">
+                            <img class="img-responsive" src="img/allpowers/2.jpg" alt="allpowers">
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/allpowers/3.jpg" alt="allpowers">
