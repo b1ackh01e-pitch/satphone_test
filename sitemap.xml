@@ -228,4 +228,16 @@
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>http://satphone.com.ua/accessories.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/allpowers.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
 </urlset>

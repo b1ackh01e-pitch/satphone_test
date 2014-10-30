@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Купить спутниковый телефон Iridium 9575 Extreme. Лучшая цена.">
+    <meta name="description" content="Док-станция для Iridium 9575 Extreme. Лучшая цена.">
     <meta name="keywords" content="купить спутниковый телефон, iridium, iridium 9575, iridium extreme, iridium 9575 extreme, спутниковый телефон украина, купить спутниковый телефон в одессе, спутниковый телефон киев купить">
 
     <title>Beam DriveDOCK Extreme для Iridium 9575 Extreme</title>
