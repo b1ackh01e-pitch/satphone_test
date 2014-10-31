@@ -117,7 +117,7 @@
             <div class="col-md-4">
                 <div class="panel panel-default">
                     <div class="panel-heading">
-                        <h4><i class="glyphicon glyphicon-globe"></i>Подключиться или пополнить сим-карту</h4>
+                        <h4><i class="glyphicon glyphicon-globe"></i>Подключиться или пополнить счет</h4>
                     </div>
                     <div class="panel-body">
                         <p>У нас Вы можете купить или пополнить карту таких операторов: Iridium, Thuarya, Inmarsat, Globalstar. <br /> Для постоянных клиентов возможность кредита и скидки.</p>
