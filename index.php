@@ -51,14 +51,14 @@
                 <div class="fill" style="background-image:url('img/slide1.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковые телефоны</h2>
-                    <h5>У нас можно купить спутниковый телефон под Ваши нужды и бюджет. Бесплатная доставка по всей Украине.</h5>
+                    <h3>У нас можно купить спутниковый телефон по лучшим ценам в Украине. Подбор, сервис, поддержка.</h3>
                 </div>
             </div>
             <div class="item">
                 <div class="fill" style="background-image:url('img/slide2.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковый интернет</h2>
-                    <h5>Будьте on-line в любом месте</h5>
+                    <h3>Оборудование спутниковой связи, спутниковые модемы, спутниковый интернет. Будьте on-line в любом месте</h3>
                     
                 </div>
             </div>
@@ -66,7 +66,7 @@
                 <div class="fill" style="background-image:url('img/slide3.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Специальные решения</h2>
-                    <h5>На каждую специальную задачу есть специальное решение</h5>
+                    <h3>На каждую специальную задачу мы найдем специальное решение</h3>
                 </div>
             </div>
         </div>
