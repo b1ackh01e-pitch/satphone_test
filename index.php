@@ -87,7 +87,7 @@
         <div class="row">
             <div class="col-lg-12">
             <hr>
-                <h1 class="page-header">
+                <h1>
                 Спутниковые телефоны и оборудование спутниковой связи <br> 
                 <small>Iridium, Inmarsat, Thuraya, Globalstar. Бесплатная доставка по всей Украине.</small> <br>
                 <small>Официальный дилер в Украине.</small>
