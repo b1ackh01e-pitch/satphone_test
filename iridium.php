@@ -65,13 +65,13 @@
             <div class="col-lg-12">
 
                 <ul id="myTab" class="nav nav-tabs nav-justified">
-                    <li class="active"><a href="#service-one" data-toggle="tab"><i class="fa fa-support"></i> Общее</a>
+                    <li class="active"><a href="#service-one" data-toggle="tab"><i class="glyphicon glyphicon-info-sign"></i> Общее</a>
                     </li>
                     <li class=""><a href="#service-two" data-toggle="tab"><i class="fa fa-database"></i> Тарифы по предоплате</a>
                     </li>
                     <li class=""><a href="#service-three" data-toggle="tab"><i class="fa fa-database"></i> Контрактные тарифы</a>
                     </li>
-                    <li class=""><a href="#service-four" data-toggle="tab"><i class="fa fa-car"></i> Зона покрытия</a>
+                    <li class=""><a href="#service-four" data-toggle="tab"><i class="glyphicon glyphicon-map-marker"></i> Зона покрытия</a>
                     </li>
                     <li class=""><a href="#service-five" data-toggle="tab"><i class="glyphicon glyphicon-send"></i> Отправить SMS</a>
                     </li>
