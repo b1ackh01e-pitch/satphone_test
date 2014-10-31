@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
+    <meta name="description" content="Спутниковая связь Inmarsat Инмарсат. Подключение, телефоны, тарифы, пополнения счета, ваучеры.">
+    <meta name="keywords" content="Inmarsat, инмарсат, isatphone, спутниковая связь цена.">
 
     <title>Спутниковая связь Inmarsat</title>
     
@@ -65,11 +65,11 @@
             <div class="col-lg-12">
 
                 <ul id="myTab" class="nav nav-tabs nav-justified">
-                    <li class="active"><a href="#service-one" data-toggle="tab"><i class="fa fa-support"></i> Общее</a>
+                    <li class="active"><a href="#service-one" data-toggle="tab"><i class="glyphicon glyphicon-info-sign"></i> Общее</a>
                     </li>
                     <li class=""><a href="#service-two" data-toggle="tab"><i class="fa fa-database"></i> Тарифы по предоплате</a>
                     </li>
-                    <li class=""><a href="#service-four" data-toggle="tab"><i class="fa fa-car"></i> Зона покрытия</a>
+                    <li class=""><a href="#service-four" data-toggle="tab"><i class="glyphicon glyphicon-map-marker"></i> Зона покрытия</a>
                     </li>
                 </ul>
 

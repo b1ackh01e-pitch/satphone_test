@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Спутниковые телефоны Thuraya, лучшие цены. Доставка по всей Украине">
+    <meta name="description" content="Спутниковая связь Thuraya (Турайя). Тарифы, подключение, пополнение.">
     <meta name="keywords" content="Thuraya, спутниковый телефон, купить спутниковый телефон, купить спутниковый телефон Thuraya, цены Thuraya">
 
     <title>Спутниковая связь Thuraya</title>
@@ -44,7 +44,7 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li class="active">Iridium</li>
+                    <li class="active">Thuraya</li>
                 </ol>
             </div>
         </div>
@@ -65,13 +65,15 @@
             <div class="col-lg-12">
 
                 <ul id="myTab" class="nav nav-tabs nav-justified">
-                    <li class="active"><a href="#service-one" data-toggle="tab"><i class="fa fa-support"></i> Общее</a>
+                    <li class="active"><a href="#service-one" data-toggle="tab"><i class="glyphicon glyphicon-info-sign"></i> Общее</a>
                     </li>
                     <li class=""><a href="#service-two" data-toggle="tab"><i class="fa fa-database"></i> Тарифы по предоплате</a>
                     </li>
                     <li class=""><a href="#service-three" data-toggle="tab"><i class="fa fa-database"></i> Контрактные тарифы</a>
                     </li>
-                    <li class=""><a href="#service-four" data-toggle="tab"><i class="fa fa-car"></i> Зона покрытия</a>
+                    <li class=""><a href="#service-four" data-toggle="tab"><i class="glyphicon glyphicon-map-marker"></i> Зона покрытия</a>
+                    </li>
+                    <li class=""><a href="#service-five" data-toggle="tab"><i class="glyphicon glyphicon-send"></i> Отправить SMS</a>
                     </li>
                 </ul>
 
@@ -187,6 +189,13 @@
                         
                                                 <div class="col-lg-12" align=center>
 							<img class="img-responsive" src="img/thurayamap.jpg" alt="">
+						</div>
+                    </div>
+                    <div class="tab-pane fade" id="service-five">
+                        <h4>Отправить SMS</h4>
+                        <p align=center><b>Перейдя по ссылке вы можете бесплатно отправить смс на любой телефон подключенный к оператору Thuraya (Турая)</b></p>
+                        <div class="col-lg-12" align=center>
+							<a href="https://sms.thuraya.com" target="_blank"><button type="button" class="btn btn-info navbar-btn">Отправить SMS</button></a>
 						</div>
                     </div>
                 </div>
