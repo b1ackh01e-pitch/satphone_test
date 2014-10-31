@@ -51,7 +51,7 @@
                 <div class="fill" style="background-image:url('img/slide1.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковые телефоны</h2>
-                    <h5>У нас можно купить спутниковый телефон под Ваши нужды и бюджет</h5>
+                    <h5>У нас можно купить спутниковый телефон под Ваши нужды и бюджет. Бесплатная доставка по всей Украине.</h5>
                 </div>
             </div>
             <div class="item">
@@ -87,7 +87,8 @@
         <div class="row">
             <div class="col-lg-12">
                 <h1 class="page-header">
-                Спутниковые телефоны и оборудование. <small>Официальный дилер в Украине</small>
+                Спутниковые телефоны и оборудование. <small>Официальный дилер в Украине</small> <br>
+                <small>Iridium, Inmarsat, Thuraya, Globalstar. Бесплатная доставка по всей Украине.</small>
                 </h1>
             </div>
             <div class="col-md-4">
