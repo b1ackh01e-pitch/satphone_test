@@ -51,7 +51,7 @@
                 <div class="fill" style="background-image:url('img/slide1.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковые телефоны</h2>
-                    <h4>У нас можно купить спутниковый телефон по лучшим ценам в Украине. Подбор, сервис, поддержка.</h4>
+                    <h4>У нас можно купить спутниковый телефон по лучшим ценам в Украине. <br> Подбор, сервис, поддержка.</h4>
                 </div>
             </div>
             <div class="item">
@@ -65,7 +65,7 @@
             <div class="item">
                 <div class="fill" style="background-image:url('img/slide3.jpg');"></div>
                 <div class="carousel-caption">
-                    <h2>Специальные решения</h2>
+                    <h2>Специальные решения</h2> 
                     <h4>На каждую специальную задачу мы найдем специальное решение</h4>
                 </div>
             </div>
