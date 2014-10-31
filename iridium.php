@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Спутниковые телефоны Iridium, лучшие цены. Доставка по всей Украине">
-    <meta name="keywords" content="Iridium, спутниковый телефон, купить спутниковый телефон, купить спутниковый телефон Iridium, цены Iridium">
+    <meta name="description" content="Cпутниковая связь Iridium. Телефоны, подключение, пополение.">
+    <meta name="keywords" content="Iridium, спутниковый телефон, купить спутниковый телефон, подключение Iridium, цены Iridium, сим-карта Iridium, ваучер Iridium, пополнение Iridium.">
 
     <title>Спутниковая связь Iridium</title>
     
@@ -72,6 +72,8 @@
                     <li class=""><a href="#service-three" data-toggle="tab"><i class="fa fa-database"></i> Контрактные тарифы</a>
                     </li>
                     <li class=""><a href="#service-four" data-toggle="tab"><i class="fa fa-car"></i> Зона покрытия</a>
+                    </li>
+                    <li class=""><a href="#service-five" data-toggle="tab"><i class="glyphicon glyphicon-send"></i> Отправить SMS</a>
                     </li>
                 </ul>
 
@@ -166,8 +168,15 @@
                     <div class="tab-pane fade" id="service-four">
                         <h4>Зона покрытия</h4>
                         <p align=center><b>Спутниковая сеть Iridium покрывает 100% Земного шара.</b></p>
-                                                <div class="col-lg-12" align=center>
+                        <div class="col-lg-12" align=center>
 							<img class="img-responsive" src="img/iridiumline.gif" alt="">
+						</div>
+                    </div>
+                    <div class="tab-pane fade" id="service-five">
+                        <h4>Отправить SMS</h4>
+                        <p align=center><b>Перейдя по ссылке вы можете бесплатно отправить смс на любой телефон подключенный к оператору Iridium</b></p>
+                        <div class="col-lg-12" align=center>
+							<a href="http://messaging.iridium.com" target="_blank"><button type="button" class="btn btn-info navbar-btn">Отправить SMS</button></a>
 						</div>
                     </div>
                 </div>
