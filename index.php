@@ -179,10 +179,9 @@
         <!-- Features Section -->
         <div class="row">
             <div class="col-lg-12">
-                <h2 class="page-header" style="color:#FF0033">Хит продаж</h2>
+                <h2 class="page-header">Спутниковый телефон GSP-1700 Globalstar <span class="label label-danger">Хит</span></h2>
             </div>
             <div class="col-md-6">
-                <p>Спутниковый телефон GSP-1700 Globalstar</p>
                 <ul>
                 	<li><strong>Невозможно прослушать на территории Украины</strong></li>
                     <li>Небольшие габариты: 135 x 55 x 37 мм.</li>
