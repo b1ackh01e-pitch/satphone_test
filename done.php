@@ -69,6 +69,25 @@
             	$("input[name=tovar_url]").val(document.URL);
             });
     </script>
+    
+    <!-- Google Code for http://satphone.com.ua/done.php Conversion Page -->
+	<script type="text/javascript">
+		/* <![CDATA[ */
+		var google_conversion_id = 977741150;
+		var google_conversion_language = "ru";
+		var google_conversion_format = "3";
+		var google_conversion_color = "ffffff";
+		var google_conversion_label = "1YygCNmzt1cQ3sqc0gM";
+		var google_remarketing_only = false;
+		/* ]]> */
+	</script>
+		<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+		</script>
+	<noscript>
+		<div style="display:inline;">
+		<img height="1" width="1" style="border-style:none;" alt="" src="//www.googleadservices.com/pagead/conversion/977741150/?label=1YygCNmzt1cQ3sqc0gM&amp;guid=ON&amp;script=0"/>
+		</div>
+	</noscript>
 
 </body>
 
