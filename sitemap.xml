@@ -252,4 +252,16 @@
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>http://satphone.com.ua/blog/blog-3.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/blog/blog-4.php</loc>
+<lastmod>2014-10-20</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
 </urlset>
