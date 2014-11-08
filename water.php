@@ -56,6 +56,7 @@
         <!-- Team Members -->
         <div class="row">
             <div class="col-md-4 text-center">
+            <p>Работаем по индивидуальным заказам морских спутниковых терминалов и оборудования всех производителей и моделей. Возможность доставки прямо на судно по всему миру.</p>
             <a href="Iridium-Pilot.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Pilot/prev.jpg" alt="">

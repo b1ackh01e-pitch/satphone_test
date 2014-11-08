@@ -43,6 +43,8 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
+                    <li><a href="internet.php">Спутниковый интернет</a>
+                    </li>
                     <li class="active">Inmarsat iSatHub iSavi</li>
                 </ol>
             </div>
@@ -99,7 +101,7 @@
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Thuraya">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#iSatHub">Заказать</button>
                         </li>
                     </ul>
                 </div>
@@ -120,7 +122,7 @@
                         <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
                         <li class="list-group-item">Возможность открытия кредитной линии</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Thuraya">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#iSatHub">Заказать</button>
                         </li>
                     </ul>
                 </div>
@@ -143,7 +145,7 @@
                         <li class="list-group-item">Возможность открытия кредитной линии</li>
                         <li class="list-group-item">"Дружба" с менеджером</li>
                         <li class="list-group-item">Гибкие подходы к решению проблем</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Thuraya">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#iSatHub">Заказать</button>
                         </li>
                     </ul>
                 </div>
