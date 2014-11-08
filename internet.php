@@ -107,7 +107,26 @@
                 </div>
                 </a>
             </div>
-            
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-300.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/BGAN Explorer 300/prev.png" alt="Bgan">
+                    <div class="caption">
+                        <h3>BGAN Explorer 300</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-500.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="Bgan">
+                    <div class="caption">
+                        <h3>BGAN Explorer 500</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
      </div> 
 
         <!-- Footer -->
