@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
+    <meta name="description" content="Купить спутниковый мобильный интернет Iridium Go, описание, характеристики. Доставка по всей Украине.">
+    <meta name="keywords" content="спутниковый интернет, иридиум, iridium go, спутниковая связь">
 
     <title>Спутниковый терминал Iridium Go</title>
 
@@ -44,6 +44,8 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
+                    <li><a href="internet.php">Спутниковый интернет</a>
+                    </li>
                     <li class="active">Спутниковый терминал Iridium Go</li>
                 </ol>
             </div>
@@ -65,13 +67,13 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img/Iridium Go/1.jpg" alt="Thuraya XT">
+                            <img class="img-responsive" src="img/Iridium Go/1.jpg" alt="Iridium Go">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/Iridium Go/2.jpg" alt="Thuraya XT">
+                            <img class="img-responsive" src="img/Iridium Go/2.jpg" alt="Iridium Go">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/Iridium Go/3.jpg" alt="Thuraya XT">
+                            <img class="img-responsive" src="img/Iridium Go/3.jpg" alt="Iridium Go">
                         </div>
                     </div>
                     
