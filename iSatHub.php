@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Спутниковые терминалы, обрудование и телефоны Inmarsat">
-    <meta name="author" content="спутниковый интернет, мобильный спутниковый интернет, Inmarsat, Инмарсат, IsatHub, iSavi, Wideye iSavi">
+    <meta name="keywords" content="спутниковый интернет, мобильный спутниковый интернет, Inmarsat, Инмарсат, IsatHub, iSavi, Wideye iSavi">
 
     <title>Спутниковый модем iSatHub iSavi Inmarsat | Спутниковый терминал Inmarsat</title>
 
