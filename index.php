@@ -168,9 +168,9 @@
                 </a>
             </div>
              <div class="col-md-4 col-sm-6">
-            <h4 class="text-center"> Спутниковый терминал Iridium Pilot </h4>
-                <a href="Iridium-Pilot.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/iridiumpilot.jpg" alt="Спутниковый терминал Iridium Pilot">
+            <h4 class="text-center"> Спутниковый терминал Inmarsat iSatHub iSavi </h4>
+                <a href="iSatHub.php">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Isathub/Isathub.png" alt="Спутниковый терминал Иридиум">
                 </a>
             </div>
         </div>
