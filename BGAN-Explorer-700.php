@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="">
-    <meta name="author" content="">
+    <meta name="keywords" content="Bgan, Bgan 700">
 
     <title>Cпутниковый терминал BGAN Explorer 700</title>
 
@@ -66,13 +66,13 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img/BGAN Explorer 700/1.jpg" alt="Thuraya XT">
+                            <img class="img-responsive" src="img/BGAN Explorer 700/1.jpg" alt="bgan">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/BGAN Explorer 700/2.jpg" alt="Thuraya XT">
+                            <img class="img-responsive" src="img/BGAN Explorer 700/2.jpg" alt="bgan">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/BGAN Explorer 700/3.jpg" alt="Thuraya XT">
+                            <img class="img-responsive" src="img/BGAN Explorer 700/3.jpg" alt="bgan">
                         </div>
                     </div>
                     
