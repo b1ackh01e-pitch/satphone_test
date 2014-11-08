@@ -73,8 +73,7 @@
                     <img class="img-responsive" src="img/Thuraya Hot Spot/prev.jpg" alt="Турайя">
                     <div class="caption">
                         <h3><small>Мобильный спутниковый Wi-Fi</small> <br> Thuraya Hot Spot </h3>
-                       
-                    </div>
+					</div>
                 </div>
                 </a>
             </div>
@@ -138,8 +137,7 @@
                 </div>
                 </a>
             </div>
-    
-           </div> 
+     </div> 
 
         <!-- Footer -->
         <footer>
