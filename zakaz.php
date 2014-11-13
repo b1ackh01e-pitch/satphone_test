@@ -6,7 +6,7 @@ if(count($_POST) == 0) {
 	exit;
 }
 
-if($_POST['u_tel'] == ‘’) {
+if($_POST[['u_tel'] ) == '') {
 echo "<h1>error</h1>";
 exit;
 }
