@@ -154,7 +154,7 @@
         
             </div>
             
-            <form method="post" action="zakaz.php">
+            <form method="post" action="zakaz.php" onSumbit="if($("#tel").val()==''){alert('хуйхуй');return;}" >
            <input type="hidden" name="zakaz_type" value="Thuraya">
            <input type="hidden" name="tovar" value="">
            <input type="hidden" name="tovar_url" value="">
@@ -174,7 +174,7 @@
 					<br />
 					<div class="input-group">
 					  <span class="input-group-addon">&#8481</span>
-					  <input type="text" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
+					  <input type="text" id="tel" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
 					</div>
 					<br />
 					<div class="input-group">
