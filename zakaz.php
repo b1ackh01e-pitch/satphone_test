@@ -6,6 +6,11 @@ if(count($_POST) == 0) {
 	exit;
 }
 
+if($_POST['u_tel'] == ‘’) {
+echo "<h1>error</h1>";
+exit;
+}
+
 include("include/class.phpmailer.php");
 include("include/class.smtp.php");
 
