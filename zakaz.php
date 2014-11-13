@@ -1,6 +1,8 @@
 <?php
 error_reporting(0);
 
+trim($_POST['u_tel'] );exit;
+
 if(count($_POST) == 0) {
 	header("Location: /");
 	exit;
