@@ -39,6 +39,18 @@
 				<img src='http://c.hit.ua/hit?i=130125&amp;g=0&amp;x=1' border='0' width='88' height='31' alt='hit.ua: сейчас на сайте, посетителей и просмотров за сегодня' title='hit.ua: сейчас на сайте, посетителей и просмотров за сегодня'/>
 				</noscript></a>
 				<!-- / hit.ua -->
+				<script>
+				$("form").submit(function() {
+					if($(this).find("[name='u_tel']").length == 1)
+					{
+						if ($(this).find("[name='u_tel']").val().length < 5)
+						{
+							alert('Впишите номер телефона пожалуйста.');
+							return false;
+						}
+					}
+					});
+				</script>
                 </div>
             </div>
             <div class="col-md-4">
