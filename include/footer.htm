@@ -3,17 +3,18 @@
             <div class="col-md-4">
                     <p>&copy; Satphone 2014</p>
                 <p>Киев, Одесса, Днепропетровск, Львов, Харьков</p>  
+                
                  <div style="display: none;">
-							<!--LiveInternet counter--><script type="text/javascript"><!--
-							document.write("<a href='//www.liveinternet.ru/click' "+
-							"target=_blank><img src='//counter.yadro.ru/hit?t50.1;r"+
-							escape(document.referrer)+((typeof(screen)=="undefined")?"":
-							";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?
-							screen.colorDepth:screen.pixelDepth))+";u"+escape(document.URL)+
-							";"+Math.random()+
-							"' alt='' title='LiveInternet' "+
-							"border='0' width='31' height='31'><\/a>")
-							//--></script><!--/LiveInternet-->
+				<!--LiveInternet counter--><script type="text/javascript"><!--
+				document.write("<a href='//www.liveinternet.ru/click' "+
+				"target=_blank><img src='//counter.yadro.ru/hit?t50.1;r"+
+				escape(document.referrer)+((typeof(screen)=="undefined")?"":
+				";s"+screen.width+"*"+screen.height+"*"+(screen.colorDepth?
+				screen.colorDepth:screen.pixelDepth))+";u"+escape(document.URL)+
+				";"+Math.random()+
+				"' alt='' title='LiveInternet' "+
+				"border='0' width='31' height='31'><\/a>")
+				//--></script><!--/LiveInternet-->
 				<!-- hit.ua -->
 				<a href='http://hit.ua/?x=130125' target='_blank'>
 				<script language="javascript" type="text/javascript"><!--
@@ -40,16 +41,18 @@
 				</noscript></a>
 				<!-- / hit.ua -->
 				<script>
-				$("form").submit(function() {
-					if($(this).find("[name='u_tel']").length == 1)
-					{
-						if ($(this).find("[name='u_tel']").val().length < 5)
+				setTimeout(function() {
+					$("form").submit(function() {
+						if($(this).find("[name='u_tel']").length == 1)
 						{
-							alert('Впишите номер телефона пожалуйста.');
-							return false;
+							if ($(this).find("[name='u_tel']").val().length < 5)
+							{
+								alert('Впишите номер телефона пожалуйста.');
+								return false;
+							}
 						}
-					}
 					});
+				}, 0);
 				</script>
                 </div>
             </div>
