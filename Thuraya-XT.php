@@ -154,7 +154,7 @@
         
             </div>
             
-        	<form method="post" action="zakaz.php" onSubmit="if($('#tel').val()==''){alert('йо'); return false;}">
+        	<form method="post" action="zakaz.php" onSubmit="if($('#tel').val().length > 4){alert('Введите пожалуйста контактный номер телефона'); return false;}">
            <input type="hidden" name="zakaz_type" value="Thuraya">
            <input type="hidden" name="tovar" value="">
            <input type="hidden" name="tovar_url" value="">
