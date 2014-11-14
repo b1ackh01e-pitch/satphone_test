@@ -7,7 +7,6 @@ if(count($_POST) == 0) {
 	exit;
 }
 
-if(empty($_POST['u_tel'])) echo 'Вы не указали контактный номер телефона';
 
 include("include/class.phpmailer.php");
 include("include/class.smtp.php");
@@ -33,6 +32,8 @@ function smail($to, $subject, $message, $from_name = "Заказ Satphone") {
 
 	return $mail->Send();
 }
+
+if($_REQUEST['u_tel'] != null) echo 'поле не пустое';
 
 if (strpos($_POST['tovar_url'], "zakaz.php") !== false || !$_POST['tovar_url']) {
 	$_POST['tovar_url'] = '/';
