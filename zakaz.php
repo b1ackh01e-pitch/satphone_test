@@ -33,7 +33,7 @@ function smail($to, $subject, $message, $from_name = "Заказ Satphone") {
 	return $mail->Send();
 }
 
-if($_REQUEST['u_tel'] != null) echo 'поле не пустое';
+if($_REQUEST['u_tel'] != null) echo 'поле не пустое'; 
 
 if (strpos($_POST['tovar_url'], "zakaz.php") !== false || !$_POST['tovar_url']) {
 	$_POST['tovar_url'] = '/';
