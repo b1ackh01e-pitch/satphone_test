@@ -33,8 +33,6 @@ function smail($to, $subject, $message, $from_name = "Заказ Satphone") {
 	return $mail->Send();
 }
 
- echo "<pre>"; print_r($_POST);exit;
-
 if (strpos($_POST['tovar_url'], "zakaz.php") !== false || !$_POST['tovar_url']) {
 	$_POST['tovar_url'] = '/';
 }
