@@ -154,7 +154,7 @@
         
             </div>
             
-            <form method="post" action="zakaz.php" onSumbit="if($("#tel").val()==''){alert('хуйхуй');return;}" >
+            <form method="post" action="zakaz.php" >
            <input type="hidden" name="zakaz_type" value="Thuraya">
            <input type="hidden" name="tovar" value="">
            <input type="hidden" name="tovar_url" value="">
