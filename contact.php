@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Доставка спутниковых телефонов Thuraya, Inmarsat, Iridium Globalstar по всей Украине">
-    <meta name="keywords" content="купить Iridium в украине, доставка спутниковых телефонов, спутниковые телефоны киев, спутниковые телефоны одесса, купить спутниковый телефон">
+    <meta name="keywords" content="купить Iridium в украине, спутниковый телефон, спутниковые телефоны киев, спутниковые телефоны одесса, купить спутниковый телефон, inmarsat, thuraya, globlastar">
 
     <title>Контакты</title>
 
@@ -55,7 +55,7 @@
         <div class="row">
             <!-- Map Column -->
                <div class="col-lg-12" align="center">
-            <h3>Бесплатная доставка по всей Украине</h3>
+            <h3>Доставка по всему миру, в том числе прямо на судно. Бесплатная доставка по всей Украине.</h3>
         </div>
             <div class="col-md-8">
                 <!-- Embedded Google Map -->
@@ -65,8 +65,10 @@
             <div class="col-md-4">
             	<br>
                 <br>
-                <br>
-                <h3>Наши офисы</h3>
+                <h3>Контакты</h3>
+                <p>
+                    <b>Киев</b>, ул. Красноармейская 23-В
+                </p>
                 <p>
                     <b>Одесса</b>, ул. Канатная 57-А
                 </p>
@@ -79,7 +81,7 @@
                     <abbr title="Email"></abbr>: <a href="mailto:info@satphone.com.ua">info@satphone.com.ua</a>
                 </p>
                 <p><i class="fa fa-clock-o"></i> 
-                    <abbr title="Hours"></abbr>: Работаем 24/7</p>
+                    <abbr title="Hours"></abbr>: 09:00 — 22:00 без выходных</p>
                     <br>
                     
             </div>
