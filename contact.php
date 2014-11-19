@@ -83,7 +83,7 @@
                 <p><i class="fa fa-clock-o"></i> 
                     <abbr title="Hours"></abbr>: 09:00 — 22:00 без выходных</p>
                 <p><i class="glyphicon glyphicon-shopping-cart"></i> 
-                    <abbr title="Hours"></abbr>: Оформление заказов на сайте — круглосуточно</p>
+                    <abbr title="Hours"></abbr>: 24/7 оформление заказов online</p>
                     <br>
                     
             </div>
