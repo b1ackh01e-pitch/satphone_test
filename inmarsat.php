@@ -171,6 +171,7 @@
 						<td> SMS </td>
 						<td> 0.5 </td>
 						</tr>
+						</table>
                     </div>
                     <div class="tab-pane fade" id="service-four">
                         <h4>Зона покрытия</h4>
