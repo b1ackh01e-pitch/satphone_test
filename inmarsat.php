@@ -153,7 +153,7 @@
 						</tr>
 						</table>
 						
-						<br>
+						<hr>
 						
 						<p class="lead" align='center'>Таблица стоимости разговора в юнитах</p>
 						<table class="bordered" align='center' width='80%'>
