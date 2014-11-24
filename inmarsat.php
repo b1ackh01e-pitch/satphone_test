@@ -101,10 +101,11 @@
 							По истечении срока действия ваучера пополнения минуты сгорают. <br>
 							Для сохранения минут пополните sim-карту новым ваучером и новые минуты прибавятся к тем, что были на карте. </p>
 							<br>
+							<i align='center'><h4>Таблица стоимости ваучера Inmarsat</h4></i>
                         <table class="bordered" align='center' width='80%'>
                         <thead>
 						<tr>
-						<th> <b>Минуты</b> </th>
+						<th> <b>Юниты</b> </th>
 						<th> <b>Стоимость</b> </th>
 						<th> <b>Срок действия</b> </th>
 						</tr>
@@ -151,7 +152,7 @@
 						</tr>
 						</table>
 						<br>
-						<h4>Таблица стоимости разговора в юнитах</h4>
+						<i style="text-align: center"><h4>Таблица стоимости разговора в юнитах</h4></i>
 						<table class="bordered" align='center' width='80%'>
                         <thead>
 						<tr>
@@ -170,6 +171,50 @@
 						<tr>
 						<td> SMS </td>
 						<td> 0.5 </td>
+						</tr>
+						<tr>
+						<td> Прослушивание голосовой почты </td>
+						<td>  1.0 </td>
+						</tr>
+						<tr>
+						<td> Inmarsat BGAN / FBB / SBB </td>
+						<td> 1.0 </td>
+						</tr>
+						<tr>
+						<td> Inmarsat B </td>
+						<td> 3.4 </td>
+						</tr>
+						<tr>
+						<td> Inmarsat M </td>
+						<td> 2.9 </td>
+						</tr>
+						<tr>
+						<td> Inmarsat Mini-M </td>
+						<td> 2.5 </td>
+						</tr>
+						<tr>
+						<td> Inmarsat Gan / Fleet / Swift </td>
+						<td> 2.5 </td>
+						</tr>
+						<tr>
+						<td> Inmarsat Aero </td>
+						<td> 4.9 </td>
+						</tr>
+						<tr>
+						<td> Iridium (Иридиум) </td>
+						<td> 11.0 </td>
+						</tr>
+						<tr>
+						<td> Thuraya (Турайя) </td>
+						<td> 6.0 </td>
+						</tr>
+						<tr>
+						<td> GlobalStar (ГлобалСтар) </td>
+						<td> 8.0 </td>
+						</tr>
+						<tr>
+						<td> Другие спутниковые системы </td>
+						<td> 6.9 </td>
 						</tr>
 						</table>
                     </div>
