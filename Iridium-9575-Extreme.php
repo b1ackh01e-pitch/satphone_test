@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Купить спутниковый телефон Iridium 9575 Extreme. Лучшая цена.">
-    <meta name="keywords" content="купить спутниковый телефон, iridium, iridium 9575, iridium extreme, iridium 9575 extreme, спутниковый телефон украина, купить спутниковый телефон в одессе, спутниковый телефон киев купить">
+    <meta name="description" content="Спутниковый телефон Iridium 9575 Extreme. Защищен, прост и надежен. Спутниковые телефоны и оборудование с доставкой по всему миру.">
+    <meta name="keywords" content="спутниковый телефон, iridium, iridium 9575, iridium extreme, iridium 9575 extreme, спутниковый телефон украина">
 
     <title>Спутниковый телефон Iridium 9575 Extreme | Иридиум 9575</title>
 
@@ -199,13 +199,13 @@
                 <p>Покупая спутниковый телефон <b>Iridium 9575 Extreme</b> вы можете быть уверенны в его надежности — это подтверждается мировой репутацией компании Iridium.</p>
                 <br>  
                 <p>
-                <a href="https://www.youtube.com/watch?v=--dfHnEVBxw" target="_blank">Видео обзор Iridium 9575 Extreme</a> </p>
+                <a href="https://www.youtube.com/watch?v=--dfHnEVBxw" target="_blank">Видео обзор Iridium 9575 Extreme</a> 
+                </p>
                 <br>
                 <p><h4>Аксессуары:</h4>
                 <a href="beamdrivedock.php" target="_blank">Компактная hands-free док-станция Beam DriveDOCK для спутникового телефон Irdium 9575. Пригодится в дороге.</a>
                 </p>
-                
-            </div>
+             </div>
             <div class="col-md-4">
                 <h3>Технические особенности</h3>
                 <ul>
@@ -215,7 +215,7 @@
                 	<li>Определение GPS местоположения (с возможность отправка координат через SMS)</li>
                 	<li>Класс прочности как у военной техники - MIL-STD 810F</li>
                 	<li>Iridium покрывает 100% Земли</li>
-                     <li>Выдвижная антенна, с возможностью направления</li>
+                    <li>Выдвижная антенна, с возможностью направления</li>
                     <li>Рейтинг защиты от пыли и влаги - IP65</li>
                     <li>Работспособность в режиме разговора до 4х часов и до 30 часов в режиме ожидания</li>
                     <li>Прием/отправление факсов и E-mail</li>
