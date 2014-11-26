@@ -226,7 +226,7 @@
                 </ul>
             </div>
             
-            <div class="col-md-4" style="float: left">
+            <div class="col-md-4" style="float: right">
             
             <h3>Технические особенности</h3>
                 <ul>
