@@ -93,7 +93,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>1280<sup>00</sup></span>
+                        <span class="price"><sup>$</sup>1250<sup>00</sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> <small>Покажите где и получите дешевле найденного!</small></span>
                     </div>
                     <ul class="list-group">
@@ -112,7 +112,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>1240<sup>00</sup></span>
+                        <span class="price"><sup>$</sup>1230<sup>00</sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> <small>Покажите где и получите дешевле найденного!</small></span>
                     </div>
                     <ul class="list-group">
@@ -206,6 +206,28 @@
                 <br> 
             </div>
             <div class="col-md-4">
+                <h3>Покрытие и тарифы</h3>
+            <p>Посмотреть зону покрытия спутниковой сети Инмарсат, узнать проднобее о тарифах и общую информацию об операторе можно перейдя по <a href="inmarsat.php">ссылке</a>. При необходимости там же можно заказать сим-карту и пополнение счета Инмарсат.</p>
+                
+            </div>
+            
+            <div class="col-md-4">
+                <h3>Комплектация</h3>
+                <ul>
+                	<li>Телефон</li>
+                	<li>Зарядка основная + 4 адаптера </li>
+                	<li>Автомобильная зарядка 10/30В</li>
+                	<li>Аккумулятор</li>
+                	<li>USB кабель</li>
+                    <li>Инструкция пользования на 8 языка</li>
+                    <li>Наушники с микрофоном</li>
+                    <li>Чехол</li>
+                    <li>Фирменная USB флешка</li>
+                    <li>Ремешок</li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4" style="float: right">
                 <h3>Технические особенности</h3>
                 <ul>
                 	<li>Качественное исполнение: ударопрочный, защищенный корпус, большое количество аксессуаров</li>
