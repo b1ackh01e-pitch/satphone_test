@@ -207,6 +207,7 @@
         <hr>
 
         <!-- Call to Action Section -->
+        <div class="col-lg-12">
         <div class="well">
             <div class="row">
                 <div class="col-md-8">
@@ -221,8 +222,9 @@
         
         <div class="col-lg-12" class="text-center" style="margin-top: 10px">
         <hr>
-                <h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, Thuraya IP, Globalstar GSP-1700, но при заказах нескольких штук уточняйте, пожалуйста, наличие у наших менеджеров. Средний срок поставки любой позиции от 3 до 7 дней.</h5>
+        	<h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, Thuraya IP, Globalstar GSP-1700, но при заказах нескольких штук уточняйте, пожалуйста, наличие у наших менеджеров. Средний срок поставки любой позиции от 3 до 7 дней.</h5>
     	</div>
+    </div>	
 
         
         <!-- Footer -->
