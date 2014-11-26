@@ -203,7 +203,7 @@
             
             <hr>
             
-            <div class="text-center">
+            <div class="col-lg-12" class="text-center">
                 <p>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, Thuraya IP, Globalstar GSP-1700, но при заказах нескольких штук уточняйте, пожалуйста, наличие у наших менеджеров. Средний срок поставки любой позиции от 3 до 7 дней.</p>
             </div>
             
