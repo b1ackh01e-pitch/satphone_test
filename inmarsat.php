@@ -222,7 +222,7 @@
 						</table>
                     </div>
                     <div class="tab-pane fade" id="service-four">
-                        <h4>Зона покрытия</h4>
+                        <h4>Зона покрытия сети Inmarsat</h4>
                         
 							<div class="col-lg-12" align=center>
 								<img class="img-responsive" src="img/inmarsatzone.jpg" alt="Зона покрытия Inmarsat">
