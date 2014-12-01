@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Пополнение счета спутниковой связи ваучеры, сим-карты Thuraya, Inmarsat, Iridium, Globalstar">
+    <meta name="description" content="Пополнение счета спутниковой связи ваучеры, сим-карты Thuraya, Inmarsat, Iridium, Globalstar, спутниковая связь">
     <meta name="keywords" content="Пополнение счета, ваучеры, сим-карты Thuraya, Inmarsat, Iridium, Globalstar, купить sim-карту">
 
    <title>Пополнение счета, ваучеры, сим-карты Thuraya, Inmarsat, Iridium, Globalstar</title>
@@ -38,74 +38,81 @@
             <div class="col-lg-12">
                 <h2 class="page-header">Пополнение счета <small>Thuraya, Inmarsat, Iridium, Globalstar</small></h2>
             </div>
-<form method="post" action="zakazbal.php">        
-	<div class="col-lg-me" style="background-image:url(img/sim-fon.jpg)">      
-		<div class="col-md-4-me text-center">
+	<form method="post" action="zakazbal.php">        
+		<div class="col-lg-me" style="background-image:url(img/sim-fon.jpg)">      
+			<div class="col-md-4-me text-center">
  
-			<select class="form-control" style="width: 355px;" onChange="$('.operators-time').hide(); $('#' + this.value).show();">
-				<option value="0">Выберите оператора</option>
-				<option value="Iridium">Iridium</option>
-				<option value="Thuraya">Thuraya</option>
-				<option value="Globalstar">Globalstar</option>
-				<option value="Inmarsat">Inmarsat</option>
-			</select>
-
-				<br>
-
-				<select class="form-control operators-time" id="Iridium" style="width: 355px;display:none;">
-				<option value="0">75 мин (199$)</option>
-				<option value="0">200 мин (559$)</option>
-				<option value="0">500 мин (851$)</option>
-				<option value="0">1000 мин (1605$)</option>
-				<option value="0">3000 мин (4777$)</option>
-				<option value="0">5000 мин (7979$)</option>
+				<select class="form-control" style="width: 355px;" onChange="$('.operators-time').hide(); $('#' + this.value).show();">
+					<option value="0">Выберите оператора</option>
+					<option value="Iridium">Iridium</option>
+					<option value="Thuraya">Thuraya</option>
+					<option value="Globalstar">Globalstar</option>
+					<option value="Inmarsat">Inmarsat</option>
 				</select>
 
-				<select class="form-control operators-time" id="Thuraya" style="width: 355px;display:none;">
-				<option value="0">20 unit (29$)</option>
-				<option value="0">50 unit (73$)</option>
-				<option value="0">160 unit (226$)</option>
-				<option value="0">500 unit (639$)</option>
-				<option value="0">1000 unit (1235$)</option>
-				<option value="0">2500 unit (3011$)</option>
-				</select>
+					<br>
 
-				<select class="form-control operators-time" id="Globalstar" style="width: 355px;display:none;">
-				<option value="0">50 мин (56$)</option>
-				<option value="0">100 мин (103$)</option>
-				<option value="0">250 мин (242$)</option>
-				<option value="0">500 мин (465$)</option>
-				<option value="0">1000 мин (839$)</option>
-				</select>
+					<select class="form-control operators-time" id="Iridium" style="width: 355px;display:none;">
+					<option value="0">75 мин (199$)</option>
+					<option value="0">200 мин (559$)</option>
+					<option value="0">500 мин (851$)</option>
+					<option value="0">1000 мин (1605$)</option>
+					<option value="0">3000 мин (4777$)</option>
+					<option value="0">5000 мин (7979$)</option>
+					</select>
 
-				<select class="form-control operators-time" id="Inmarsat" style="width: 355px;display:none;">
-				<option value="0">25 unit (32$)</option>
-				<option value="0">50 unit (62$)</option>
-				<option value="0">100 unit (122$)</option>
-				<option value="0">250 unit (305$)</option>
-				<option value="0">500 unit (612$)</option>
-				<option value="0">1000 unit (1224$)</option>
-				<option value="0">2500 unit (3058$)</option>
-				</select>
+					<select class="form-control operators-time" id="Thuraya" style="width: 355px;display:none;">
+					<option value="0">20 unit (29$)</option>
+					<option value="0">50 unit (73$)</option>
+					<option value="0">160 unit (226$)</option>
+					<option value="0">500 unit (639$)</option>
+					<option value="0">1000 unit (1235$)</option>
+					<option value="0">2500 unit (3011$)</option>
+					</select>
 
-				<br>
+					<select class="form-control operators-time" id="Globalstar" style="width: 355px;display:none;">
+					<option value="0">50 мин (56$)</option>
+					<option value="0">100 мин (103$)</option>
+					<option value="0">250 мин (242$)</option>
+					<option value="0">500 мин (465$)</option>
+					<option value="0">1000 мин (839$)</option>
+					</select>
 
-			<div class="form-group">
-				<input type="text" class="form-control" name="sat_tel" placeholder="Ваш спутниковый номер">
-			</div>
-			<div class="form-group">
-				<input type="text" class="form-control" name="u_tel" placeholder="Ваш контактный номер">
-				<input type="hidden" name="zakaz_type" value="Пополнение">
-			   <input type="hidden" name="tovar" value="">
-			   <input type="hidden" name="tovar_url" value="">
-			</div>
-			<div id="success"></div>
-				<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Заказать</button>
+					<select class="form-control operators-time" id="Inmarsat" style="width: 355px;display:none;">
+					<option value="0">25 unit (32$)</option>
+					<option value="0">50 unit (62$)</option>
+					<option value="0">100 unit (122$)</option>
+					<option value="0">250 unit (305$)</option>
+					<option value="0">500 unit (612$)</option>
+					<option value="0">1000 unit (1224$)</option>
+					<option value="0">2500 unit (3058$)</option>
+					</select>
+
+					<br>
+
+				<div class="form-group">
+					<input type="text" class="form-control" name="sat_tel" placeholder="Ваш спутниковый номер">
+				</div>
+				<div class="form-group">
+					<input type="text" class="form-control" name="u_tel" placeholder="Ваш контактный номер">
+					<input type="hidden" name="zakaz_type" value="Пополнение">
+				   <input type="hidden" name="tovar" value="">
+				   <input type="hidden" name="tovar_url" value="">
+				</div>
+				<div id="success"></div>
+					<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Заказать</button>
+				</div>
 			</div>
 		</div>
-	</div>
+	</form>
+		<div class="row">
+            <div class="col-lg-12">
+                <p>Пополнение счета происходит от 1 до 12 часов, в зависимости от оператора и выбранного ваучера.</p>
+                <p>Так же, мы предлагаем возможность удаленного пополнения счета. Вы вносите любую сумму на Ваш лицевой счет и по Вашему запросу (через e-mail или телефон) мы проивзодим пополнение на необходимую сумму и номер.</p>
+                <p><a href="iridium.php">Тарифы Iridium</a>, <a href="inmarsat.php">тарифы Inmarsat</a>, <a href="thuraya.php">тарифы Thuraya</a>, <a href="globalstar.php">тарифы Globalstar</a></p>
+            </div>
+        </div>   
 </div>  
-</form>
 
 
         <!-- Footer -->

@@ -7,10 +7,10 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Накладка Thuraya Satsleeve превращает Ваш смартфон в полнофункциональный спутниковый телефон">
-    <meta name="keywords" content="Satsleeve, Thuraya Satsleeve, купить thuraya satsleeve, цена thuraya satsleeve, спутниковая накладка на телефон, спутниковая связь">
+    <meta name="keywords" content="Satsleeve, Thuraya Satsleeve, купить thuraya satsleeve, цена thuraya satsleeve, спутниковая накладка на телефон, спутниковая связь, спутниковый Iphone">
 
 
-    <title>Спутниковая накладка Thuraya SatSleeve</title>
+    <title>Спутниковая накладка Thuraya SatSleeve | Спутниковая связь Турайя</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
