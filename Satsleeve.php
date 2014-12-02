@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Накладка Thuraya Satsleeve превращает Ваш смартфон в полнофункциональный спутниковый телефон">
-    <meta name="keywords" content="Satsleeve, Thuraya Satsleeve, купить thuraya satsleeve, цена thuraya satsleeve, спутниковая накладка на телефон, спутниковая связь, спутниковый Iphone">
+    <meta name="keywords" content="Satsleeve, Thuraya Satsleeve, купить thuraya satsleeve, спутниковая накладка на телефон, спутниковая связь, спутниковый Iphone">
 
 
     <title>Спутниковая накладка Thuraya SatSleeve | Спутниковая связь Турайя</title>
@@ -114,8 +114,8 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>850<sup>00</sup></span>
-                        <span class="period"><strong>Нашли дешевле?</strong> <small>Покажите где и получите дешевле найденного!</small></span>
+                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
+                        <span class="period"><strong>Цена по запросу</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
@@ -136,8 +136,8 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>810<sup>00</sup></span>
-                        <span class="period"><strong>Нашли дешевле?</strong> <small>Покажите где и получите дешевле найденного!</small></span>
+                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
+                        <span class="period"><strong>Цена по запросу</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>

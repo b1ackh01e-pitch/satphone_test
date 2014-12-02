@@ -113,8 +113,8 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>1520<sup>00</sup></span>
-                        <span class="period"><strong>Лучшая цена. Проверено.</strong></span>
+                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
+                        <span class="period"><strong>Цена по запросу</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
@@ -134,8 +134,8 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>1500<sup>00</sup></span>
-                        <span class="period"><strong>Лучшая цена. Проверено.</strong></span>
+                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
+                        <span class="period"><strong>Цена по запросу</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
@@ -203,7 +203,7 @@
                 </p>
                 <br>
                 <p><h4>Аксессуары:</h4>
-                <a href="beamdrivedock.php" target="_blank">Компактная hands-free док-станция Beam DriveDOCK для спутникового телефон Irdium 9575. Пригодится в дороге.</a>
+                <a href="beamdrivedock.php" target="_blank">Компактная hands-free док-станция Beam Drive DOCK для спутникового телефон Irdium 9575. Пригодится в дороге.</a>
                 </p>
              </div>
              
