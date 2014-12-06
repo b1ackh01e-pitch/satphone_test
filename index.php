@@ -9,10 +9,10 @@
     <meta name="msvalidate.01" content="346EDE379B6DBC08498E0B04EDFB76F1" />
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
-    <meta name="description" content="Лучшие цены на спутниковые телефоны Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны Iridium 9555, Iridium 9575 Extreme, Thuraya XT, IsatPhone 2, Satsleeve, Globalstar">
-    <meta name="keywords" content="спутниковый телефон, купить спутниковый телефон, спутниковый телефон цена, спутниковый телефон iridium, спутниковый телефон иридиум, спутниковый телефон 9555, Iridium 9575, Thuraya XT">
+    <meta name="description" content="Лучшие цены на спутниковые телефоны и оборудование Iridium, Thuraya, Inmarsat, Globalstar. Спутниковые телефоны Iridium 9555, Iridium 9575, Thuraya XT, IsatPhone 2, Satsleeve, GSP-1700, Globalstar">
+    <meta name="keywords" content="спутниковый телефон, купить спутниковый телефон, спутниковый телефон цена, спутниковый телефон iridium, спутниковый телефон иридиум, спутниковый телефон 9555, Iridium 9575, Thuraya XT, Inmarsat">
 
-    <title>Спутниковый телефон: Thuraya XT, Inmarsat IsatPhone, Iridium 9555, Iridium 9575, Globalstar GSP-1700 по лучшим ценам в Украине.</title>
+    <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar | Satphone</title>
     <link rel="shortcut icon" href="favicon.ico"></link>
 
     <!-- Bootstrap Core CSS -->
@@ -100,7 +100,7 @@
                         <h4><i class="glyphicon glyphicon-signal"></i> Купить спутниковый телефон</h4>
                     </div>
                     <div class="panel-body">
-                        <p>Мы поможем Вам подобрать наиболее подходящий вариант спутникового телефона под Ваши нужды и бюджет. Расскажем о нюансах каждого аппарата, предоставим поддержку 24/7 и доставим по всей Украине.</p>
+                        <p>Мы поможем Вам подобрать наиболее подходящий вариант спутникового телефона под Ваши нужды и бюджет. Расскажем о нюансах каждого аппарата, предоставим поддержку и доставим по всей Украине.</p>
                         <div style="text-align:center"><a href="phone.php" class="btn btn-primary">Подробнее</a></div>
                     </div>
                 </div>
@@ -111,7 +111,7 @@
                         <h4><i class="glyphicon glyphicon-wrench"></i> Спутниковое оборудование</h4>
                     </div>
                     <div class="panel-body">
-                        <p>Подберем спутниковое оборудование связи для любых целей — работы на воде, земле и в воздухе. При необходимости поможем с установкой и обслуживанием оборудования. Постоянная профессиональная поддержка.</p>
+                        <p>Подберем оборудование спутниковой связи для любых целей — работы на воде, земле и в воздухе. При необходимости поможем с установкой и обслуживанием оборудования. Постоянная профессиональная поддержка.</p>
                          <div style="text-align:center"><a href="wae.php" class="btn btn-primary">Подробнее</a></div>
                     </div>
                 </div>
@@ -135,19 +135,19 @@
                 <h2 class="page-header">Самые популярные модели</h2>
             </div>
             <div class="col-md-4 col-sm-6">
-            	<h4 class="text-center"> Спутниковая накладка Thuraya SatSleeve </h4>
+            	<h3 class="text-center"> <small>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
                 <a href="Satsleeve.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya-SatSleeve.jpg" alt="Спутниковая накладка Thuraya-SatSleeve">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6" >
-            <h4 class="text-center"> Спутниковый телефон Iridium 9575 Extreme </h4>
+            <h3 class="text-center"> <small>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
                 <a href="Iridium-9575-Extreme.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extreme.png" alt="Спутниковый телефон Iridium 9575 Extreme">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6">
-                <h4 class="text-center"> Спутниковый телефон Inmarsat IsatPhone2 </h4>
+                <h3 class="text-center"> <small>Спутниковый телефон</small> <br> Inmarsat IsatPhone2 </h3>
                 <a href="IsatPhone2.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/isatphone2.jpg" alt="Спутниковый телефон IsatPhone2">
                 </a>
@@ -156,19 +156,19 @@
         <hr />
         	<div class="row"> 
             <div class="col-md-4 col-sm-6">
-            <h4 class="text-center"> Спутниковый телефон Thuraya XT </h4>
+            <h3 class="text-center"> <small>Спутниковый телефон</small> <br> Thuraya XT </h3>
                 <a href="Thuraya-XT.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya XT.png" alt="Спутниковый телефон Thuraya XT">
                 </a>
             </div>
             <div class="col-md-4 col-sm-6">
-            <h4 class="text-center"> Спутниковый модем Thuraya IP </h4>
+            <h3 class="text-center"> <small>Спутниковый модем</small> <br> Thuraya IP </h3>
                 <a href="Thuraya-IP.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/ThurayaIp.jpg" alt="Спутниковый модем Thuraya IP">
                 </a>
             </div>
              <div class="col-md-4 col-sm-6">
-            <h4 class="text-center"> Спутниковый терминал Inmarsat iSatHub iSavi </h4>
+            <h3 class="text-center"> <small>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
                 <a href="iSatHub.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Isathub/Isathub.png" alt="Спутниковый терминал Иридиум">
                 </a>
@@ -184,14 +184,13 @@
             <div class="col-md-6">
                 <ul>
                 	<li><strong>Невозможно прослушать на территории Украины</strong></li>
-                    <li>Небольшие габариты: 135 x 55 x 37 мм.</li>
-                    <li>Вес: 200 гр.</li>
-                    <li>Подсветка клавиатуры.</li>
-                    <li>В режиме разговора аккумулятор работает около 4-х часов, время эксплуатации телефона в режиме ожидания составляет 36 часов.</li>
-                    <li>Высокий уровень сигнала обеспечивается особенностями данного телефона и посредством работы спутников.</li>
-                    <li>Наличие секретной памяти телефона для скрытых номеров.</li>
-                    <li>Оперативное отправление эл. почты, использование интернет возможностей, отправление файлов</li>
-                    <li>Globalstar (Глобалстар).  9,6 Кбит/сек – скорость передачи данных.</li>
+                    <li>Компактный размер: 135 x 55 x 37 мм</li>
+                    <li>Вес: 200 гр</li>
+                    <li>Время работы от аккумулятора до 4х часов и до 36 часов в режиме ожидания</li>
+                    <li>Качественная связь и высокий уровень сигнала благодаря особенностям спутниковой связи Globalstar</li>
+                    <li>Скрытая память</li>
+                    <li>Возможность работы с e-mail, интернет и отправление файлов</li>
+                    <li>Надежность Globalstar (Глобалстар)</li>
                 </ul>
                 <br />
                 <br />
@@ -210,7 +209,7 @@
         <div class="well">
             <div class="row">
                 <div class="col-md-8">
-                    <p>Если Вы не нашли то, что искали, но всё еще хотите купить спутниковый телефон или спутниковое оборудование — оставьте заявку, мы свяжемся с Вами и найдем решение.</p>
+                    <p>Если Вы не нашли то, что искали, но всё еще хотите купить спутниковый телефон или спутниковое оборудование — оставьте заявку, мы свяжемся с Вами и найдем решение именно для Вас.</p>
                 </div>
                 <div class="col-md-4">
                     <a class="btn btn-lg btn-default btn-block" href="contact.php#sos">Оставить заявку</a>

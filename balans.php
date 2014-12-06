@@ -105,15 +105,26 @@
 			</div>
 		</div>
 	</form>
+	<div class="well well-sm">
 		<div class="row">
-            <div class="col-lg-12">
+           	<div class="col-lg-12">
                 <p>Пополнение счета происходит от 1 до 12 часов, в зависимости от оператора и выбранного ваучера.</p>
-                <p>Так же, мы предлагаем возможность удаленного пополнения счета. Вы вносите любую сумму на Ваш лицевой счет и по Вашему запросу (через e-mail или телефон) мы проивзодим пополнение на необходимую сумму и номер.</p>
-                <p><a href="iridium.php">Тарифы Iridium</a>, <a href="inmarsat.php">тарифы Inmarsat</a>, <a href="thuraya.php">тарифы Thuraya</a>, <a href="globalstar.php">тарифы Globalstar</a></p>
+                <ul class="list-unstyled">
+					<li><a href="iridium.php">Тарифы Iridium</a>
+					</li>
+					<li><a href="inmarsat.php">Тарифы Inmarsat</a>
+					</li>
+					<li><a href="thuraya.php">Тарифы Thuraya</a>
+					</li>
+					<li><a href="globalstar.php">Тарифы Globalstar</a>
+					</li>
+                </ul>
+                <p>Так же, мы предлагаем возможность удаленного пополнения счета. Вы вносите любую сумму на Ваш лицевой счет и по Вашему запросу (через e-mail или телефон) мы производим пополнение на необходимую сумму и номер.</p>
             </div>
-        </div>   
+        </div>
+    </div>     
+    
 </div>  
-
 
         <!-- Footer -->
         <footer>
