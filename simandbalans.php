@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
+    <meta name="description" content="Пополнение счета Iridium, Inmarsat, Globalstar, Thuraya. Сим-карты и подключения">
+    <meta name="keywords" content="пополнить счет, Iridium, Inmarsat, Thuraya, Globalstar, тарифы, купить сим-карту, подключение, спутниковая связь">
 
     <title>Сим-карты и пополнения Iridium, Inmarsat, Thuraya, Globalstar</title>
 

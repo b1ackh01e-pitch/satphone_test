@@ -139,18 +139,21 @@
                 <a href="Satsleeve.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya-SatSleeve.jpg" alt="Спутниковая накладка Thuraya-SatSleeve">
                 </a>
+                <p class="text-center well"><b>Thuraya SatSleeve</b> с легкостью превращает Ваш iPhone или Samsung Galaxy в полноценный спутниковый смартфон. <br> <a href="Satsleeve.php">Подробнее...</a></p>
             </div>
             <div class="col-md-4 col-sm-6" >
             <h3 class="text-center"> <small>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
                 <a href="Iridium-9575-Extreme.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extreme.png" alt="Спутниковый телефон Iridium 9575 Extreme">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extr.png" alt="Спутниковый телефон Iridium 9575 Extreme">
                 </a>
+            <p class="text-center well"><b>Iridium 9575</b> самый прочный и надежный спутниковый телефон на данный момент. Создан для экстремальных условий. <br> <a href="Iridium-9575-Extreme.php">Подробнее...</a></p>
             </div>
             <div class="col-md-4 col-sm-6">
-                <h3 class="text-center"> <small>Спутниковый телефон</small> <br> Inmarsat IsatPhone2 </h3>
+                <h3 class="text-center"> <small>Спутниковый телефон</small> <br> Inmarsat IsatPhone 2 </h3>
                 <a href="IsatPhone2.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/isatphone2.jpg" alt="Спутниковый телефон IsatPhone2">
                 </a>
+            <p class="text-center well"><b>iSatPhone Pro 2</b> — новая модель от Inmarsat с невероятно продолжительной работой аккумулятора и качеством Inmarsat. <br> <a href="IsatPhone2.php">Подробнее...</a></p>
             </div>
         </div>
         <hr />
@@ -160,18 +163,21 @@
                 <a href="Thuraya-XT.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya XT.png" alt="Спутниковый телефон Thuraya XT">
                 </a>
+        		<p class="text-center well"><b>Thuraya XT</b> — элегантный и функциональный спутниковый телефон бизнес-класса для деловых поездок и туризма. <br> <a href="Thuraya-XT.php">Подробнее...</a></p>
             </div>
             <div class="col-md-4 col-sm-6">
-            <h3 class="text-center"> <small>Спутниковый модем</small> <br> Thuraya IP </h3>
-                <a href="Thuraya-IP.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/ThurayaIp.jpg" alt="Спутниковый модем Thuraya IP">
+            <h3 class="text-center"> <small>Спутниковый терминал</small> <br> Iridium Go </h3>
+                <a href="Iridium-go.php">
+                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium_Go_Side_View.jpg" alt="Iridium Go">
                 </a>
+            	<p class="text-center well">Спутниковый терминал <b>Iridium Go</b> — обеспечит Вас доступом в интернет и голосовой связью, в любой точке планеты. <br> <a href="Iridium-go.php">Подробнее...</a></p>
             </div>
              <div class="col-md-4 col-sm-6">
             <h3 class="text-center"> <small>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
                 <a href="iSatHub.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Isathub/Isathub.png" alt="Спутниковый терминал Иридиум">
                 </a>
+             <p class="text-center well">Новый терминал <b>iSatHub</b> — портативный и быстый спутниковый интернет и связь, скорость интернета до 384 Кб/сек. <br> <a href="iSatHub.php">Подробнее...</a></p>
             </div>
         </div>
         <!-- /.row -->
@@ -186,11 +192,11 @@
                 	<li><strong>Невозможно прослушать на территории Украины</strong></li>
                     <li>Компактный размер: 135 x 55 x 37 мм</li>
                     <li>Вес: 200 гр</li>
-                    <li>Время работы от аккумулятора до 4х часов и до 36 часов в режиме ожидания</li>
+                    <li>Время работы от аккумулятора до 4х часов в разговоре и до 36 часов в режиме ожидания</li>
                     <li>Качественная связь и высокий уровень сигнала благодаря особенностям спутниковой связи Globalstar</li>
                     <li>Скрытая память</li>
                     <li>Возможность работы с e-mail, интернет и отправление файлов</li>
-                    <li>Надежность Globalstar (Глобалстар)</li>
+                    <li>Надежность связи Globalstar (Глобалстар)</li>
                 </ul>
                 <br />
                 <br />
