@@ -98,6 +98,7 @@
 				<li><a href="blog-5.php">5</a></li>
 				<li><a href="blog-6.php">6</a></li>
 				<li><a href="blog-7.php">7</a></li>
+				<li><a href="blog-8.php">8</a></li>
 				<li><a href="blog-3.php"><span aria-hidden="true">&raquo;</span><span class="sr-only">Next</span></a>
 			  </ul>
 			</nav>
