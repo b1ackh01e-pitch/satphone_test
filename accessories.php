@@ -74,6 +74,17 @@
                 </div>
                 </a>
             </div>
+            <div class="col-md-4 text-center">
+            <a href="anker-astro2.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/1.jpg" alt="Anker">
+                    <div class="caption">
+                        <h3><small>Внешняя батарея</small> <br> Anker Astro2 9000mAh</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            
            </div> 
 
         <!-- Footer -->

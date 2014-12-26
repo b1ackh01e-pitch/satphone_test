@@ -91,7 +91,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>375<sup>00</sup></span>
+                        <span class="price"><sup></sup>375<sup>$</sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
