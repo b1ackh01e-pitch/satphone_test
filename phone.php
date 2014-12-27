@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="">
-    <meta name="author" content="">
+    <meta name="keywords" content="спутниковый телефон купить, iridium 9575, inmarsat, thuraya, globalstar, gsp-1700">
 
    <title>Спутниковая связь, спутниковые телефоны Thuraya, Inmarsat, Iridium, Globalstar</title>
 
@@ -146,7 +146,7 @@
                 </a>
             </div>
             <div style="margin-top: 3px" class="col-lg-12">
-        	<h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, Thuraya IP, Globalstar GSP-1700, но при заказах нескольких штук уточняйте, пожалуйста, наличие у наших менеджеров. <br> Средний срок поставки любой позиции от 3 до 10 дней. Есть также услуга <a href="arenda.php">аренды спутниковых телефонов</a> и оборудования.</h5>
+        	<h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, Thuraya IP, Globalstar GSP-1700, но если Вы хотите купить несколько штук, пожалуйста, уточняйте наличие у наших менеджеров. <br> Средний срок поставки любой позиции от 2 до 7 дней. Есть также услуга <a href="arenda.php">аренды спутниковых телефонов</a> и оборудования.</h5>
     		</div>
            </div> 
 

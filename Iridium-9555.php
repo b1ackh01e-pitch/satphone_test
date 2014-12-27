@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="author" content="">
+    <meta name="description" content="Купить спутниковый телефон Iridium 9555, описание, цены. Сервис, доставка, гарантия. По всей Украине.">
+    <meta name="keywords" content="спутниковый телефон, иридиум, iridium, iridium 9555, купить спутниковый телефон">
 
     <title>Спутниковый телефон Iridium 9555</title>
 
@@ -67,13 +67,13 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img/Iridium 9555/1.png" alt="Thuraya XT dual">
+                            <img class="img-responsive" src="img/Iridium 9555/1.png" alt="Iridium 9555">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/Iridium 9555/2.jpg" alt="Thuraya XT dual">
+                            <img class="img-responsive" src="img/Iridium 9555/2.jpg" alt="Iridium 9555">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/Iridium 9555/3.jpg" alt="Thuraya XT dual">
+                            <img class="img-responsive" src="img/Iridium 9555/3.jpg" alt="Iridium 9555">
                         </div>
                     </div>
                     
@@ -151,7 +151,9 @@
                     </ul>
                 </div>
             </div>
-        
+        <div class="col-md-12" align="center" style="margin-top: 10px">
+        	<img class="img-responsive" src="img/Iridium 9555/4.jpg" alt="Iridium 9555">
+        </div>
             </div>
 
             <form method="post" action="zakaz.php">
@@ -196,10 +198,11 @@
                 <p><b>Iridium 9555</b> обладает простым интерфейсом, а следовательно и легок в эксплуатации. Если сравнивать с прошлыми моделями Иридиум, то данный телефон имеет дисплей в более ярком исполнении и больший спектр возможностей работы с эл. почтой и SMS. Конечно, от предшественников сохранилось все самое лучшее, в том чиле главный козырь связи Иридиум — действительно глобальное покрытие. С ним вы сможете совершать звонки на любом континенте, будь то Австралия или Северный полюс. Экспедиции, спасательные операции, военные США — все эти чрезвычайно требовательные клиенты выбирают именно Иридиум для обеспечения связи в любых условиях.</p>
                 <a href="http://www.youtube.com/watch?v=w3xr5lFjUcY" target="_blank">Видео обзор Iridium 9555</a>
             </div>
+            
             <div class="col-md-4">
                 <h3>Технические особенности</h3>
                 <ul>
-                     <li>Компактный и прочный корпус.</li>
+                    <li>Компактный и прочный корпус</li>
                     <li>Интуитивный интерфейс</li>
                     <li>Частотный диапазон - 1616-1626.5 MHz, L-band</li>
                     <li>Прием/передача E-mail и факсов</li>
@@ -217,7 +220,6 @@
                     <li>Mini-USB порт</li>
                     <li>Счетчик стоимости звонков</li>
                     <li>Автодозвон</li>
-                    <li>«Черный список»</li>
                     <li>Сохранение истории всех звонков</li>
                     <li>Переадресация и идентификация вызова</li>
                     <li>Программирование быстрого набора с помощью предустановленных международных кодов</li>
@@ -228,15 +230,17 @@
                     <li>Габариты - 143 x 55 x 30 мм</li>
                     <li>Время зарядки аккумулятора – до 2-х часов.</li>
                     <li>Спутниковый телефон работает при температурном режиме - 20°+ 60°С</li>
+                    <li><a href="iridium.php">Тарифы Iridium</a></li>
                     
                 </ul>
+                
             </div>
 
         </div>
         <!-- /.row -->
 
 		<div>
-		<h6>На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Любой заказ доставляем по территории Украины.</h6>
+		<h5>Купить спутниковый телефон Iridium 9555. Всегда в наличии! <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Любой заказ доставляем по территории Украины.</h5>
 		</div>
 
         <!-- Footer -->

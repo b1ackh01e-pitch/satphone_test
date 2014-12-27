@@ -94,7 +94,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1050<sup>$</sup></span>
+                        <span class="price"><sup></sup>1090<sup>$</sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> <small>Покажите где и получите дешевле найденного!</small></span>
                     </div>
                     <ul class="list-group">
@@ -252,12 +252,14 @@
                     
                 </ul>
             </div>
-
+			<div class="col-md-8" align="center" style="margin-top: 10px">
+            	<img class="img-responsive" src="img/Thuraya XT/4.jpg" alt="Thuraya XT">
+            </div>
         </div>
         <!-- /.row -->
 
 		<div>
-		<h6>На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Любой заказ доставляем по территории Украины.</h6>
+		<h5>Купить спутниковый телефон Thuraya XT. Всегда в наличии! <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Любой заказ доставляем по территории Украины.</h5>
 		</div>
 
         <!-- Footer -->

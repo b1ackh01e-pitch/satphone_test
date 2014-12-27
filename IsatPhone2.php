@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Спутниковые телефоны Inmarsat по лучим ценам. Пополнение счета и сим-карты Инмарсат">
+    <meta name="description" content="Спутниковые телефоны Inmarsat по лучим ценам. iSatphone. Пополнение счета и сим-карты Инмарсат">
     <meta name="keyword" content="Inmarsat, IsatPhone, купить спутниковый телефон, спутниковый телефон Inmarsat, Инмарсат">
 
     <title>Спутниковый телефон Inmarsat IsatPhone 2</title>
@@ -203,7 +203,6 @@
                 <a href="https://www.youtube.com/watch?v=Gqe-6HF2vZc" target="_blank">Видео обзор Инмарсат IsatPhone 2</a> </p>
                 <br>
                 <br>
-                <br> 
             </div>
             <div class="col-md-4">
                 <h3>Покрытие и тарифы</h3>
@@ -246,12 +245,14 @@
                     <li>Комплект поставки: Трубка производства Испания, З/У, блок с громкоговорителем проводной, аккумулятор</li>
                 </ul>
             </div>
-
+			<div class="col-md-8" align="center" style="margin-top: 20px">
+            <img class="img-responsive" src="img/IsatPhone2/4.jpeg" alt="isatphone">
+            </div>
         </div>
         <!-- /.row -->
 
 		<div>
-		<h6>На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Любой заказ доставляем по территории Украины.</h6>
+		<h5>Купить спутниковый телефон Inmarsat iSatPhone Pro 2. Всегда в наличии! <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Любой заказ доставляем по территории Украины.</h5>
 		</div>
 
         <!-- Footer -->
