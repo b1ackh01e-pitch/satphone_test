@@ -6,10 +6,10 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Спутниковый интернет и телефония для моря. Iridum, Inmarsat, Thuraya">
+    <meta name="description" content="Спутниковый интернет и связь. Iridum, Inmarsat, Thuraya, Globalstar. Спутниковый телефоны и оборудования. Продажа, гарантия, сервис, доставка.">
     <meta name="keywords" content="спутниковый телефон для моря, спутниковый интернет, морской спутниковый интернет, спутниковая связь">
 
-    <title>Спутниковая связь и интернет для моря от Inmarsat, Iridium, Globalstar, Thuraya</title>
+    <title>Спутниковая связь и интернет от Inmarsat, Iridium, Globalstar, Thuraya</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="../css/bootstrap.min.css" rel="stylesheet">

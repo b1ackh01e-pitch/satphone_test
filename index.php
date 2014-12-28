@@ -9,7 +9,7 @@
     <meta name="msvalidate.01" content="346EDE379B6DBC08498E0B04EDFB76F1" />
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
-    <meta name="description" content="Лучшие цены на спутниковые телефоны и оборудование Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны Iridium 9555, Iridium 9575, Thuraya XT, IsatPhone 2, Satsleeve, GSP-1700, Globalstar">
+    <meta name="description" content="Лучшие цены на спутниковые телефоны и оборудование Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны Iridium 9555, Iridium 9575, Thuraya XT, Inmarsat IsatPhone 2, Satsleeve, GSP-1700, Globalstar">
     <meta name="keywords" content="спутниковый телефон, купить спутниковый телефон, спутниковый телефон цена, спутниковый телефон iridium, спутниковый телефон иридиум, спутниковый телефон 9555, Iridium 9575, Thuraya XT, Inmarsat, globalstar">
 
     <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar | Satphone</title>
@@ -48,14 +48,14 @@
         <!-- Wrapper for slides -->
         <div class="carousel-inner">
             <div class="item active">
-                <div class="fill" style="background-image:url('img/slide1.jpg');"></div>
+                <div class="fill" style="background-image:url('img/slidex.jpeg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковые телефоны</h2>
                     <h4>У нас можно купить спутниковый телефон по лучшим ценам в Украине. <br> Подбор, сервис, поддержка.</h4>
                 </div>
             </div>
             <div class="item">
-                <div class="fill" style="background-image:url('img/slide2.jpg');"></div>
+                <div class="fill" style="background-image:url('img/slideint2.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковый интернет</h2>
                     <h4>Оборудование спутниковой связи, спутниковые модемы, спутниковый интернет. Будьте on-line в любом месте</h4>
