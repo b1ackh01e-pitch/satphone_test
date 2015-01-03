@@ -54,6 +54,26 @@
 
         <!-- Team Members -->
         <div class="row">
+        <div class="col-md-4 text-center">
+            <a href="iSatHub.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Инмарсат">
+                    <div class="caption">
+                        <h3> Inmarsat iSatHub iSavi</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="Iridium-go.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="Иридиум">
+                    <div class="caption">
+                        <h3> Iridium Go </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
             <div class="col-md-4 text-center">
             <a href="BGAN-Explorer-700.php">
                 <div class="thumbnail">

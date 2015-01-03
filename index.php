@@ -132,7 +132,7 @@
         <!-- Portfolio Section -->
         <div class="row">
             <div class="col-lg-12">
-                <h2 class="page-header">Самые популярные модели</h2>
+                <h2 class="page-header">Популярные модели</h2>
             </div>
             <div class="col-md-4 col-sm-6">
             	<h3 class="text-center"> <small>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
