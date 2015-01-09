@@ -38,8 +38,8 @@
         <!-- Page Heading/Breadcrumbs -->
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">Globalstar
-                    <small>Оператор</small>
+                <h1 class="page-header">Оператор Globalstar
+                    <small>Информация, тарифы, зона покрытия</small>
                 </h1>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
@@ -67,6 +67,8 @@
                 <ul id="myTab" class="nav nav-tabs nav-justified">
                     <li class="active"><a href="#service-one" data-toggle="tab"><i class="glyphicon glyphicon-info-sign"></i> Общее</a>
                     </li>
+                    <li class=""><a href="#service-sim" data-toggle="tab"><i class="glyphicon glyphicon-signal"></i> Купить сим-карту</a>
+                    </li>
                     <li class=""><a href="#service-two" data-toggle="tab"><i class="fa fa-database"></i> Тарифы по предоплате</a>
                     </li>
                     <li class=""><a href="#service-three" data-toggle="tab"><i class="fa fa-database"></i> Контрактные тарифы</a>
@@ -84,6 +86,12 @@
 					В Азии - не работает: Пакистан, Индия, Бангладеш, все страны Юго-Восточной Азии.</p>
 					<p>Качество голосовой связи отличное. На территории РФ, кроме заполярных областей, спутниковый телефон видит сразу три спутника в единицу времени. </p>
        
+                    </div>
+                    <div class="tab-pane fade" id="service-sim">
+                    	<br>
+                   		 <div class="col-lg-12" align="center">
+							<button type="button" class="btn btn-primary navbar-btn" data-toggle="modal" data-target="#GlobalSim">Купить sim-карту Globalstar</button>
+						</div>
                     </div>
                     <div class="tab-pane fade" id="service-two">
                         <h4>Тарифы по предоплате</h4>
@@ -205,10 +213,6 @@
 						</div>
                     </div>
                 </div>
-                <br>
-                <div class="col-lg-12" align="center">
-				<button type="button" class="btn btn-primary navbar-btn" data-toggle="modal" data-target="#GlobalSim">Купить sim-карту Globalstar</button>
-				</div>
             </div>
         </div>
         

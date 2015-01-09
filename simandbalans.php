@@ -71,7 +71,7 @@
                     <img class="img-responsive img-rounded" src="img/balans.jpg" alt="">
                 </a>
                 <h3 align="center">
-                    <a href="balans.php">Пополнить сим-карту</a>
+                    Пополнить счет: <br> <a href="balans.php">Iridium <br> Inmarsat <br> Thuraya <br> Globalstar</a>
                 </h3>
             
             </div>

@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Cпутниковая связь Iridium. Телефоны, подключение, пополение.">
+    <meta name="description" content="Cпутниковая связь Iridium. Телефоны, подключение, пополение, тарифы.">
     <meta name="keywords" content="Iridium, тарифы Иридиум, подключение Iridium, цены Iridium, сим-карта Iridium, ваучер Iridium, пополнение Iridium.">
 
     <title>Спутниковая связь Iridium, тарифы Иридиум</title>
@@ -38,8 +38,8 @@
         <!-- Page Heading/Breadcrumbs -->
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">Iridium
-                    <small>Оператор</small>
+                <h1 class="page-header">Оператор Iridium
+                    <small>Информация, тарифы, зона покрытия</small>
                 </h1>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
@@ -66,6 +66,8 @@
 
                 <ul id="myTab" class="nav nav-tabs nav-justified">
                     <li class="active"><a href="#service-one" data-toggle="tab"><i class="glyphicon glyphicon-info-sign"></i> Общее</a>
+                    </li>
+                    <li class=""><a href="#service-sim" data-toggle="tab"><i class="glyphicon glyphicon-signal"></i> Купить сим-карту</a>
                     </li>
                     <li class=""><a href="#service-two" data-toggle="tab"><i class="fa fa-database"></i> Тарифы по предоплате</a>
                     </li>
@@ -94,6 +96,13 @@
 
 						<p>Флагманом линейки Иридиум является <a href="Iridium-9575-Extreme.php">Iridium 9575 Extreme</a>, на данный момент это самый защищенный спутниковый телефон в мире, при этом достаточно компактный. Помимо телефонов, Иридиум выпускает оборудования для спутниковой связи на воде, земле и в воздухе и конечно же оборудования для спутникового интернета и трэкинга.
 						Тарифы Иридиум, качественное оборудование и надежность проверенная десятилетиями позволяет Iridium прочно удерживать первенство в операторах спутниковой связи.</p>       
+                    </div>
+                    <div class="tab-pane fade" id="service-sim">
+                    	<br>
+                   		 <div class="col-lg-12" align="center">
+                   		 	<p>Саму Sim-карту Вы получаете бесплатно, оплачивается только эфирное время. </p>
+							<button type="button" class="btn btn-primary navbar-btn" data-toggle="modal" data-target="#IridiumSim">Купить sim-карту Iridium</button>
+						</div>
                     </div>
                     <div class="tab-pane fade" id="service-two">
                         <h4>Тарифы по предоплате</h4>
@@ -195,10 +204,6 @@
 						</div>
                     </div>
                 </div>
-				        <br />
-				<div class="col-lg-12" align="center">
-				<button type="button" class="btn btn-primary navbar-btn" data-toggle="modal" data-target="#IridiumSim">Купить sim-карту Iridium</button>
-				</div>
             </div>
         </div>
 

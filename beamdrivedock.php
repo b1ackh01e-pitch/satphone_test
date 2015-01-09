@@ -44,7 +44,7 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li><a href="Iridium-9575-Extreme.php">Iridium 9575 Extreme</a>
+                    <li><a href="accessories.php">Аксессуары</a>
                     </li>
                     <li class="active">Beam DriveDOCK Extreme</li>
                 </ol>

@@ -38,8 +38,8 @@
         <!-- Page Heading/Breadcrumbs -->
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">Thuraya
-                    <small>Оператор</small>
+                <h1 class="page-header">Оператор Thuraya
+                    <small>Информация, тарифы, зона покрытия</small>
                 </h1>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
@@ -67,6 +67,8 @@
                 <ul id="myTab" class="nav nav-tabs nav-justified">
                     <li class="active"><a href="#service-one" data-toggle="tab"><i class="glyphicon glyphicon-info-sign"></i> Общее</a>
                     </li>
+                    <li class=""><a href="#service-sim" data-toggle="tab"><i class="glyphicon glyphicon-signal"></i> Купить сим-карту</a>
+                    </li>
                     <li class=""><a href="#service-two" data-toggle="tab"><i class="fa fa-database"></i> Тарифы по предоплате</a>
                     </li>
                     <li class=""><a href="#service-three" data-toggle="tab"><i class="fa fa-database"></i> Контрактные тарифы</a>
@@ -86,6 +88,13 @@
 						<p> <a href="Thuraya-XT-Dual.php">Thuraya XT Dual</a> от Турайя первый спутниковый телефон позволяющий использовать в одном телефоне спутниковую и GSM связь. Это еще раз подчеркивает уровень и качество компании. Из-за особенностей спутниковых телефонов Thuraya они работает гораздо лучше в помещениях, чем аналоги.</p>
 						<p> Это отличный выбор, как для наземных, так и для морских путешествий или деловых поездок в регионе обслуживания, Thuraya всегда внедряет передовые технологии и это позволяет быть уверенными в качестве и надежности связи. </p>
 						<p> Оставайтесь на связи вместе с Thuraya! </p>
+                    </div>
+                    <div class="tab-pane fade" id="service-sim">
+                    <br>
+                    <div class="col-lg-12" align="center">
+                    <p> Стоимость Sim-карты — 90$, на счету 20 минут, срок действия 2 года. </p>
+						<button type="button" class="btn btn-primary navbar-btn" data-toggle="modal" data-target="#ThurayaSim">Купить sim-карту Thuraya</button>
+					</div>
                     </div>
                     <div class="tab-pane fade" id="service-two">
                         <h4>Тарифы по предоплате</h4>
@@ -193,10 +202,6 @@
 						</div>
                     </div>
                 </div>
-					<br />
-					<div class="col-lg-12" align="center">
-					<button type="button" class="btn btn-primary navbar-btn" data-toggle="modal" data-target="#ThurayaSim">Купить sim-карту Thuraya</button>
-					</div>
             </div>
         </div>
 

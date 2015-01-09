@@ -58,12 +58,34 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/beamdrivedock/prev.png" alt="beam drivedock">
                     <div class="caption">
-                        <h3><small>Док-станция для Iridium 9575</small> <br>Beam DriveDOCK Extreme</h3>
+                        <h3><small>Автокомплект для Iridium 9575</small> <br>Beam DriveDOCK Extreme</h3>
                        
                     </div>
                 </div>
                 </a>
             </div>
+            <div class="col-md-4 text-center">
+            <a href="9575-litedock.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/6.jpg" alt="9575 office">
+                    <div class="caption">
+                        <h3><small>Док-станция для Iridium 9575</small> <br> Beam LiteDOCK Extreme</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            
+            <div class="col-md-4 text-center">
+            <a href="isatdock.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/8.jpg" alt="IsatDock2">
+                    <div class="caption">
+                        <h3><small>Офисный комплект для iSatPhone 2</small> <br> IsatDock2 PRO</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            
             <div class="col-md-4 text-center">
             <a href="allpowers.php">
                 <div class="thumbnail">
