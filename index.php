@@ -136,22 +136,22 @@
        			 <h2 class="page-header">Операторы</h2>
 					<div class="col-md-3 col-sm-4">
 						<a href="iridium.php">
-								<img class="img-responsive img-portfolio img-hover" src="img/logo/iridium.png" alt="Спутниковая накладка Thuraya-SatSleeve">
+								<img class="img-responsive img-portfolio img-hover" src="img/logo/iridium.png" alt="Iridium">
 						</a>		
 					</div>
 					<div class="col-md-3 col-sm-4">
 					 	<a href="inmarsat.php">
-								<img class="img-responsive img-portfolio img-hover" src="img/logo/inmarsat.png" alt="Спутниковая накладка Thuraya-SatSleeve">
+								<img class="img-responsive img-portfolio img-hover" src="img/logo/inmarsat.png" alt="Inmarsat">
 						</a>		
 					</div>
 					<div class="col-md-3 col-sm-4">
 						<a href="thuraya.php">
-								<img class="img-responsive img-portfolio img-hover" src="img/logo/thuraya.png" alt="Спутниковая накладка Thuraya-SatSleeve">
+								<img class="img-responsive img-portfolio img-hover" src="img/logo/thuraya.png" alt="Thuraya">
 						</a>		
 					</div>
 					<div class="col-md-3 col-sm-4">
 						<a href="globalstar.php">
-								<img class="img-responsive img-portfolio img-hover" src="img/logo/globalstar.jpg" alt="Спутниковая накладка Thuraya-SatSleeve">
+								<img class="img-responsive img-portfolio img-hover" src="img/logo/globalstar.jpg" alt="Globalstar">
 						</a>		       
 					</div>
    			   </div>
