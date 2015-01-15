@@ -6,10 +6,10 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Доставка спутниковых телефонов Thuraya, Inmarsat, Iridium Globalstar по всей Украине">
+    <meta name="description" content="Доставка спутниковых телефонов Thuraya, Inmarsat, Iridium Globalstar по всей Украине. Спутниковое оборудование.">
     <meta name="keywords" content="купить Iridium в украине, спутниковый телефон, спутниковые телефоны киев, спутниковые телефоны одесса, купить спутниковый телефон, inmarsat, thuraya, globlastar">
 
-    <title>Контакты</title>
+    <title>Спутниковые телефоны в Украине</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -59,7 +59,7 @@
         </div>
             <div class="col-md-8">
                 <!-- Embedded Google Map -->
-                <iframe src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d5329274.127392876!2d31.835717725000023!3d49.29184550434583!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sru!2sru!4v1412064486439" width="600" height="450" frameborder="0" style="border:0"></iframe>
+                <iframe src="https://www.google.com/maps/d/embed?mid=zL5uP6C9sx6o.kTQfUMvL4psA" width="740" height="480"></iframe>
                 </div>
             <!-- Contact Details Column -->
             <div class="col-md-4">

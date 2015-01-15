@@ -45,6 +45,8 @@
                     <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Inmarsat</li>
+                    <li style="float:right"><a href="balans.php">Пополнить счет Inmarsat</a></li>
+                    <li style="float:right"><a href="inmarsat-product.php">Оборудование Inmarsat</a></li>
                 </ol>
             </div>
         </div>

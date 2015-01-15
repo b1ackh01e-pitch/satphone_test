@@ -45,6 +45,8 @@
                     <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Globalstar</li>
+                    <li style="float:right"><a href="balans.php">Пополнить счет Globalstar</a></li>
+                    <li style="float:right"><a href="globalstar-product.php">Оборудование Globalstar</a></li>
                 </ol>
             </div>
         </div>

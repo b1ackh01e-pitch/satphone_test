@@ -9,8 +9,8 @@
     <meta name="msvalidate.01" content="346EDE379B6DBC08498E0B04EDFB76F1" />
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
-    <meta name="description" content="Лучшие цены на спутниковые телефоны и оборудование Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны Iridium 9555, Iridium 9575, Thuraya XT, Inmarsat IsatPhone 2, Satsleeve, GSP-1700, Globalstar">
-    <meta name="keywords" content="спутниковый телефон, купить спутниковый телефон, спутниковый телефон цена, спутниковый телефон iridium, спутниковый телефон иридиум, спутниковый телефон 9555, Iridium 9575, Thuraya XT, Inmarsat, globalstar">
+    <meta name="description" content="Лучшие цены на спутниковые телефоны и оборудование Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны в Киеве Iridium 9555, Iridium 9575, Thuraya XT, Inmarsat IsatPhone 2, Satsleeve, GSP-1700, Globalstar">
+    <meta name="keywords" content="спутниковый телефон в Киеве, купить спутниковый телефон, спутниковый телефон цена, спутниковый телефон iridium, спутниковый телефон иридиум, спутниковый телефон 9555, Iridium 9575, Thuraya XT, Inmarsat, globalstar">
 
     <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar | Satphone</title>
     <link rel="shortcut icon" href="favicon.ico"></link>
@@ -51,7 +51,7 @@
                 <div class="fill" style="background-image:url('img/slidex.jpeg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковые телефоны</h2>
-                    <h4>У нас можно купить спутниковый телефон по лучшим ценам в Украине. <br> Подбор, сервис, поддержка.</h4>
+                    <h4>У нас можно купить спутниковый телефон по лучшим ценам в Украине. <br> Подбор, сервис, поддержка. В Киеве, Одессе. Доставка по Украине.</h4>
                 </div>
             </div>
             <div class="item">
@@ -131,6 +131,31 @@
         <!-- /.row -->
         <!-- Portfolio Section -->
         <div class="row">
+   		 <div class="col-lg-12">
+       		
+       			 <h2 class="page-header">Операторы</h2>
+					<div class="col-md-3 col-sm-4">
+						<a href="iridium.php">
+								<img class="img-responsive img-portfolio img-hover" src="img/logo/iridium.png" alt="Спутниковая накладка Thuraya-SatSleeve">
+						</a>		
+					</div>
+					<div class="col-md-3 col-sm-4">
+					 	<a href="inmarsat.php">
+								<img class="img-responsive img-portfolio img-hover" src="img/logo/inmarsat.png" alt="Спутниковая накладка Thuraya-SatSleeve">
+						</a>		
+					</div>
+					<div class="col-md-3 col-sm-4">
+						<a href="thuraya.php">
+								<img class="img-responsive img-portfolio img-hover" src="img/logo/thuraya.png" alt="Спутниковая накладка Thuraya-SatSleeve">
+						</a>		
+					</div>
+					<div class="col-md-3 col-sm-4">
+						<a href="globalstar.php">
+								<img class="img-responsive img-portfolio img-hover" src="img/logo/globalstar.jpg" alt="Спутниковая накладка Thuraya-SatSleeve">
+						</a>		       
+					</div>
+   			   </div>
+   			   
             <div class="col-lg-12">
                 <h2 class="page-header">Популярные модели</h2>
             </div>

@@ -119,7 +119,7 @@
 
         <!-- Footer -->
     	<footer>
-		   <?php include ("include/footer.htm"); ?>
+		   <?php include ("../include/footer.htm"); ?>
         </footer>
 
     </div>

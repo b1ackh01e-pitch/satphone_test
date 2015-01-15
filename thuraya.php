@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Спутниковая связь Thuraya (Турайя). Тарифы, подключение, пополнение.">
+    <meta name="description" content="Спутниковая связь Thuraya (Турайя). Тарифы, подключение, пополнение, зона покрытия.">
     <meta name="keywords" content="Thuraya, спутниковый телефон, купить спутниковый телефон, купить спутниковый телефон Thuraya, цены Thuraya">
 
     <title>Спутниковая связь Thuraya</title>
@@ -45,6 +45,8 @@
                     <li><a href="/">Главная</a>
                     </li>
                     <li class="active">Thuraya</li>
+                    <li style="float:right"><a href="balans.php">Пополнить счет Thuraya</a></li>
+                    <li style="float:right"><a href="thuraya-product.php">Оборудование Thuraya</a></li>	
                 </ol>
             </div>
         </div>
@@ -92,13 +94,13 @@
                     <div class="tab-pane fade" id="service-sim">
                     <br>
                     <div class="col-lg-12" align="center">
-                    <p> Стоимость Sim-карты — 90$, на счету 20 минут, срок действия 2 года. </p>
+                    <p> Стоимость Sim-карты — 90$, на счету 20 юнитов = 20 минут, срок действия 2 года. </p>
 						<button type="button" class="btn btn-primary navbar-btn" data-toggle="modal" data-target="#ThurayaSim">Купить sim-карту Thuraya</button>
 					</div>
                     </div>
                     <div class="tab-pane fade" id="service-two">
                         <h4>Тарифы по предоплате</h4>
-                        <p> Стоимость Sim-карты — 90$, срок действия 2 года, на счету 20 минут. <br />
+                        <p> Стоимость Sim-карты — 90$, срок действия 2 года, на счету 20 юнитов = 20 минут. <br />
 						По истечении срока действия – минуты сгорают. <br />
 						Для сохранения минут пополняйте sim-карту новым ваучером и новые минуты прибавятся к тем, что были на карте. <br>
 						Цены на ваучеры для пополнения карты приведены ниже: <br>	
@@ -143,6 +145,42 @@
 						</tr>
 	
 					</table>
+					
+					<hr>
+						
+						<p class="lead" align='center'>Таблица стоимости разговора в юнитах <br> 1 юнит = 1 минута</p>
+						<table class="bordered" align='center' width='80%'>
+                        <thead>
+						<tr>
+						<th> <b>Направление вызова</b> </th>
+						<th> <b>Стоимость в юнитах за минуту</b> </th>
+						</tr>
+						</thead>
+						<tr>
+						<td> Внутри сети Thuraya</td>
+						<td> 1.0 </td>
+						</tr>
+						<tr>
+						<td> Мобильные и стационарные телефоны по всему миру</td>
+						<td> 1.50 </td>
+						</tr>
+						<tr>
+						<td> SMS </td>
+						<td> 0.5 </td>
+						</tr>
+						<tr>
+						<td> На телефоны других спутниковых операторов </td>
+						<td>  5.0 </td>
+						</tr>
+						<tr>
+						<td> Все входящие </td>
+						<td> Бесплатно </td>
+						</tr>
+						<tr>
+						<td> Продления действия sim-карты на 1 год </td>
+						<td> 39 </td>
+						</tr>
+						</table>
                     </div>
                     <div class="tab-pane fade" id="service-three">
                         <h4>Контрактные тарифы</h4>
@@ -163,11 +201,11 @@
 							<td>1,05 $ </td>
 						</tr>   
 						<tr>
-							<td>Исходящие в зону 1</td>        
+							<td>Исходящие в зону Nova</td>        
 							<td>1,7 $ </td>
 						</tr>   
 						<tr>
-							<td>Исходящие в зону 2</td>        
+							<td>Исходящие вне зоны Nova</td>        
 							<td>5,98 $ </td>
 						</tr>   
 						<tr>
@@ -186,7 +224,10 @@
 						<li>номер банковской карты с которой ежемесячно будет сниматься абонплата </li>
 						<li>заполнить контрактную форму</li>
 						</ul>
+						<br>
+						<p class="lead">Страны NOVA Thuraya:</p><p> Albania, Andorra, Armenia, Austria, Azerbaijan, Bangladesh,  Belarus, Belgium, Bhutan, Bosnia Herzegovina, Bulgaria, Burundi,  Cameroon, Croatia, Cyprus, Czech Republic, Denmark, Eritrea, Estonia, Finland, France, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Guinea, Guinea-Equatorial, Guinea-Bissau, Hungary, Iceland, Ireland, Italy, Jordan, Kazakhstan, Kyrgyzstan, Latvia, Liberia, Liechtenstein, Lithuania, Luxembourg, Macedonia, Malawi, Mali, Malta, Mauritania, Moldova, Monaco, Montenegro, Morocco, Mozambique, Nepal, Netherlands, Norway, Oman, Poland, Portugal, Romania, RwandaSenegal, Serbia, Sierra Leone, Slovakia, Slovenia, Somalia, Spain, Sweden, Switzerland, Syria, Tajikistan, Tunisia, Turkey, Turkmenistan,	Uganda, Ukraine, United Kingdom, Uzbekistan.</p>
                     </div>
+                    
                     <div class="tab-pane fade" id="service-four">
                         <h4>Зона покрытия</h4>
                         

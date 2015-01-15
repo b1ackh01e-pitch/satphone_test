@@ -59,7 +59,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Инмарсат">
                     <div class="caption">
-                        <h3> Inmarsat iSatHub iSavi</h3>
+                        <h3><small>Мобильный спутниковый терминал </small><br> Inmarsat iSatHub iSavi</h3>
                     </div>
                 </div>
                 </a>
@@ -69,7 +69,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="Иридиум">
                     <div class="caption">
-                        <h3> Iridium Go </h3>
+                        <h3><small>Мобильный спутниковый терминал </small><br> Iridium Go </h3>
                     </div>
                 </div>
                 </a>
@@ -79,7 +79,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 700/prev.jpg" alt="">
                     <div class="caption">
-                        <h3> BGAN Explorer 700 </h3>
+                        <h3><small>Спутниковый терминал </small><br> BGAN Explorer 700 </h3>
                     </div>
                 </div>
                 </a>
@@ -89,7 +89,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="">
                     <div class="caption">
-                        <h3>BGAN Explorer 500</h3>
+                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 500</h3>
                     </div>
                 </div>
                 </a>
@@ -99,7 +99,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 300/prev.jpg" alt="">
                     <div class="caption">
-                        <h3>BGAN Explorer 300</h3>
+                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 300</h3>
                     </div>
                 </div>
                 </a>
