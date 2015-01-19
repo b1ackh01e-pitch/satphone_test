@@ -96,6 +96,16 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="thuraya-xt-lite.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="GSP-1700.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/GSP-1700/prev.jpg" alt="">

@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Купить спутниковый телефон Thuraya XT ЛУЧШАЯ ЦЕНА">
+    <meta name="description" content="Купить спутниковый телефон Thuraya XT ЛУЧШАЯ ЦЕНА. Описание, характеристики. Аренда.">
     <meta name="author" content="купить спутниковый телефон, Thuraya, Thuraya XT, Турайя, Турая, спутниковый телефон украина, купить спутниковый телефон в одессе, спутниковый телефон киев купить">
 
     <title>Спутниковый телефон Thuraya XT</title>

@@ -212,6 +212,9 @@
             <div class="col-lg-12">
                 <h2 class="page-header">Qualcomm GSP-1700 Globalstar  <span class="label label-danger"> Хит</span></h2>
             </div>
+            <div class="col-md-4" style="margin-left:100px">
+                <img class="img-responsive" src="img/gs1.jpg" alt="">
+            </div>
             <div class="col-md-6">
                 <ul>
                 	<li><strong>Невозможно прослушать на территории Украины</strong></li>
@@ -224,12 +227,28 @@
                     <li>Возможность работы с e-mail, интернет и отправление файлов</li>
                     <li>Надежность связи Globalstar (Глобалстар)</li>
                 </ul>
-                <br />
-                <br />
                 <p style="text-align:center"><a href="GSP-1700.php" class="btn btn-primary btn-lg">Подробнее</a></p>
             </div>
-            <div class="col-md-4" style="margin-left:100px">
-                <img class="img-responsive" src="img/gs1.jpg" alt="">
+            
+            <div class="col-lg-12">
+                <h2 class="page-header"><span style="margin-left:105px">Thuraya XT Lite</span>  <span class="label label-danger">New</span></h2>
+            </div>
+            <div class="col-md-4" style="margin-left:85px">
+                <img class="img-responsive" src="img/Thuraya XT Lite/1.jpg" alt="">
+            </div>
+            <div class="col-md-6" style="margin-left:15px">
+                <ul>
+                	<li>Компактные габариты</li>
+                	<li>Вес: 186 гр.</li>
+                	<li>Время работы от аккумулятора до 6 часов в разговоре и до 80 часов в режиме ожидания</li>
+                    <li>Качество компании Thuraya</li>
+                    <li>Доступная спутниковая связь Thuraya в более чем 160 странах</li>
+                    <li>Простота в использовании</li>
+                    <li>Прием звонков и данных со спрятанной антенной</li>
+                    <li>Всенаправленная антенна</li>
+                    <li>Цена-качество</li>
+                </ul>
+                <p style="text-align:center"><a href="thuraya-xt-lite.php" class="btn btn-primary btn-lg">Подробнее</a></p>
             </div>
             
         </div>     

@@ -56,7 +56,17 @@
         <!-- Team Members -->
         <div class="row">
             <div class="col-lg-12">
-             <p>Thuraya производит доступное и качественное оборудование спутниковой связи. Флагманов в линейке телефонов является <b>Thuraya XT</b> и <b>Thuraya XT Dual</b>. В области спутникового интернета Thuraya предлагает проверенный и надежный терминал <b>Thuraya IP</b>. Изюминковый в оборудовании данного оператора является спутниковая накладка для Samsung Galaxy и Iphone, под названием <b>Thuraya Satsleeve</b>.</p>
+             <p>Thuraya производит доступное и качественное оборудование спутниковой связи. Флагманов в линейке телефонов является <b>Thuraya XT</b> и <b>Thuraya XT Dual</b>. В области спутникового интернета Thuraya предлагает проверенный и надежный терминал <b>Thuraya IP</b>. Изюминковый в оборудовании данного оператора является спутниковая накладка для Samsung Galaxy и Iphone, под названием <b>Thuraya Satsleeve</b>. И новинка 2015 года — Thuraya XT Lite, самый дешевый и компактный спутниковый телефон.</p>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="thuraya-xt-lite.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
+                    </div>
+                </div>
+                </a>
             </div>
             <div class="col-md-4 text-center">
             <a href="Thuraya-XT.php">
