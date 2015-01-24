@@ -10,7 +10,7 @@
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
     <meta name="description" content="Лучшие цены на спутниковые телефоны и оборудование Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны в Киеве, в Украине, в Одессе Iridium 9555, Iridium 9575, Thuraya XT, Inmarsat IsatPhone 2, Satsleeve, GSP-1700, Globalstar">
-    <meta name="keywords" content="спутниковый телефон в Киеве, купить спутниковый телефон, спутниковый телефон цена, спутниковый телефон iridium, спутниковый телефон иридиум, спутниковый телефон 9555, Iridium 9575, Thuraya XT, Inmarsat, globalstar">
+    <meta name="keywords" content="спутниковый телефон в Киеве, купить спутниковый телефон, спутниковый телефон цена, спутниковый телефон iridium, спутниковый телефон 9555, Iridium 9575, Thuraya XT, Inmarsat, globalstar">
 
     <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar | Satphone</title>
     <link rel="shortcut icon" href="favicon.ico"></link>
@@ -231,7 +231,7 @@
             </div>
             
             <div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:105px">Thuraya XT Lite</span>  <span class="label label-danger">New</span></h2>
+                <h2 class="page-header"><span style="margin-left:0px"><small>Новинка 2015 года!</small> Thuraya XT Lite</span>  <span class="label label-danger">New</span></h2>
             </div>
             <div class="col-md-4" style="margin-left:85px">
                 <img class="img-responsive" src="img/Thuraya XT Lite/1.jpg" alt="">
@@ -249,6 +249,26 @@
                     <li>Цена-качество</li>
                 </ul>
                 <p style="text-align:center"><a href="thuraya-xt-lite.php" class="btn btn-primary btn-lg">Подробнее</a></p>
+            </div>
+            
+            <div class="col-lg-12">
+                <h2 class="page-header"><span style="margin-left:0px">Iridium 9575 + 500 min</span>  <span class="label label-danger">Акция</span></h2>
+            </div>
+            <div class="col-md-4" style="margin-left:85px">
+                <img class="img-responsive" src="img/PackExtreme-64.png" alt="">
+            </div>
+            <div class="col-md-6" style="margin-left:15px">
+                <p class="lead">Акционное предложение от Iridium:</p>
+                <p>Спутниковый телефон Iridium 9575 с сим-картой и ваучером на 500 минут по цене <b>2090 $</b>, <del>вместо 2341 $</del>. Количество акционных предложений ограничено. </p>
+                <ul>
+                	<li>Уже в наличии</li>
+                	<li>Самый защищенный спутниковый телефон</li>
+                	<li>500 минут эфирного времени</li>
+                	<li>100% покрытие Земли</li>
+                    <li>Надежность и качество Иридиум</li>
+                </ul>
+                <br>
+                <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-warning btn-lg">Купить</a></p>
             </div>
             
         </div>     
