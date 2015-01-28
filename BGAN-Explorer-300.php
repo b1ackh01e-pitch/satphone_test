@@ -44,6 +44,8 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
+                    <li><a href="internet.php">Спутниковый интернет</a>
+                    </li>
                     <li class="active">Cпутниковый терминал BGAN Explorer 300</li>
                 </ol>
             </div>
@@ -65,13 +67,13 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img/BGAN Explorer 300/1.jpg" alt="Thuraya XT">
+                            <img class="img-responsive" src="img/BGAN Explorer 300/1.jpg" alt="Bgan 300">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/BGAN Explorer 300/2.jpg" alt="Thuraya XT">
+                            <img class="img-responsive" src="img/BGAN Explorer 300/2.jpg" alt="Bgan 300">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/BGAN Explorer 300/3.jpg" alt="Thuraya XT">
+                            <img class="img-responsive" src="img/BGAN Explorer 300/3.jpg" alt="Bgan 300">
                         </div>
                     </div>
                     
@@ -190,11 +192,9 @@
 
             <div class="col-md-4">
                 <h3>Описание модели</h3>
-                <p> 
-				Инмарсат Thrane & Thrane
-				В серии EXPLORER появился новейший терминал BGAN, одна из самых компактных моделей от производителей Инмарсат Thrane & Thrane. 
-				<br />
-				<br />
+                
+                <p>Терминал спутниковой связи Thrane&Thrane Explorer 300 (BGAN - Broadband Global Area Network) это компактный и прочный терминал широкополосной связи Inmarsat. Поддерживает возможность передачи СМС, факсов, голосовой связи и данных. Bgan 300 обеспечивает стабильное и качественное подключение к сети и может функционировать в самых неблагоприятных условиях, при этом сеть Inmarsat имеет глобальное покрытие, по-этому пользуется хорошим спросом для военных целей и у служб спасения по всему миру. Вес терминала составляет 1,4 кг, а по размерам сопоставим с небольшим нэтбуком. Для работы не обязателен внешний источник питания, терминал оснащен батареей от которой может работать до 3,5 часов в режиме использования или до 36 часов в режиме ожидания. Скорость прием/передачи данных 384 Кбит/с /240 Кбит/с. Поддерживает интерфейсы RJ-11 (проводной телефон), Bluetooth, и Ethernet (RJ-45). </p>
+                <p>Благодаря портативности Explorer 300 отлично подходит для промышленных целей, аварийных служб, военных и любым организациям, которым необходим стабильный и качественный доступ к интернету и голосой связи независимо от внешних условий. </p>
 				<b>Основные преимущества:</b>
 				<ul>
 				<li> Передача данных осуществляется со скоростью 384/240 кбит/сек; </li>
@@ -213,7 +213,7 @@
                 </p>
             </div>
             <div class="col-md-4">
-                <h3>В комплект входит</h3>
+                <b>В комплект входит</b>
                 <ul>
                 	 <li>Терминал EXPLORER™ 300;</li>
                 	  <li>Литий–ионный аккумулятор;</li>

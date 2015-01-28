@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="">
-    <meta name="keywords" content="Bgan, Bgan 700">
+    <meta name="keywords" content="">
 
     <title>Cпутниковый терминал BGAN Explorer 700</title>
 
@@ -44,6 +44,8 @@
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
+                    </li>
+                    <li><a href="internet.php">Спутниковый интернет</a>
                     </li>
                     <li class="active">Cпутниковый терминал BGAN Explorer 700</li>
                 </ol>
