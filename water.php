@@ -46,7 +46,7 @@
                     </li>
                      <li><a href="wae.php">Спутниковое оборудование</a>
                     </li>
-                    <li class="active">Спутниковое оборудование для работы на воде</li>
+                    <li class="active">Спутниковое оборудование для моря</li>
                 </ol>
             </div>
         </div>
@@ -83,6 +83,36 @@
                     <img class="img-responsive" src="img/Iridium Aurora/prev.jpg" alt="">
                     <div class="caption">
                         <h3><small>Морской WiFi Терминал</small><br> Iridium Aurora</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="sailor-150.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/water/sailor250-prev.png" alt="">
+                    <div class="caption">
+                        <h3><small>Морской терминал</small><br> Cobham Sailor 150</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="sailor-250.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/water/sailor150-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Морской терминал</small><br> Cobham Sailor 250</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="sailor-500.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/water/sailor500-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Морской терминал</small><br> Cobham Sailor 500</h3>
                     </div>
                 </div>
                 </a>

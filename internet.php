@@ -63,7 +63,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Инмарсат">
                     <div class="caption">
-                        <h3><small>Мобильный спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Мобильный спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
                        
                     </div>
                 </div>
@@ -74,7 +74,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya Hot Spot/prev.jpg" alt="Турайя">
                     <div class="caption">
-                        <h3><small>Мобильный спутниковый Wi-Fi</small> <br> Thuraya Hot Spot <br> </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Мобильный спутниковый Wi-Fi</small> <br> Thuraya Hot Spot <br> </h3>
 					</div>
                 </div>
                 </a>
@@ -84,7 +84,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="Иридиум">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small> <br> Iridium Go </h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал </small> <br> Iridium Go </h3>
                     </div>
                 </div>
                 </a>
@@ -94,7 +94,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya IP/prev.jpg" alt="Турая">
                     <div class="caption">
-                        <h3><small>Спутниковый модем </small> <br> Thuraya IP </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый модем </small> <br> Thuraya IP </h3>
                     </div>
                 </div>
                 </a>
@@ -104,7 +104,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya SM – 2500 Module/prev.jpg" alt="Thuraya">
                     <div class="caption">
-                        <h3><small>Модем</small> <br> Thuraya SM – 2500 Module </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Модем</small> <br> Thuraya SM – 2500 Module </h3>
                     </div>
                 </div>
                 </a>
@@ -114,7 +114,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 300/prev.png" alt="Bgan">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал</small> <br> BGAN Explorer 300</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small> <br> BGAN Explorer 300</h3>
                     </div>
                 </div>
                 </a>
@@ -124,7 +124,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="Bgan">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал</small> <br> BGAN Explorer 500</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small> <br> BGAN Explorer 500</h3>
                     </div>
                 </div>
                 </a>
@@ -134,7 +134,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 700/prev.jpg" alt="Bgan">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал</small> <br> BGAN Explorer 700</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small> <br> BGAN Explorer 700</h3>
                     </div>
                 </div>
                 </a>
