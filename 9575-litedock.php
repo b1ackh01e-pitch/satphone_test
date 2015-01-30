@@ -150,7 +150,7 @@
         
             </div>
             
-            <form method="post" action="zakaz.php">
+            <form method="post" action="../bin/zakaz.php">
            <input type="hidden" name="zakaz_type" value="BeamLiteExtreme">
            <input type="hidden" name="tovar" value="">
            <input type="hidden" name="tovar_url" value="">

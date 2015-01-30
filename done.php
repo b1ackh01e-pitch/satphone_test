@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Спутниковый телефоны Thuraya, Inmarsat, Iridium, Globalstar">
-    <meta name="keywords" content="Thuraya, Inmarsat, Iridium, Globalstar">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
 
    <title>Заказ успешно оформлен</title>
 
@@ -64,7 +64,8 @@
     <!-- Bootstrap Core JavaScript -->
     <script src="js/bootstrap.min.js"></script>
     
-    <script>$(function() {
+    <script>
+    		$(function() {
             	$("input[name=tovar]").val(document.title);
             	$("input[name=tovar_url]").val(document.URL);
             });

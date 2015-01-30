@@ -95,8 +95,8 @@
         
             </div>
             
-            <form method="post" action="zakaz.php">
-           <input type="hidden" name="zakaz_type" value="Sailor150">
+            <form method="post" action="../bin/zakaz.php">
+           <input type="hidden" name="zakaz_type" value="Sailor250">
            <input type="hidden" name="tovar" value="">
            <input type="hidden" name="tovar_url" value="">
             <div class="modal fade" id="Sailor150" tabindex="-1" role="dialog" aria-labelledby="Sailor150Label" aria-hidden="true">
