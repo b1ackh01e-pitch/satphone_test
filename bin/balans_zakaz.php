@@ -5,11 +5,12 @@ $message = $_POST['tovar_url'];
 $tovar = $_POST['zakaz_type'];
 $satphone = $_POST['sat_tel'];
 $operator = $_POST['operator'];
+$time = $_POST['time'];
 	
 // create email body and send it	
 $to = 'info@satphone.com.ua'; // PUT YOUR EMAIL ADDRESS HERE
 $email_subject = "Satphone ваучер:  $tovar"; // EDIT THE EMAIL SUBJECT LINE HERE
-$email_body = "Заказ пополнения онлайн."."Детали:<br>Контактный номер: $phone<br>Оператор: $operator<br>Спутниковый номер: $satphone<br>Товар:\n$message";
+$email_body = "Заказ пополнения онлайн."."Детали:<br>Контактный номер: $phone<br>Оператор: $operator\r\n $time <br>Спутниковый номер: $satphone<br>Товар:\n$message";
 $headers = "From: noreply@satphone.com.ua\n";
 $headers .= "Reply-To: $email_address";	
 

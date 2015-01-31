@@ -275,11 +275,61 @@
         <!-- /.row -->
 
         <hr>
+        
+    <div class="row">
+        <h3>Последние новости и статьи</h3>
+        <br>
+    		<div class="list-group">
+       		 <div class="media">
+			  <div class="pull-left">
+				<a href="#">
+				  <img class="media-object" src="img/blog/Discussion.png" alt="satphone">
+				</a>
+			  </div>
+			  <div class="media-body">
+			  <a href="blog/blog.php" class="list-group-item">
+				<h4 class="media-heading">Мнение о спутниковых телефонах от Марка Вебера</h4>
+				<p >Марк Вебер (Marc Weber) — cпециалист по безопасности, рассуждает о необходимости и полезности спутниковых телефонов в современном мире, сравнивая самые популярные модели спутниковых телефонов и тарифы Iridium, Inmarsat и Globalstar. Подробнее в статье...</p>
+				</a>		
+			  </div>
+			</div>
+			
+			<div class="media">
+			  <div class="pull-left">
+				<a href="#">
+				  <img class="media-object" src="img/blog/iridium.png" alt="satphone">
+				</a>
+			  </div>
+			  <div class="media-body">
+			  <a href="blog/blog-8.php" class="list-group-item">
+				<h4 class="media-heading">Iridium 9575 Extreme. Возможности и подробное описание.</h4>
+				<p>Самый защищенный спутниковый телефон с максимально возможным покрытием. Купить спутниковый телефон Iridium — означает всегда иметь под рукой надежного партнера. Возможности телефона и варианты эксплуатации в статье. Подробнее...</p>
+				</a>		
+			  </div>
+			</div>
+			
+			<div class="media">
+			  <div class="pull-left">
+				<a href="#">
+				  <img class="media-object" src="img/blog/Logo-Thuraya.png" alt="satphone">
+				</a>
+			  </div>
+			  <div class="media-body">
+			  <a href="blog/blog-6.php" class="list-group-item">
+				<h4 class="media-heading">Обзор спутникового телефона Thuraya XT. Для каких целей стоит купить.</h4>
+				<p>Thuraya XT — это простота и функциональность. Идеальное решение для бизнес-поездок и простых путешествий. И конечно тарифы Thuraya, которые будут радовать не только Вас, но и Ваш кошелек.  Подробнее...</p>
+				</a>		
+			  </div>
+			</div>
+			
+		</div>	
+   		
+   	</div>
 
         <!-- Call to Action Section -->
         <div class="well">
             <div class="row">
-                <div class="col-md-8">
+                <div class="col-lg-8">
                     <p>Если Вы не нашли то, что искали, но всё еще хотите купить спутниковый телефон или спутниковое оборудование — оставьте заявку, мы свяжемся с Вами и найдем решение именно для Вас.</p>
                 </div>
                 <div class="col-md-4">
