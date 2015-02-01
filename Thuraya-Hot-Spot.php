@@ -93,7 +93,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
+                        <span class="price"><sup>$</sup>350<sup></sup></span>
                         <span class="period"><strong>Цена по запросу</strong></span>
                     </div>
                     <ul class="list-group">

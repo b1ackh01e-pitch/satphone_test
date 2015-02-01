@@ -89,6 +89,16 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="iridium-axcesspoint.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/axcesspoint-prev.jpg" alt="axcesspoint">
+                    <div class="caption">
+                        <h3><small>Мобильный Wi-Fi роутер</small> <br> Iridium AxcessPoint </h3>
+					</div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="Iridium-Pilot.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Pilot/prev.jpg" alt="">

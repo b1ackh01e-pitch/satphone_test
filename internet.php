@@ -54,7 +54,7 @@
         <!-- Team Members -->
         <div class="row">
             <div class="col-lg-12">
-             <p>Часто бывает недостаточно просто голосовой связи для обмена информацией в удаленных уголках планеты. В таком случае рассматриваются терминалы спутниковой связи. Под различные задачи, могут подойти различные как по цене, так и по фунциональности спутниковое оборудование. Почти все современные терминалы, такие как <a href="iSatHub.php">Inmarsat iSatHub iSavi</a> или <a href="Iridium-go.php">Iridium Go</a>, имеют возможность работы со спутниковым интернетом и передачей голоса одновременно, что может с легкостью заменить необходимость в покупке спутникового телефона.</p>
+             <p>Часто бывает недостаточно просто голосовой связи для обмена информацией в удаленных уголках планеты. В таком случае рассматриваются терминалы спутниковой связи. Под различные задачи, могут подойти различные как по цене, так и по функциональности спутниковое оборудование. Почти все современные терминалы, такие как <a href="iSatHub.php">Inmarsat iSatHub iSavi</a> или <a href="Iridium-go.php">Iridium Go</a>, имеют возможность работы со спутниковым интернетом и передачей голоса одновременно, что может с легкостью заменить необходимость в покупке спутникового телефона.</p>
              <p>Скорость передачи данных с помощью мобильных спутниковых терминалов за последние несколько лет увеличилась с 9-12 кб/сек до 400 кб/сек и позволяет без проблем использовать спутниковый интернет как для обычной проверки почты, так и для передачи/приема более "тяжелых" массивов информации. Мобильные спутниковые терминалы теперь с легкостью могут поместится в карман и сравнимы с размерами <a href="phone.php">спутниковых телефонов</a>. Спутниковые терминалы позволяют при помощи кабеля или Wi-Fi подключаться к устройству и использовать интернет непосредственно с Вашего компьютера или любого девайса. </p>
              <h2 class="page-header">Мобильные спутниковые терминалы: </h2>
             </div>
@@ -70,22 +70,32 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="Thuraya-Hot-Spot.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Thuraya Hot Spot/prev.jpg" alt="Турайя">
-                    <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Мобильный спутниковый Wi-Fi</small> <br> Thuraya Hot Spot <br> </h3>
-					</div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
             <a href="Iridium-go.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="Иридиум">
                     <div class="caption">
                         <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал </small> <br> Iridium Go </h3>
                     </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="Thuraya-Hot-Spot.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Thuraya Hot Spot/prev.jpg" alt="Турайя">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Мобильный Wi-Fi роутер</small> <br> Thuraya Hot Spot</h3>
+					</div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="iridium-axcesspoint.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/axcesspoint-prev.jpg" alt="axcesspoint">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Мобильный Wi-Fi роутер</small> <br> Iridium AxcessPoint</h3>
+					</div>
                 </div>
                 </a>
             </div>
@@ -120,11 +130,31 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-510.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/earth/explorer-510-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-710.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/earth/explorer-710-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="BGAN-Explorer-500.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="Bgan">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small> <br> BGAN Explorer 500</h3>
+                        <h3><small><span class="label label-danger">Снят с производства</span><br>Спутниковый терминал</small> <br> BGAN Explorer 500</h3>
                     </div>
                 </div>
                 </a>
@@ -134,7 +164,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 700/prev.jpg" alt="Bgan">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small> <br> BGAN Explorer 700</h3>
+                        <h3><small><span class="label label-danger">Снят с производства</span><br>Спутниковый терминал</small> <br> BGAN Explorer 700</h3>
                     </div>
                 </div>
                 </a>

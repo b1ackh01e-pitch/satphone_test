@@ -44,6 +44,8 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
+                    <li><a href="water.php">Спутниковое оборудование для моря</a>
+                    </li>
                     <li class="active">Морской WiFi спутниковый Терминал Iridium Aurora</li>
                 </ol>
             </div>

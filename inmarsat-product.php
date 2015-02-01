@@ -99,11 +99,31 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-510.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/earth/explorer-510-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="BGAN-Explorer-700.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 700/prev.jpg" alt="Bgan">
                     <div class="caption">
                         <h3><small>Спутниковый терминал</small> <br> BGAN Explorer 700</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-710.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/earth/explorer-710-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
                     </div>
                 </div>
                 </a>
@@ -134,6 +154,17 @@
                     <img class="img-responsive" src="img/water/sailor500-prev.jpg" alt="">
                     <div class="caption">
                         <h3><small>Морской терминал</small><br> Cobham Sailor 500</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+             <div class="col-md-4 text-center">
+            <a href="hughes-9450.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/earth/Hughes-9450-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал для транспорта </small> <br> Hughes 9450-C11 </h3>
+                       
                     </div>
                 </div>
                 </a>

@@ -118,6 +118,16 @@
                 </div>
                 </a>
             </div>
+            <div class="col-md-4 text-center">
+            <a href="Thuraya-Hot-Spot.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Thuraya Hot Spot/prev.jpg" alt="Турайя">
+                    <div class="caption">
+                        <h3><small>Мобильный спутниковый Wi-Fi</small> <br> Thuraya Hot Spot <br> </h3>
+					</div>
+                </div>
+                </a>
+            </div>
      </div> 
      <div><p>На сайте представлены только самые популярные модели. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div>
 

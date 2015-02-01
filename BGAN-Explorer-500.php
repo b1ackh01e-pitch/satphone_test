@@ -43,7 +43,7 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li><a href="internet.php">Спутниковый интернет</a>
+                    <li><a href="wae.php">Спутниковое оборудование</a>
                     </li>
                     <li class="active">Cпутниковый терминал BGAN Explorer 500</li>
                 </ol>
@@ -93,8 +93,8 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><sup>$</sup>4100<sup></sup></span>
+                        <span class="period"><strong>Нашли дешевле?</strong> Покажите где и получите дешевле найденного!</span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>

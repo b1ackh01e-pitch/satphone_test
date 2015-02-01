@@ -44,6 +44,8 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
+                    <li><a href="wae.php">Спутниковое оборудование</a>
+                    </li>
                     <li class="active">TranSAT RST620 Fixed Satellite Telephone</li>
                 </ol>
             </div>
