@@ -88,6 +88,16 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="sailor-fleet-one.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/water/sailorfleet-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Морской терминал</small><br> Cobham Sailor Fleet One</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="sailor-150.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/water/sailor250-prev.png" alt="">

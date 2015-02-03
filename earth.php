@@ -38,14 +38,14 @@
         <div class="row">
             <div class="col-lg-12">
                 <h1 class="page-header">
-                    <small>Спутниковое оборудование для транспорта и работы на земле</small>
+                    <small>Спутниковое оборудование для работы на земле</small>
                 </h1>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
                     <li><a href="wae.php">Спутниковое оборудование</a>
                     </li>
-                    <li class="active">Спутниковое оборудование для транспорта и работы на земле</li>
+                    <li class="active">Спутниковое оборудование для работы на земле</li>
                 </ol>
             </div>
         </div>
@@ -120,38 +120,6 @@
                     <img class="img-responsive" src="img/earth/explorer-710-prev.jpg" alt="">
                     <div class="caption">
                         <h3><small>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="Iridium-Pilot.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Iridium Pilot/prev.jpg" alt="">
-                    <div class="caption">
-                        <h3><small>Спутниковый терминал </small> <br> Iridium Pilot </h3>
-                       
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="hughes-9450.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/earth/Hughes-9450-prev.jpg" alt="">
-                    <div class="caption">
-                        <h3><small>Спутниковый терминал для транспорта </small> <br> Hughes 9450-C11 </h3>
-                       
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="TranSAT-RST620.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/TranSAT RST620/prev.jpg" alt="">
-                    <div class="caption">
-                        <h3>TranSAT RST620 Fixed Satellite Telephone</h3>
                     </div>
                 </div>
                 </a>

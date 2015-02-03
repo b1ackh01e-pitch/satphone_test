@@ -46,11 +46,11 @@
                 <h2 class="page-header">Спутниковое оборудование</h2>
             </div>
             <div class="col-md-4 text-center">
-            <a href="earth.php">
+            <a href="transport.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth.jpg" alt="">
                     <div class="caption">
-                        <h3>Для земли и транспорта</h3>
+                        <h3>Для транспорта</h3>
                        
                     </div>
                 </div>
@@ -61,17 +61,17 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/water.jpg" alt="">
                     <div class="caption">
-                        <h3>Для воды </h3>
+                        <h3>Для моря </h3>
                     </div>
                 </div>
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="avia.php">
+            <a href="earth.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/avia.jpg" alt="">
+                    <img class="img-responsive" src="img/zemlia.jpg" alt="">
                     <div class="caption">
-                        <h3>Для авиации </h3>
+                        <h3>Для земли </h3>
                     </div>
                 </div>
                 </a>

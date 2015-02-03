@@ -378,4 +378,14 @@
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>http://satphone.com.ua/sailor-fleet-one.php</loc>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/bgan-explorer-325.php</loc>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
 </urlset>
