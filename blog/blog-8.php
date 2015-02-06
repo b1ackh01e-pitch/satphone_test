@@ -134,7 +134,8 @@
 				<li><a href="blog-6.php">6</a></li>
 				<li><a href="blog-7.php">7</a></li>
 				<li class="active"><span>8 <span class="sr-only">(current)</span></span></li>
-				<li class="disabled"><a href="#"><span aria-hidden="true">&raquo;</span><span class="sr-only">Next</span></a>
+				<li><a href="blog-9.php">9</a></li>
+				<li><a href="blog-9.php"><span aria-hidden="true">&raquo;</span><span class="sr-only">Next</span></a>
 			  </ul>
 			</nav>
 			</div>
