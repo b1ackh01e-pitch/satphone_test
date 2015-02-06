@@ -280,6 +280,21 @@
         <h3>Последние новости и статьи</h3>
         <br>
     		<div class="list-group">
+    		
+    		<div class="media">
+			  <div class="pull-left">
+				<a href="#">
+				  <img class="media-object" src="img/blog/iridium.png" alt="satphone">
+				</a>
+			  </div>
+			  <div class="media-body">
+			  <a href="blog/blog-10.php" class="list-group-item">
+				<h4 class="media-heading">Таблица сравнения самых популярные моделей.</h4>
+				<p>Сравнение самых популярных моделей спутниковых телефонов по основным параметрам. Inmarsat IsatPhone 2, Iridium 9575 Extreme, Iridium 9555 и Thuraya XT какой лучше купить, основные отличия? Подробнее...</p>
+				</a>		
+			  </div>
+			</div>
+			
        		 <div class="media">
 			  <div class="pull-left">
 				<a href="#">
@@ -290,20 +305,6 @@
 			  <a href="blog/blog.php" class="list-group-item">
 				<h4 class="media-heading">Мнение о спутниковых телефонах от Марка Вебера</h4>
 				<p >Марк Вебер (Marc Weber) — специалист по безопасности, рассуждает о необходимости и полезности спутниковых телефонов в современном мире, сравнивая самые популярные модели спутниковых телефонов и тарифы Iridium, Inmarsat и Globalstar. Подробнее в статье...</p>
-				</a>		
-			  </div>
-			</div>
-			
-			<div class="media">
-			  <div class="pull-left">
-				<a href="#">
-				  <img class="media-object" src="img/blog/iridium.png" alt="satphone">
-				</a>
-			  </div>
-			  <div class="media-body">
-			  <a href="blog/blog-8.php" class="list-group-item">
-				<h4 class="media-heading">Iridium 9575 Extreme. Возможности и подробное описание.</h4>
-				<p>Самый защищенный спутниковый телефон с максимально возможным покрытием. Купить спутниковый телефон Iridium — означает всегда иметь под рукой надежного партнера. Возможности телефона и варианты эксплуатации в статье. Подробнее...</p>
 				</a>		
 			  </div>
 			</div>
