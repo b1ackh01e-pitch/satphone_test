@@ -169,8 +169,16 @@
 						<td> 0.5 </td>
 						</tr>
 						<tr>
+						<td> Data/Fax </td>
+						<td> 1.81 </td>
+						</tr>
+						<tr>
+						<td> GMPRS (Internet) </td>
+						<td> 6 unit/mb </td>
+						</tr>
+						<tr>
 						<td> На телефоны других спутниковых операторов </td>
-						<td>  5.0 </td>
+						<td>  8.1 </td>
 						</tr>
 						<tr>
 						<td> Все входящие </td>
