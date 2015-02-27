@@ -77,8 +77,6 @@
                     </li>
                     <li class=""><a href="#service-four" data-toggle="tab"><i class="glyphicon glyphicon-map-marker"></i> Зона покрытия</a>
                     </li>
-                    <li class=""><a href="#service-five" data-toggle="tab"><i class="glyphicon glyphicon-send"></i> Отправить SMS</a>
-                    </li>
                 </ul>
 
                 <div id="myTabContent" class="tab-content">
@@ -196,13 +194,6 @@
                         <p align=center><b>Спутниковая сеть Iridium покрывает 100% Земного шара.</b></p>
                         <div class="col-lg-12" align=center>
 							<img class="img-responsive" src="img/iridiumline.gif" alt="">
-						</div>
-                    </div>
-                    <div class="tab-pane fade" id="service-five">
-                        <h4>Отправить SMS</h4>
-                        <p align=center><b>Перейдя по ссылке вы можете бесплатно отправить смс на любой телефон подключенный к оператору Iridium</b></p>
-                        <div class="col-lg-12" align=center>
-							<a href="http://messaging.iridium.com" target="_blank"><button type="button" class="btn btn-info navbar-btn">Отправить SMS</button></a>
 						</div>
                     </div>
                 </div>

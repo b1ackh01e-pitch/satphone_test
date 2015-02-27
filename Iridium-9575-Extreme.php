@@ -101,7 +101,7 @@
                         <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1490<sup>$</sup></span>
+                        <span class="price"><sup></sup>1440<sup>$</sup></span>
                         <span class="period"><strong>Лучшая цена. Проверено.</strong></span>
                     </div>
                     <ul class="list-group">
@@ -121,8 +121,8 @@
                         <h3 class="panel-title"> Iridium 500 <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>2090<sup>$</sup></span>
-                        <span class="period"><i><del>2341 $</del></i> <br> <strong>экономия 251$</strong></span>
+                        <span class="price"><sup></sup>2020<sup>$</sup></span>
+                        <span class="period"><i><del>2300 $</del></i> <br> <strong>экономия 280$</strong></span>
                     </div>
                     <ul class="list-group">
                     	<li class="list-group-item">Iridium 9575 Extreme</li>

@@ -283,7 +283,7 @@
     		
     		<div class="media">
 			  <div class="pull-left">
-				<a href="#">
+				<a href="blog/blog-10.php">
 				  <img class="media-object" src="img/blog/iridium.png" alt="satphone">
 				</a>
 			  </div>
@@ -297,7 +297,7 @@
 			
        		 <div class="media">
 			  <div class="pull-left">
-				<a href="#">
+				<a href="blog/blog.php">
 				  <img class="media-object" src="img/blog/Discussion.png" alt="satphone">
 				</a>
 			  </div>
@@ -311,7 +311,7 @@
 			
 			<div class="media">
 			  <div class="pull-left">
-				<a href="#">
+				<a href="Thuraya-XT.php">
 				  <img class="media-object" src="img/blog/Logo-Thuraya.png" alt="satphone">
 				</a>
 			  </div>
