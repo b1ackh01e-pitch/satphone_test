@@ -280,6 +280,20 @@
         <h3>Последние новости и статьи</h3>
         <br>
     		<div class="list-group">
+
+            <div class="media">
+              <div class="pull-left">
+                <a href="blog/blog-11.php">
+                  <img class="media-object" src="img/blog/54.jpg" alt="satphone" style="border-radius:20px">
+                </a>
+              </div>
+              <div class="media-body">
+              <a href="blog/blog-11.php" class="list-group-item">
+                <h4 class="media-heading">Спутниковый телефон для похода</h4>
+                <p>Зачем в походе спутниковая связь? Thuraya или Globalstar? <br> Сравнение оптимальных моделей спутниковых телефонов для гор и походов. Подробнее...</p>
+                </a>        
+              </div>
+            </div>    
     		
     		<div class="media">
 			  <div class="pull-left">
