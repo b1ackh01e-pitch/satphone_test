@@ -115,7 +115,7 @@
                                 <li><a href="GSP-1700.php">GSP-1700</a> — 200 грн/сутки
                                 </li>
                                 --------------------------
-                                <li><a href="Iridium-go.php">Iridium Go</a> — 320 грн/сутки
+                                <li><a href="Iridium-go.php">Iridium Go</a> — 300 грн/сутки
                                 </li>
                             </ul>
                         </div>
