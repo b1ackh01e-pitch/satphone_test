@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Спутниковые терминалы, обрудование и телефоны Inmarsat">
+    <meta name="description" content="">
     <meta name="keywords" content="спутниковый интернет, мобильный спутниковый интернет, Inmarsat, Инмарсат, IsatHub, iSavi, Wideye iSavi">
 
     <title>Спутниковый модем iSatHub iSavi Inmarsat | Спутниковый терминал Inmarsat</title>
@@ -93,7 +93,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1750<sup>$</sup></span>
+                        <span class="price"><sup></sup>1700<sup>$</sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> Покажите где, и получите дешевле найденного!</span>
                     </div>
                     <ul class="list-group">
