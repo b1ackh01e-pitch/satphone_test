@@ -408,4 +408,14 @@
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>http://satphone.com.ua/antenna.php</loc>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/phone-bu.php</loc>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
 </urlset>

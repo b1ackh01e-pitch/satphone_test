@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Аксессуары, турайя, глобалстар, иридиум, инмарсат">
-    <meta name="keywords" content="иридиум, инмарсат, турая">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
 
    <title>Аксессуары | Iridium, Thuraya, Inmarsat, Globalstar</title>
 
@@ -54,6 +54,17 @@
         <!-- Team Members -->
         <div class="row">
             <div class="col-md-4 text-center">
+            <a href="antenna.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/antenna.jpg" alt="Антенна для спутникового телефона">
+                    <div class="caption">
+                        <h3><small>Дополнительные антенны для</small> <br>спутниковых телефонов</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
             <a href="beamdrivedock.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/beamdrivedock/prev.png" alt="beam drivedock">
@@ -80,7 +91,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/acc/8.jpg" alt="IsatDock2">
                     <div class="caption">
-                        <h3><small>Офисный комплект для iSatPhone 2</small> <br> IsatDock2 PRO</h3>
+                        <h3><small>Офисный комплект для iSatPhone2</small> <br> IsatDock2 PRO</h3>
                     </div>
                 </div>
                 </a>

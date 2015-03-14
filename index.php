@@ -10,9 +10,9 @@
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
     <meta name="description" content="Лучшие цены на спутниковые телефоны и оборудование Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны в Киеве, в Украине, в Одессе Iridium 9555, Iridium 9575, Thuraya XT, Inmarsat IsatPhone 2, Satsleeve, GSP-1700, Globalstar">
-    <meta name="keywords" content="спутниковый телефон в Киеве, купить спутниковый телефон, спутниковый телефон цена, спутниковый телефон iridium, спутниковый телефон 9555, Iridium 9575, Thuraya XT, Inmarsat, globalstar">
+    <meta name="keywords" content="спутниковый телефон, Iridium, Inmarsat, Thuraya, Globalstar, спутниковый интернет">
 
-    <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar | Satphone</title>
+    <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar | Satphone | Купить спутниковый телефон по лучшим ценам в Украине</title>
     <link rel="shortcut icon" href="favicon.ico"></link>
 
     <!-- Bootstrap Core CSS -->

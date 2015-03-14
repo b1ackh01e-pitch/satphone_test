@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="keywords" content="спутниковый телефон бу">
+
+   <title>Спутниковая связь, спутниковые телефоны Thuraya, Inmarsat, Iridium, Globalstar</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/modern-business.css" rel="stylesheet">
+
+    <!-- Custom Fonts -->
+    <link href="font-awesome-4.1.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+ <?php include ("include/header.htm"); ?>
+
+    <!-- Page Content -->
+    <div class="container">
+
+        <!-- Page Heading/Breadcrumbs -->
+        <div class="row">
+            <div class="col-lg-12">
+                <h1 class="page-header">
+                    <small>Спутниковые телефоны б/у</small>
+                </h1>
+                <ol class="breadcrumb">
+                    <li><a href="/">Главная</a>
+                    </li>
+                    <li class="active">Спутниковые телефоны б/у</li>
+                </ol>
+            </div>
+        </div>
+        <!-- /.row -->
+
+        <!-- Intro Content -->
+        <div class="row">
+            <div class="col-md-12"> 
+                <p>Если у Вас есть ненужный спутниковый телефон или Вы хотите продать спутниковый телефон в рабочем состоянии, мы можем выкупить его на взаимовыгодных условиях. Для этого необходимо прислать нам на почту <b>info@satphone.com.ua</b> фото, IMEI телефона и подробности по вашему аппарату.</p>
+                <p>Мы проверяем все телефоны на предмет происхождения по базам операторов. Не занимаемся крадеными или проблемными аппаратами.</p>
+                <p>Рассматриваем модели всех операторов: Iridium, Inmarsat, Thuraya и Globalstar.</p>
+            </div>
+        </div>
+        <!-- /.row -->
+
+        <!-- Team Members -->
+        <div class="row">
+            <div class="col-lg-12">
+                <h2 class="page-header">Модели в наличии:</h2>
+                <br>
+                <span class="text-center"><h3>На данный момент нет в наличии</h3></span>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+   <?php include ("include/footer.htm"); ?>
+        </footer>
+
+    </div>
+    <!-- /.container -->
+
+    <!-- jQuery Version 1.11.0 -->
+    <script src="js/jquery-1.11.0.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
+
+</body>
+
+</html>
