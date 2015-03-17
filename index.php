@@ -10,7 +10,7 @@
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
     <meta name="description" content="Купить спутниковый телефон Iridium, Inmarsat, Thuraya, Globalstar. Лучшие цены в Украине. Официально, доставка, гарантия, сервис.">
-    <meta name="keywords" content="спутниковый телефон, Iridium, Inmarsat, Thuraya, Globalstar, спутниковый интернет">
+    <meta name="keywords" content="спутниковый телефон, Iridium, Inmarsat, Thuraya, Globalstar">
 
     <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar</title>
     <link rel="shortcut icon" href="favicon.ico"></link>
@@ -160,21 +160,24 @@
                 <h2 class="page-header">Популярные модели</h2>
             </div>
             <div class="col-md-4 col-sm-6">
-            	<h3 class="text-center"> <small>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
+            	<h2 class="text-center"> Thuraya SatSleeve </h2>
+                <br>
                 <a href="Satsleeve.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya-SatSleeve.jpg" alt="Спутниковая накладка Thuraya-SatSleeve">
                 </a>
                 <p class="text-center well"><b>Thuraya SatSleeve</b> с легкостью превращает Ваш iPhone или Samsung Galaxy в полноценный спутниковый смартфон. <br> <a href="Satsleeve.php">Подробнее...</a></p>
             </div>
             <div class="col-md-4 col-sm-6" >
-            <h3 class="text-center"> <small>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
+            <h2 class="text-center"> Iridium 9575 Extreme </h2>
+            <br>
                 <a href="Iridium-9575-Extreme.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extr.png" alt="Спутниковый телефон Iridium 9575 Extreme">
                 </a>
             <p class="text-center well"><b>Iridium 9575</b> самый прочный и надежный спутниковый телефон на данный момент. Создан для экстремальных условий. <br> <a href="Iridium-9575-Extreme.php">Подробнее...</a></p>
             </div>
             <div class="col-md-4 col-sm-6">
-                <h3 class="text-center"> <small>Спутниковый телефон</small> <br> Inmarsat IsatPhone 2 </h3>
+                <h2 class="text-center"> Inmarsat IsatPhone 2 </h2>
+                <br>
                 <a href="IsatPhone2.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/isatphone2.jpg" alt="Спутниковый телефон IsatPhone2">
                 </a>
@@ -184,21 +187,24 @@
         <hr />
         	<div class="row"> 
             <div class="col-md-4 col-sm-6">
-            <h3 class="text-center"> <small>Спутниковый телефон</small> <br> Thuraya XT </h3>
+            <h2 class="text-center"> Thuraya XT </h2>
+            <br>
                 <a href="Thuraya-XT.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya XT.png" alt="Спутниковый телефон Thuraya XT">
                 </a>
         		<p class="text-center well"><b>Thuraya XT</b> — элегантный и функциональный спутниковый телефон бизнес-класса для деловых поездок и туризма. <br> <a href="Thuraya-XT.php">Подробнее...</a></p>
             </div>
             <div class="col-md-4 col-sm-6">
-            <h3 class="text-center"> <small>Спутниковый терминал</small> <br> Iridium Go </h3>
+            <h2 class="text-center">Iridium Go </h2>
+            <br>
                 <a href="Iridium-go.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium_Go_Side_View.jpg" alt="Iridium Go">
                 </a>
             	<p class="text-center well">Спутниковый терминал <b>Iridium Go</b> — обеспечит Вас доступом в интернет и голосовой связью, в любой точке планеты. <br> <a href="Iridium-go.php">Подробнее...</a></p>
             </div>
              <div class="col-md-4 col-sm-6">
-            <h3 class="text-center"> <small>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
+            <h2 class="text-center">Inmarsat iSatHub iSavi </h2>
+            <br>
                 <a href="iSatHub.php">
                     <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Isathub/Isathub.png" alt="Спутниковый терминал Иридиум">
                 </a>
@@ -290,7 +296,7 @@
               <div class="media-body">
               <a href="blog/blog-11.php" class="list-group-item">
                 <h4 class="media-heading">Спутниковый телефон для похода</h4>
-                <p>Зачем в походе спутниковая связь? Thuraya или Globalstar? <br> Сравнение оптимальных моделей спутниковых телефонов для гор и походов. Подробнее...</p>
+                <p>Зачем в походе спутниковая связь? Thuraya или Globalstar? <br> Сравнение оптимальных моделей для гор и походов. Подробнее...</p>
                 </a>        
               </div>
             </div>    
@@ -317,8 +323,8 @@
 			  </div>
 			  <div class="media-body">
 			  <a href="blog/blog.php" class="list-group-item">
-				<h4 class="media-heading">Мнение о спутниковых телефонах от Марка Вебера</h4>
-				<p >Марк Вебер (Marc Weber) — специалист по безопасности, рассуждает о необходимости и полезности спутниковых телефонов в современном мире, сравнивая самые популярные модели спутниковых телефонов и тарифы Iridium, Inmarsat и Globalstar. Подробнее в статье...</p>
+				<h4 class="media-heading">Мнение о спутниковой связи от Марка Вебера</h4>
+				<p >Марк Вебер (Marc Weber) — специалист по безопасности, рассуждает о необходимости и полезности спутниковых телефонов в современном мире, сравнивая самые популярные модели и тарифы Iridium, Inmarsat и Globalstar. Подробнее в статье...</p>
 				</a>		
 			  </div>
 			</div>
@@ -331,7 +337,7 @@
 			  </div>
 			  <div class="media-body">
 			  <a href="blog/blog-6.php" class="list-group-item">
-				<h4 class="media-heading">Обзор спутникового телефона Thuraya XT. Для каких целей стоит купить.</h4>
+				<h4 class="media-heading">Обзор Thuraya XT. Для каких целей стоит купить.</h4>
 				<p>Thuraya XT — это простота и функциональность. Идеальное решение для бизнес-поездок и простых путешествий. И конечно тарифы Thuraya, которые будут радовать не только Вас, но и Ваш кошелек.  Подробнее...</p>
 				</a>		
 			  </div>
