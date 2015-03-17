@@ -133,7 +133,7 @@
         <div class="row">
    		 <div class="col-lg-12">
        		
-       			 <h2 class="page-header">Операторы</h2>
+       			 <h2 class="page-header"><small>Операторы</small></h2>
 					<div class="col-md-3 col-sm-4">
 						<a href="iridium.php">
 								<img class="img-responsive img-portfolio img-hover" src="img/logo/iridium.png" alt="Iridium">
@@ -157,7 +157,7 @@
    			   </div>
    			   
             <div class="col-lg-12">
-                <h2 class="page-header">Популярные модели</h2>
+                <h2 class="page-header"><small>Популярные модели</small></h2>
             </div>
             <div class="col-md-4 col-sm-6">
             	<h2 class="text-center"> Thuraya SatSleeve </h2>
@@ -353,7 +353,7 @@
         <div class="well">
             <div class="row">
                 <div class="col-lg-8">
-                    <p>Если Вы не нашли то, что искали, но всё еще хотите купить спутниковый телефон или спутниковое оборудование — оставьте заявку, мы свяжемся с Вами и найдем решение именно для Вас.</p>
+                    <p>Если Вы не нашли то, что искали, но всё еще хотите <b>купить спутниковый телефон</b> или спутниковое оборудование — оставьте заявку, мы свяжемся с Вами и найдем решение именно для Вас.</p>
                 </div>
                 <div class="col-md-4">
                     <a class="btn btn-lg btn-default btn-block" href="contact.php#sos">Оставить заявку</a>
