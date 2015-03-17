@@ -9,10 +9,10 @@
     <meta name="msvalidate.01" content="346EDE379B6DBC08498E0B04EDFB76F1" />
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
-    <meta name="description" content="Лучшие цены на спутниковые телефоны и оборудование Iridium, Thuraya, Inmarsat, Globalstar. Купить спутниковые телефоны в Киеве, в Украине, в Одессе Iridium 9555, Iridium 9575, Thuraya XT, Inmarsat IsatPhone 2, Satsleeve, GSP-1700, Globalstar">
+    <meta name="description" content="Купить спутниковый телефон Iridium, Inmarsat, Thuraya, Globalstar. Лучшие цены в Украине. Официально, доставка, гарантия, сервис.">
     <meta name="keywords" content="спутниковый телефон, Iridium, Inmarsat, Thuraya, Globalstar, спутниковый интернет">
 
-    <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar | Satphone | Купить спутниковый телефон по лучшим ценам в Украине</title>
+    <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar</title>
     <link rel="shortcut icon" href="favicon.ico"></link>
 
     <!-- Bootstrap Core CSS -->
@@ -213,7 +213,7 @@
                 <h2 class="page-header">Qualcomm GSP-1700 Globalstar  <span class="label label-danger"> Хит</span></h2>
             </div>
             <div class="col-md-4" style="margin-left:100px">
-                <img class="img-responsive" src="img/gs1.jpg" alt="">
+                <img class="img-responsive" src="img/gs1.jpg" alt="GSP-1700">
             </div>
             <div class="col-md-6">
                 <ul>
@@ -234,7 +234,7 @@
                 <h2 class="page-header"><span style="margin-left:0px"><small>Новинка 2015 года!</small> Thuraya XT Lite</span>  <span class="label label-danger">New</span></h2>
             </div>
             <div class="col-md-4" style="margin-left:85px">
-                <img class="img-responsive" src="img/Thuraya XT Lite/1.jpg" alt="">
+                <img class="img-responsive" src="img/Thuraya XT Lite/1.jpg" alt="Thuraya XT Lite">
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <ul>
@@ -255,7 +255,7 @@
                 <h2 class="page-header"><span style="margin-left:0px">Iridium 9575 + 500 min</span>  <span class="label label-danger">Акция</span></h2>
             </div>
             <div class="col-md-4" style="margin-left:85px">
-                <img class="img-responsive" src="img/PackExtreme-64.png" alt="">
+                <img class="img-responsive" src="img/PackExtreme-64.png" alt="Iridium 9575 акция">
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <p class="lead">Акционное предложение от Iridium:</p>
