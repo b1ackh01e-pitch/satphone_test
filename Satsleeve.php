@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Накладка Thuraya Satsleeve превращает Ваш смартфон в полнофункциональный спутниковый телефон">
-    <meta name="keywords" content="Satsleeve, Thuraya Satsleeve, купить thuraya satsleeve, спутниковая накладка на телефон, спутниковая связь, спутниковый Iphone">
+    <meta name="keywords" content="">
 
 
     <title>Спутниковая накладка Thuraya SatSleeve | Спутниковая связь Турайя</title>
@@ -209,7 +209,7 @@
                      <li>Звонки и смс в спутниковом режиме при отсутствии GSM сети.</li>
                     <li>Доступ к электронной почте, социальным сетям, on-line месседжерам, полноценный доступ к интернет страницам.</li>
                     <li>Интеграция с iPhone по Bluetooth с помощью бесплатного приложения SatSleeve App, которое доступно для скачивания в Apple AppStore.</li>
-                    <li>Совместимость с iPhone 5, iPhone 5S, Samsung Galaxy S3 и S4 благодаря сменным адаптерам.</li>
+                    <li>Совместимость с iPhone 4, iPhone 5, Irphone 6 и Samsung Galaxy S3, S4, S5 благодаря сменным адаптерам.</li>
                     <li>Полноценный доступ через приложение к адресной книге для совершения звонков и обмена сообщениями.</li>
                     <li>Поддержка 12 языков в т.ч. русский.</li>
                     <li>Встроенный литий-ионный аккумулятор емкостью 2440 мАч, позволяющий заряжать iPhone.</li>
