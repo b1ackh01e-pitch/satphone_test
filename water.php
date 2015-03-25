@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-   <title>Спутниковая связь, спутниковое оборудование Thuraya, Inmarsat, Iridium</title>
+   <title>Спутниковая связь, спутниковое оборудование для моря</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">

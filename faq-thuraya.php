@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Спутниковые телефоны Iridium 9555, Iridium 9575, Thuraya, Globalstar, Inmarsat">
-    <meta name="keywords" content="iridium 9555, iridium 9575, thuraya xt, спутниковый телефон турайя, isatphone, спутниковый интернет, спутниковый телефон">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
 
     <title>Стоимость спутниковой связи Thuraya, спутниковые телефоны Турая XT, Thuraya Satsleeve</title>
 

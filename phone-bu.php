@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="keywords" content="спутниковый телефон бу">
 
-   <title>Спутниковая связь, спутниковые телефоны Thuraya, Inmarsat, Iridium, Globalstar</title>
+   <title>Спутниковые телефоны б/у. Продажа и выкуп. Iridium, Inmarsat, Thuraya, Globalstar</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
