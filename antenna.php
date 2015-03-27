@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="keywords" content="">
 
-    <title>Дополнительные антенны для спутниковых телефонов Iridium и Thuraya</title>
+    <title>Дополнительные антенны для спутниковых телефонов Iridium и Thuraya </title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
