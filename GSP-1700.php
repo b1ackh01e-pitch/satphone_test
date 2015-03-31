@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Хит продаж спутниковый телефон GSP-1700 Globalstar">
-    <meta name="keywords" content="купить спутниковый телефон, спутниковый телефон украина, спутниковый телефон globalstar, спутниковый телефон GSP 1700, globalstar">
+    <meta name="keywords" content="спутниковый телефон, globalstar, GSP 1700">
 
     <title>Спутниковый телефон GSP-1700 Globalstar</title>
 
@@ -110,19 +110,19 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
+                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>GSP-1700 + 800 min</b> </h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><sup></sup> 999<sup>$</sup></span>
+                        <span class="period"><strong>Акционное предложение</strong></span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item">Качественный сервис</li>
-                   		<li class="list-group-item">Своевременная доставка</li>
-                   		<li class="list-group-item">Хорошие скидки</li>
+                        <li class="list-group-item">Globalstar GSP-1700</li>
+                   		<li class="list-group-item">800 минут эфирного времени</li>
+                   		<li class="list-group-item">Активированная сим-карта</li>
                         <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
-                        <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item">Возможность открытия кредитной линии</li>
+                        <li class="list-group-item">Своевременная доставка</li>
+                        <li class="list-group-item">Качественный сервис</li>
                         <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Globalstar">Заказать</button>
                         </li>
                     </ul>

@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Спутниковый телефон Iridium 9575 Extreme. Защищен, прост и надежен. Спутниковые телефоны и оборудование с доставкой по всему миру. Купить в Киеве, Украине. Лучшие цены.">
-    <meta name="keywords" content="спутниковый телефон, iridium, iridium 9575, iridium extreme, iridium 9575 extreme, спутниковый телефон украина">
+    <meta name="keywords" content="Спутниковый телефон, iridium, iridium 9575, iridium extreme">
 
     <title>Спутниковый телефон Iridium 9575 Extreme | Иридиум 9575</title>
 
@@ -101,7 +101,7 @@
                         <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1440<sup>$</sup></span>
+                        <span class="price"><sup></sup>1400<sup>$</sup></span>
                         <span class="period"><strong>Лучшая цена. Проверено.</strong></span>
                     </div>
                     <ul class="list-group">
@@ -118,7 +118,7 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"> <b>Iridium 500</b> <br /> <span class="label label-success">Скидки</span></h3>
+                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>Iridium + 500 min</b></h3>
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup></sup>2000<sup>$</sup></span>
