@@ -9,6 +9,7 @@
     <meta name="msvalidate.01" content="346EDE379B6DBC08498E0B04EDFB76F1" />
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
+    <meta name='wmail-verification' content='ffd6386bef6b85d72e7c991594008a6b' />
     <meta name="description" content="Купить спутниковый телефон Iridium, Inmarsat, Thuraya, Globalstar. Лучшие цены в Украине. Официально, доставка, гарантия, сервис.">
     <meta name="keywords" content="спутниковый телефон, Iridium, Inmarsat, Thuraya, Globalstar">
 
