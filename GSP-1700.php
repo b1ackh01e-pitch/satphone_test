@@ -110,15 +110,15 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>GSP-1700 + 800 min</b> </h3>
+                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>GSP-1700 + 900 min</b> </h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup> 999<sup>$</sup></span>
+                        <span class="price"><sup></sup>1099<sup>$</sup></span>
                         <span class="period"><strong>Акционное предложение</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Globalstar GSP-1700</li>
-                   		<li class="list-group-item">800 минут эфирного времени</li>
+                   		<li class="list-group-item">900 минут эфирного времени</li>
                    		<li class="list-group-item">Активированная сим-карта</li>
                         <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
                         <li class="list-group-item">Своевременная доставка</li>
@@ -131,21 +131,20 @@
             <div class="col-md-4">
                 <div class="panel panel-primary text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
+                        <h3 class="panel-title"><span class="label label-success">Полный комплект</span> <br> <br> <b>GSP-1700 + 900 min + GIK-1700</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><sup></sup>1700<sup>$</sup></span>
+                        <span class="period"><strong>Вместе — дешевле</strong></span>
                     </div>
                     <ul class="list-group">
+                        <li class="list-group-item">Globalstar GSP-1700</li>
+                   		<li class="list-group-item">900 минут эфирного времени</li>
+                   		<li class="list-group-item">Активная сим-карта</li>
+                        <li class="list-group-item">Автомобильный/морской комплект <a href="gik-1700.php">GIK-1700</a></li>
+                        <li class="list-group-item">Тех. поддержка</li>
+                        <li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Качественный сервис</li>
-                   		<li class="list-group-item">Своевременная доставка</li>
-                   		<li class="list-group-item"><strong>Внушительные</strong> скидки</li>
-                        <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
-                        <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item">Возможность открытия кредитной линии</li>
-                        <li class="list-group-item">"Дружба" с менеджером</li>
-                        <li class="list-group-item">Гибкие подходы к решению проблем</li>
                         <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Globalstar">Заказать</button>
                         </li>
                     </ul>
@@ -198,7 +197,7 @@
 				<p>Спутниковый телефон <b>Globalstar 1700</b> оснащен прогрессивным чипсетом MSM6500 мобильных модемов для использования в перспективных высокоскоростных сетях передачи данных с технологией EV-DO (Evolution Data Optimized - технология сетей мобильной связи третьего поколения (3G), стандартизированная 3GPP2 в рамках развития CDMA 2000 и обеспечивающая высокоскоростную передачу данных со скоростью до 2,4 Мбит/с.</p>
                 <p>Время работы аккумулятора вполне среднестатистическое для спутниковых телефонов, в режиме ожидания — 36 часов; и 4 часа — в режиме разговора.</p> 
                 <p>Высокий уровень сигнала обеспечивается особенностями данного телефона и посредством работы спутников <b>Globalstar</b>, с возможностью использования международного роуминга в режиме Глобалстар.</p>
-				<p><strong>Любой спутниковый телефон не прослушивается на территории Украины. Безопасная связь.</strong></p>
+                <p><mark>Лучшее предложение — Globlastar GSP-1700 + 900 минут эфирного времени + морской/автомобильный комплект <a href="gik-1700.php" target="_blank">GIK-1700 Globlastar</a> по цене <b>1700$</b></mark></p>
                 <br>
                 <p><a href="https://www.youtube.com/watch?v=w35LuqNymPs" target="_blank">Видео обзор Globalstar GSP-1700</a></p> 
                 

@@ -94,7 +94,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>75<sup>$</sup></span>
+                        <span class="price"><sup></sup>60<sup>$</sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> Покажите где и получите дешевле найденного!</span>
                     </div>
                     <ul class="list-group">
@@ -102,7 +102,7 @@
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Allpowers">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#AnkerAstro2">Заказать</button>
                         </li>
                     </ul>
                 </div>
@@ -123,7 +123,7 @@
                         <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
                         <li class="list-group-item">Возможность открытия кредитной линии</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Allpowers">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#AnkerAstro2">Заказать</button>
                         </li>
                     </ul>
                 </div>
@@ -146,7 +146,7 @@
                         <li class="list-group-item">Возможность открытия кредитной линии</li>
                         <li class="list-group-item">"Дружба" с менеджером</li>
                         <li class="list-group-item">Гибкие подходы к решению проблем</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Allpowers">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#AnkerAstro2">Заказать</button>
                         </li>
                     </ul>
                 </div>

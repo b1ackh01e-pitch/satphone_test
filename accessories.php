@@ -53,6 +53,29 @@
 
         <!-- Team Members -->
         <div class="row">
+
+            <div class="col-md-4 text-center">
+            <a href="pelican-case.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/pelican-1.jpg" alt="pelican case">
+                    <div class="caption">
+                        <h3><small>Защитный кейс</small> <br>Pelican Case 1200</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
+            <a href="gik-1700.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/gik-1.jpg" alt="Globalstar GIK-1700">
+                    <div class="caption">
+                        <h3><small>Автомобильный/морской комплект</small> <br>Globalstar GIK-1700</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+
             <div class="col-md-4 text-center">
             <a href="antenna.php">
                 <div class="thumbnail">

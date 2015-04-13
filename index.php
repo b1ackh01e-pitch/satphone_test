@@ -217,13 +217,13 @@
         <!-- Features Section -->
         <div class="row">
             <div class="col-lg-12">
-                <h2 class="page-header">Qualcomm GSP-1700 Globalstar + 800 минут <span class="label label-danger">Акция</span></h2>
+                <h2 class="page-header">Qualcomm GSP-1700 Globalstar + 900 минут <span class="label label-danger">Акция</span></h2>
             </div>
             <div class="col-md-4" style="margin-left:100px">
                 <img class="img-responsive" src="img/gs1.jpg" alt="GSP-1700">
             </div>
             <div class="col-md-6">
-                <p>Акционное предложение от Globalstar. Один из самых компактных спутниковых телефонов — Globalstar GSP-1700 + 800 минут эфирного времени <h4>по цене 999$</h4> Идеально подходит для путешествий, гор, походов и дальних поездок. <br> Надежное и качественное средство связи по хорошей цене. </p>
+                <p>Акционное предложение от Globalstar. Один из самых компактных спутниковых телефонов — Globalstar GSP-1700 + 900 минут эфирного времени <h4>по цене 1099$</h4> Идеально подходит для путешествий, гор, походов и дальних поездок. <br> Надежное и качественное средство связи по хорошей цене. </p>
                 <br>
                 <p style="text-align:center"><a href="GSP-1700.php" class="btn btn-warning btn-lg">Купить</a></p>
             </div>
