@@ -101,7 +101,7 @@
                         <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1400<sup>$</sup></span>
+                        <span class="price"><sup></sup>1380<sup>$</sup></span>
                         <span class="period"><strong>Лучшая цена. Проверено.</strong></span>
                     </div>
                     <ul class="list-group">
@@ -121,8 +121,8 @@
                         <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>Iridium + 500 min</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>2000<sup>$</sup></span>
-                        <span class="period"><i><del>2290 $</del></i> <br> <strong>экономия 290$</strong></span>
+                        <span class="price"><sup></sup>1990<sup>$</sup></span>
+                        <span class="period"><i><del>2290 $</del></i> <br> <strong>экономия 300$</strong></span>
                     </div>
                     <ul class="list-group">
                     	<li class="list-group-item">Iridium 9575 Extreme</li>
