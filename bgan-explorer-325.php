@@ -44,7 +44,7 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li><a href="earth.php">Оборудование для транспорта</a>
+                    <li><a href="transport.php">Оборудование для транспорта</a>
                     </li>
                     <li class="active">BGAN Explorer 325</li>
                 </ol>
@@ -61,6 +61,7 @@
                     <ol class="carousel-indicators">
                         <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="1"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="2"></li>
                     </ol>
 
                     <!-- Wrapper for slides -->
@@ -163,8 +164,6 @@
                 	  <li>Голос: 2-двухпроводная линия, RJ-11 телефон/факс 4 кбит, 3.1kHz аудио, поддержка SMS</li>
                 	  <li>Интерфейсы: 2 x Ethernet, 1 x RJ-11</li>
                 	  <li>Температура использования: -25°C...+55°C</li>
-                	  <li>Интерфейсы: 2 x Ethernet, 1 x RJ-11</li>
-                	  <li>Интерфейсы: 2 x Ethernet, 1 x RJ-11</li>
                 </ul>
                 <br />
                 <b>Особенности:</b>

@@ -95,7 +95,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>850<sup>$</sup></span>
+                        <span class="price"><sup></sup>830<sup>$</sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> <small>Покажите где и получите дешевле найденного!</small></span>
                     </div>
                     <ul class="list-group">
@@ -209,7 +209,7 @@
                      <li>Звонки и смс в спутниковом режиме при отсутствии GSM сети.</li>
                     <li>Доступ к электронной почте, социальным сетям, on-line месседжерам, полноценный доступ к интернет страницам.</li>
                     <li>Интеграция с iPhone по Bluetooth с помощью бесплатного приложения SatSleeve App, которое доступно для скачивания в Apple AppStore.</li>
-                    <li>Совместимость с iPhone 4, iPhone 5, Irphone 6 и Samsung Galaxy S3, S4, S5 благодаря сменным адаптерам.</li>
+                    <li><b>Совместимость с iPhone 4/4s, iPhone 5/5s, Irphone 6 и Samsung Galaxy S4, S5, S6</b> благодаря сменным адаптерам.</li>
                     <li>Полноценный доступ через приложение к адресной книге для совершения звонков и обмена сообщениями.</li>
                     <li>Поддержка 12 языков в т.ч. русский.</li>
                     <li>Встроенный литий-ионный аккумулятор емкостью 2440 мАч, позволяющий заряжать iPhone.</li>

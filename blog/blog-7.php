@@ -30,25 +30,7 @@
 </head>
 
 <body>
-  <?php include ("../include/header.htm"); ?> 
-
-    <!-- Page Content -->
-    <div class="container">
-
-        <!-- Page Heading/Breadcrumbs -->
-        <div class="row">
-            <div class="col-lg-12">
-                <h3 class="page-header">Статьи о спутниковых телефонах, оборудовании и спутниковой связи.
-                  <br>  <small>Inmarsat, Iridium, Thuraya, Globalstar </small>
-                </h1>
-                <ol class="breadcrumb">
-                    <li><a href="../index.php">Главная</a>
-                    </li>
-                    <li class="active">Статьи</li>
-                </ol>
-            </div>
-        </div>
-        <!-- /.row -->
+  <?php include ("../include/header-blog.htm"); ?> 
 
         <!-- Content Row -->
        <div class="row">
@@ -97,32 +79,13 @@
             <hr>
 
             </div>
-            <div style="text-align:center">
-			<nav>
-			  <ul class="pagination">
-				<li><a href="blog-6.php"><span aria-hidden="true">&laquo;</span><span class="sr-only">Previous</span></a></li>
-				<li><a href="blog.php">1</a></li>
-				<li><a href="blog-2.php">2</a></li>
-				<li><a href="blog-3.php">3</a></li>
-				<li><a href="blog-4.php">4</a></li>
-				<li><a href="blog-5.php">5</a></li>
-				<li><a href="blog-6.php">6</a></li>
-				<li class="active"><span>7 <span class="sr-only">(current)</span></span></li>
-				<li><a href="blog-8.php">8</a></li>
-				<li><a href="blog-9.php">9</a></li>
-				<li><a href="blog-10.php">10</a></li>
-                <li><a href="blog-11.php">11</a></li>
-				<li><a href="blog-8.php"><span aria-hidden="true">&raquo;</span><span class="sr-only">Next</span></a>
-			  </ul>
-			</nav>
-			</div>
         </div>
         <!-- /.row -->
 
 
         <!-- Footer -->
     	<footer>
-		   <?php include ("../include/footer.htm"); ?>
+		   <?php include ("../include/footer-blog.htm"); ?>
         </footer>
 
     </div>

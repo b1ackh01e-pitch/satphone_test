@@ -44,7 +44,7 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li><a href="earth.php">Оборудование для транспорта</a>
+                    <li><a href="transport.php">Оборудование для транспорта</a>
                     </li>
                     <li class="active">Hughes 9450-C11</li>
                 </ol>

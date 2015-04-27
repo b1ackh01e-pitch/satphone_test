@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>Морской спутниковый терминал Cobham Sailor Fleet One</title>
+    <title>Морской спутниковый терминал Cobham Sailor Fleet One FleetBroadband FBB</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -39,7 +39,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				Морской спутниковый терминал Thrane&Thrane  Sailor Fleet One
+				Морской спутниковый терминал Thrane&Thrane  Sailor Fleet One FleetBroadband
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
