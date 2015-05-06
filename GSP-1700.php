@@ -138,7 +138,7 @@
                         <span class="period"><strong>Вместе — дешевле</strong></span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item">Globalstar GSP-1700</li>
+                        <li class="list-group-item">Globalstar GSP-1600</li>
                    		<li class="list-group-item">900 минут эфирного времени</li>
                    		<li class="list-group-item">Активная сим-карта</li>
                         <li class="list-group-item">Автомобильный/морской комплект <a href="gik-1700.php">GIK-1700</a></li>
