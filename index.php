@@ -225,7 +225,7 @@
             <div class="col-md-6">
                 <p>Акционное предложение от Globalstar. Один из самых компактных спутниковых телефонов — Globalstar GSP-1700 + 900 минут эфирного времени <h4>по цене 999$</h4> Идеально подходит для путешествий, гор, походов и дальних поездок. <br> Надежное и качественное средство связи по хорошей цене. </p>
                 <br>
-                <p style="text-align:center"><a href="GSP-1700.php" class="btn btn-warning btn-lg">Купить</a></p>
+                <p style="text-align:center"><a href="GSP-1700.php" class="btn btn-warning btn-lg">Подробнее</a></p>
             </div>
             
             <div class="col-lg-12">
@@ -266,7 +266,7 @@
                     <li>Надежность и качество Иридиум</li>
                 </ul>
                 <br>
-                <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-warning btn-lg">Купить</a></p>
+                <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-warning btn-lg">Подробнее</a></p>
             </div>
             
         </div>     

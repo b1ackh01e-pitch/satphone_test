@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="keywords" content="">
 
-   <title>Аксессуары | Iridium, Thuraya, Inmarsat, Globalstar</title>
+   <title>Аксессуары и дополнительное оборудование | Iridium, Thuraya, Inmarsat, Globalstar</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -53,6 +53,17 @@
 
         <!-- Team Members -->
         <div class="row">
+
+            <div class="col-md-4 text-center">
+            <a href="rst520.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/rst520-prev.jpg" alt="Beam rst520">
+                    <div class="caption">
+                        <h3><small>Активная антенна</small> <br>Beam RST520</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
 
             <div class="col-md-4 text-center">
             <a href="pelican-case.php">

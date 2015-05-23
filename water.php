@@ -57,6 +57,16 @@
         <div class="row">
             <p class="lead">Работаем по индивидуальным заказам морских спутниковых терминалов и оборудования всех производителей и моделей. Возможность доставки прямо на судно по всему миру.</p>
             <div class="col-md-4 text-center">
+        <a href="gsp-2900.php">
+            <div class="thumbnail">
+                <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
+                <div class="caption">
+                    <h3><small>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
+                </div>
+            </div>
+            </a>
+        </div>
+            <div class="col-md-4 text-center">
             <a href="Iridium-Pilot.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Pilot/prev.jpg" alt="">

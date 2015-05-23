@@ -102,15 +102,15 @@
                     <div class="row">
                         <div class="col-lg-10">
                             <ul class="list-unstyled">
-                                <li><a href="Iridium-9575-Extreme.php">Iridium 9575</a> — 350 грн/сутки
+                                <li><a href="Iridium-9575-Extreme.php">Iridium 9575</a> — 320 грн/сутки
                                 </li>
-                                <li><a href="IsatPhone2.php">iSatPhpne 2</a> — 320 грн/сутки
+                                <li><a href="IsatPhone2.php">iSatPhpne 2</a> — 300 грн/сутки
                                 </li>
-                                <li><a href="Iridium-9555.php">Iridium 9555</a> — 300 грн/сутки
+                                <li><a href="Iridium-9555.php">Iridium 9555</a> — 280 грн/сутки
                                 </li>
-                                <li><a href="Thuraya-XT-Dual.php">Thuraya XT Dual</a> — 280 грн/сутки
+                                <li><a href="Thuraya-XT-Dual.php">Thuraya XT Dual</a> — 250 грн/сутки
                                 </li>
-                                <li><a href="Thuraya-XT.php">Thuraya XT</a> — 260 грн/сутки
+                                <li><a href="Thuraya-XT.php">Thuraya XT</a> — 250 грн/сутки
                                 </li>
                                 <li><a href="thuraya-xt-lite.php">Thuraya XT Lite</a> — 220 грн/сутки
                                 </li>

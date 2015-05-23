@@ -55,6 +55,16 @@
         <!-- Team Members -->
         <div class="row">
         <div class="col-md-4 text-center">
+        <a href="gsp-2900.php">
+            <div class="thumbnail">
+                <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
+                <div class="caption">
+                    <h3><small>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
+                </div>
+            </div>
+            </a>
+        </div>
+        <div class="col-md-4 text-center">
             <a href="iSatHub.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Инмарсат">
