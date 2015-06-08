@@ -130,7 +130,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya XT dual/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Thuraya XT Dual </h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Thuraya XT Dual </h3>
                     </div>
                 </div>
                 </a>
