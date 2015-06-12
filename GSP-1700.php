@@ -110,11 +110,11 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>GSP-1700 + 900 min</b> </h3>
+                        <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>GSP-1700 + 900 min</b> </h3>
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup></sup>999<sup>$</sup></span>
-                        <span class="period"><strong>Акционное предложение</strong></span>
+                        <span class="period" style="color:#c92a33"><strong>Акционное предложение</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Globalstar GSP-1700</li>
