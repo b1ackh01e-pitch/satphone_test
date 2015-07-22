@@ -65,7 +65,19 @@
             <div class="col-lg-12">
                 <h2 class="page-header">Модели в наличии:</h2>
                 <br>
-                <span class="text-center"><h3>На данный момент нет в наличии</h3></span>
+            <!-- <span class="text-center"><h3>На данный момент нет в наличии</h3></span>
+            -->
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="Iridium-9555-bu.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Iridium 9555/prev-bu.jpg" alt="Спутниковый телефон">
+                    <div class="caption">
+                        <h3><small>Спутниковый телефон</small> <br>Iridium 9555</h3>
+                       
+                    </div>
+                </div>
+                </a>
             </div>
         </div>
 
