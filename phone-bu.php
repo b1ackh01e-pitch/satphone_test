@@ -69,7 +69,7 @@
             -->
             </div>
             <div class="col-md-4 text-center">
-            <a href="Iridium-9555-bu.php">
+            <a href="iridium-9555-bu.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium 9555/prev-bu.jpg" alt="Спутниковый телефон">
                     <div class="caption">
