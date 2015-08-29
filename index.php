@@ -286,7 +286,7 @@
                 </a>
               </div>
               <div class="media-body">
-              <a href="blog/blog-11.php" class="list-group-item">
+              <a href="blog/blog-13.php" class="list-group-item">
                 <h4 class="media-heading">Спутниковая связь. Тарифы.</h4>
                 <p>Тарифы на связь Iridium, Inmarsat, Thuraya, Globalstar. Сравнительная таблица. <br> Краткое описание системы работы операторов спутниковой связи, цены. Подробнее...</p>
                 </a>        
