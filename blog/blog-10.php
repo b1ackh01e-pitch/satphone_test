@@ -128,10 +128,10 @@
 					<tfoot>
 						<tr>
 							<td nowrap>Цена*</td>
-							<td class="grey">1150 $</td>
-							<td class="grey">1490 $</td>
-							<td class="grey">1270 $</td>
-							<td class="grey">1090 $</td>
+							<td class="grey">1100 $</td>
+							<td class="grey">1350 $</td>
+							<td class="grey">1250 $</td>
+							<td class="grey">1050 $</td>
 						</tr>
 					</tfoot>
 

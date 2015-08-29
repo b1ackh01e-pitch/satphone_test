@@ -79,7 +79,7 @@
                         <h3 class="panel-title">Купить</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>11 800<sup></sup></span>
+                        <span class="price"><sup>$</sup>11 500<sup></sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> Покажите где и получите дешевле найденного!</span>
                     </div>
                     <ul class="list-group">

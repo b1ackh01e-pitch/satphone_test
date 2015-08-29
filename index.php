@@ -282,13 +282,13 @@
             <div class="media">
               <div class="pull-left">
                 <a href="blog/blog-11.php">
-                  <img class="media-object" src="img/blog/54.jpg" alt="satphone" style="border-radius:20px">
+                  <img class="media-object" src="img/blog/iridium.gif" alt="спутниковая связь тарифы" style="border-radius:20px">
                 </a>
               </div>
               <div class="media-body">
               <a href="blog/blog-11.php" class="list-group-item">
-                <h4 class="media-heading">Спутниковый телефон для похода</h4>
-                <p>Зачем в походе спутниковая связь? Thuraya или Globalstar? <br> Сравнение оптимальных моделей для гор и походов. Подробнее...</p>
+                <h4 class="media-heading">Спутниковая связь. Тарифы.</h4>
+                <p>Тарифы на связь Iridium, Inmarsat, Thuraya, Globalstar. Сравнительная таблица. <br> Краткое описание системы работы операторов спутниковой связи, цены. Подробнее...</p>
                 </a>        
               </div>
             </div>    
@@ -301,7 +301,7 @@
 			  </div>
 			  <div class="media-body">
 			  <a href="blog/blog-10.php" class="list-group-item">
-				<h4 class="media-heading">Таблица сравнения самых популярные моделей.</h4>
+				<h4 class="media-heading">Таблица сравнения самых популярные моделей спутниковых телефонов.</h4>
 				<p>Сравнение самых популярных моделей спутниковых телефонов по основным параметрам. Inmarsat IsatPhone 2, Iridium 9575 Extreme, Iridium 9555 и Thuraya XT какой лучше купить, основные отличия? Подробнее...</p>
 				</a>		
 			  </div>
@@ -315,7 +315,7 @@
 			  </div>
 			  <div class="media-body">
 			  <a href="blog/blog.php" class="list-group-item">
-				<h4 class="media-heading">Мнение о спутниковой связи от Марка Вебера</h4>
+				<h4 class="media-heading">Мнение о спутниковой связи от Марка Вебера.</h4>
 				<p >Марк Вебер (Marc Weber) — специалист по безопасности, рассуждает о необходимости и полезности спутниковых телефонов в современном мире, сравнивая самые популярные модели и тарифы Iridium, Inmarsat и Globalstar. Подробнее в статье...</p>
 				</a>		
 			  </div>
