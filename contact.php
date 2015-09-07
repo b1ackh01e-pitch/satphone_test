@@ -67,15 +67,15 @@
                 <br>
                 <h3>Контакты</h3>
                 <p>
-                    <b>Киев</b>, ул. Б.Васильковская 48
-                </p>
-                <p>
-                    <b>Одесса</b>, ул. Канатная 57-А
-                </p>
-                <p>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (066) 956-41-47 <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (093) 409-09-64 <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (097) 392-26-19 
+                </p>
+                <p>
+                    <b>Киев</b>, ул. Владимирская 83
+                </p>
+                <p>
+                    <b>Одесса</b>, ул. Канатная 57-А
                 </p>
                 <p><i class="fa fa-envelope-o"></i> 
                     <abbr title="Email"></abbr>: <a href="mailto:info@satphone.com.ua">info@satphone.com.ua</a>
