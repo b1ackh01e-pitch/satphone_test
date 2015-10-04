@@ -6,6 +6,22 @@
 
 /* Global Styles */
 
+.head-line {
+  margin-bottom: 15px;
+  margin-left: -123px;
+  position: absolute;
+  height: 10px;
+  width: 100%;
+  text-align: right;
+}
+
+.head-line a{
+  color: #fff;
+}
+
+.head-line a:hover{
+  text-decoration: underline;
+}
 
 html,
 body {
