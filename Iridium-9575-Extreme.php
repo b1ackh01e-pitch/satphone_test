@@ -102,7 +102,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup></sup>1350<sup>$</sup></span>
-                        <span class="period"><strong>Лучшая цена. Проверено.</strong></span>
+                        <span class="period"><strong>Анонимное подключение в США</strong></span>
                     </div>
                     <ul class="list-group">
                     	<li class="list-group-item">Iridium 9575 Extreme</li>
