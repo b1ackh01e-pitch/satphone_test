@@ -19,6 +19,7 @@
     <!-- Bootstrap Core CSS -->
     <link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet">
     <link href="/css/style.css" rel="stylesheet">
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
     <link href="css/modern-business.css" rel="stylesheet">
@@ -164,7 +165,7 @@
             	<h2 class="text-center"> Thuraya SatSleeve </h2>
                 <br>
                 <a href="Satsleeve.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya-SatSleeve.jpg" alt="Спутниковая накладка Thuraya-SatSleeve">
+                    <img class="img-responsive img-portfolio img-hover" src="img/Thuraya-SatSleeve.jpg" alt="Спутниковая накладка Thuraya-SatSleeve">
                 </a>
                 <p class="text-center well"><b>Thuraya SatSleeve</b> с легкостью превращает Ваш iPhone или Samsung Galaxy в полноценный спутниковый смартфон. <br> <a href="Satsleeve.php">Подробнее...</a></p>
             </div>
@@ -172,7 +173,7 @@
             <h2 class="text-center"> Iridium 9575 Extreme </h2>
             <br>
                 <a href="Iridium-9575-Extreme.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium 9575 Extr.png" alt="Спутниковый телефон Iridium 9575 Extreme">
+                    <img class="img-responsive img-portfolio img-hover" src="img/Iridium 9575 Extr.png" alt="Спутниковый телефон Iridium 9575 Extreme">
                 </a>
             <p class="text-center well"><b>Iridium 9575</b> самый прочный и надежный спутниковый телефон на данный момент. Создан для экстремальных условий. <br> <a href="Iridium-9575-Extreme.php">Подробнее...</a></p>
             </div>
@@ -180,7 +181,7 @@
                 <h2 class="text-center"> Inmarsat IsatPhone 2 </h2>
                 <br>
                 <a href="IsatPhone2.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/isatphone2.jpg" alt="Спутниковый телефон IsatPhone2">
+                    <img class="img-responsive img-portfolio img-hover" src="img/isatphone2.jpg" alt="Спутниковый телефон IsatPhone2">
                 </a>
             <p class="text-center well"><b>iSatPhone Pro 2</b> — новая модель от Inmarsat с невероятно продолжительной работой аккумулятора и качеством Inmarsat. <br> <a href="IsatPhone2.php">Подробнее...</a></p>
             </div>
@@ -191,7 +192,7 @@
             <h2 class="text-center"> Thuraya XT </h2>
             <br>
                 <a href="Thuraya-XT.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Thuraya XT.png" alt="Спутниковый телефон Thuraya XT">
+                    <img class="img-responsive img-portfolio img-hover" src="img/Thuraya XT.png" alt="Спутниковый телефон Thuraya XT">
                 </a>
         		<p class="text-center well"><b>Thuraya XT</b> — элегантный и функциональный спутниковый телефон бизнес-класса для деловых поездок и туризма. <br> <a href="Thuraya-XT.php">Подробнее...</a></p>
             </div>
@@ -199,7 +200,7 @@
             <h2 class="text-center">Iridium Go </h2>
             <br>
                 <a href="Iridium-go.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Iridium_Go_Side_View.jpg" alt="Iridium Go">
+                    <img class="img-responsive img-portfolio img-hover" src="img/Iridium_Go_Side_View.jpg" alt="Iridium Go">
                 </a>
             	<p class="text-center well">Спутниковый терминал <b>Iridium Go</b> — обеспечит Вас доступом в интернет и голосовой связью, в любой точке планеты. <br> <a href="Iridium-go.php">Подробнее...</a></p>
             </div>
@@ -207,7 +208,7 @@
             <h2 class="text-center">Inmarsat iSatHub iSavi </h2>
             <br>
                 <a href="iSatHub.php">
-                    <img class="img-responsive img-portfolio img-hover img-rounded" src="img/Isathub/Isathub.png" alt="Спутниковый терминал Иридиум">
+                    <img class="img-responsive img-portfolio img-hover" src="img/Isathub/Isathub.png" alt="Спутниковый терминал Иридиум">
                 </a>
              <p class="text-center well">Новый терминал <b>iSatHub</b> — портативный и быстрый спутниковый интернет и связь, скорость интернета до 384 Кб/сек. <br> <a href="iSatHub.php">Подробнее...</a></p>
             </div>
@@ -216,20 +217,31 @@
 
         <!-- Features Section -->
         <div class="row">
+
             <div class="col-lg-12">
-                <h2 class="page-header">Спутниковая связь в море от Globalstar <span class="label label-danger">Акция</span></h2>
+                <h2 class="page-header"><span style="margin-left:0px">Iridium 9575 + 200 min + Pelican Case</span>  <small><span class="label label-danger">Акция</span></small></h2>
             </div>
-            <div class="col-md-4" style="margin-left:100px">
-                <img class="img-responsive" src="img/gs1.jpg" alt="GSP-1700">
+            <div class="col-md-4" style="margin-left:85px">
+                <img class="img-responsive" src="img/iridium9575_kit.png" alt="Iridium 9575">
             </div>
-            <div class="col-md-6">
-                <p>Акционное предложение от Globalstar. Спутниковый телефон GSP-1700 + комплект с морской антенной <a href="gik-1700.php">GIK-1700</a> + 800 минут эфирного времени. <h4>по цене 1550 $</h4> <br> Надежное и качественное решение связи в море по оптимальной цене. </p>
+            <div class="col-md-6" style="margin-left:15px">
+                <p class="lead">Акционное предложение от Iridium:</p>
+                <p>Спутниковый телефон Iridium 9575 с сим-картой + 200 минут эфирного времени и Pelican Case 1200 <br> <h4>по цене <b>1400 $</b></h4> <del>вместо 2050 $</del>. Количество акционных предложений ограничено. </p>
+                <ul>
+                    <li>Самый защищенный спутниковый телефон</li>
+                    <li>Противоударный, пыле-, влаго- защищённый кейс</li>
+                    <li>200 минут эфирного времени</li>
+                    <li>100% покрытие Земли</li>
+                    <li>Надежность и качество Иридиум</li>
+                </ul>
                 <br>
-                <p style="text-align:center"><a href="GSP-1700.php" class="btn btn-warning btn-lg">Подробнее</a></p>
+                <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-primary btn-md">Подробнее</a></p>
             </div>
+
+            
             
             <div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Новинка 2015 года!</small> Thuraya XT Lite</span>  <span class="label label-danger">New</span></h2>
+                <h2 class="page-header"><span style="margin-left:0px"><small>Новинка 2015 года!</small> Thuraya XT Lite</span>  <small><span class="label label-danger">New</span></small></h2>
             </div>
             <div class="col-md-4" style="margin-left:85px">
                 <img class="img-responsive" src="img/Thuraya XT Lite/1.jpg" alt="Thuraya XT Lite">
@@ -246,27 +258,7 @@
                     <li>Всенаправленная антенна</li>
                     <li>Цена-качество</li>
                 </ul>
-                <p style="text-align:center"><a href="thuraya-xt-lite.php" class="btn btn-primary btn-lg">Подробнее</a></p>
-            </div>
-            
-            <div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px">Iridium 9575 + 500 min</span>  <span class="label label-danger">Акция</span></h2>
-            </div>
-            <div class="col-md-4" style="margin-left:85px">
-                <img class="img-responsive" src="img/PackExtreme-64.png" alt="Iridium 9575 акция">
-            </div>
-            <div class="col-md-6" style="margin-left:15px">
-                <p class="lead">Акционное предложение от Iridium:</p>
-                <p>Спутниковый телефон Iridium 9575 с сим-картой + 500 минут эфирного времени <br> <h4>по цене <b>1800 $</b></h4> <del>вместо 2095 $</del>. Количество акционных предложений ограничено. </p>
-                <ul>
-                	<li>Уже в наличии</li>
-                	<li>Самый защищенный спутниковый телефон</li>
-                	<li>500 минут эфирного времени</li>
-                	<li>100% покрытие Земли</li>
-                    <li>Надежность и качество Иридиум</li>
-                </ul>
-                <br>
-                <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-warning btn-lg">Подробнее</a></p>
+                <p style="text-align:center"><a href="thuraya-xt-lite.php" class="btn btn-primary btn-md">Подробнее</a></p>
             </div>
             
         </div>     

@@ -7,20 +7,12 @@
 /* Global Styles */
 
 .head-line {
-  margin-bottom: 15px;
-  margin-left: -123px;
+  margin-top: 1px;
+  margin-left: -10px;
   position: absolute;
-  height: 10px;
+  height: 100%;
   width: 100%;
   text-align: right;
-}
-
-.head-line a{
-  color: #fff;
-}
-
-.head-line a:hover{
-  text-decoration: underline;
 }
 
 html,
