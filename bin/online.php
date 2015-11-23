@@ -6,8 +6,8 @@ $info = $_POST['info'];
 	
 // create email body and send it	
 $to = 'a.bub@me.com'; // PUT YOUR EMAIL ADDRESS HERE
-$email_subject = "Он-лайн:  $kurs"; // EDIT THE EMAIL SUBJECT LINE HERE
-$email_body = "Обратный звонок."."Детали:<br>Курс: $kurs <br> Тип записи: $type <br> Имя: $name <br> Телефон: $phone <br> Email: $email_address <br> Сообщение: $info";
+$email_subject = "Он-лайн: Обратный звонок"; // EDIT THE EMAIL SUBJECT LINE HERE
+$email_body = "Обратный звонок."."Детали:Имя: $name <br> Телефон: $phone <br> Сообщение: $info";
 $headers = "From: noreply@satphone.com.ua\n";
 $headers .= "Reply-To: $email_address";	
 
