@@ -106,11 +106,11 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="GSP-1700.php">
+            <a href="thuraya-xt-lite.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/GSP-1700/prev.jpg" alt="globalstar gsp-1700">
+                    <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="thuraya xt lite">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> GSP-1700 Globalstar </h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
                     </div>
                 </div>
                 </a>
@@ -131,6 +131,16 @@
                     <img class="img-responsive" src="img/Satsleeve/prev.jpg" alt="satsleeve">
                     <div class="caption">
                         <h3><small><span class="label label-success">В наличии</span><br>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="satsleeve-hotspot.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Satsleeve/sshotspot-prev.jpg" alt="satsleeve hotspot">
+                    <div class="caption">
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал</small> <br> Thuraya SatSleeve Hotspot </h3>
                     </div>
                 </div>
                 </a>
@@ -156,11 +166,11 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="thuraya-xt-lite.php">
+            <a href="GSP-1700.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="thuraya xt lite">
+                    <img class="img-responsive" src="img/GSP-1700/prev.jpg" alt="globalstar gsp-1700">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> GSP-1700 Globalstar </h3>
                     </div>
                 </div>
                 </a>

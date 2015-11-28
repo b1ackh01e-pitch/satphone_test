@@ -77,6 +77,30 @@
             </div>
 
             <div class="col-md-4 text-center">
+            <a href="beamdrivedock.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/beamdrivedock/prev.png" alt="beam drivedock">
+                    <div class="caption">
+                        <h3><small>Комплект для Iridium 9575</small> <br>Beam DriveDOCK Extreme</h3>
+                       
+                    </div>
+                </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
+            <a href="satdock9555.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/beamdrivedock/dock-prev.jpeg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый комплект </small> <br> SatDOCK-G 9555 </h3>
+                       
+                    </div>
+                </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
             <a href="gik-1700.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/acc/gik-1.jpg" alt="Globalstar GIK-1700">
@@ -98,17 +122,6 @@
                 </a>
             </div>
 
-            <div class="col-md-4 text-center">
-            <a href="beamdrivedock.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/beamdrivedock/prev.png" alt="beam drivedock">
-                    <div class="caption">
-                        <h3><small>Автокомплект для Iridium 9575</small> <br>Beam DriveDOCK Extreme</h3>
-                       
-                    </div>
-                </div>
-                </a>
-            </div>
             <div class="col-md-4 text-center">
             <a href="9575-litedock.php">
                 <div class="thumbnail">

@@ -58,6 +58,16 @@
             <div class="col-lg-12">
             <p>Globalstar всегда производит практичное оборудование. GSP-1700 Qualcomm это одновременно самый маленький и самый дешевый спутниковый телефон на данный момент. Глобалстар уже более 20 лет предлагает качественную и дешевую связь, которая чаще всего пользуется спросом у бизнесменов, часто передвигающиеся по миру. Стоимость минуты у Глобалстар от 1$, что значительно дешевле роуминговой связи.</p>
             </div>
+                <div class="col-md-4 text-center">
+        <a href="gsp-2900.php">
+            <div class="thumbnail">
+                <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
+                <div class="caption">
+                    <h3><small>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
+                </div>
+            </div>
+            </a>
+        </div>
             <div class="col-md-4 text-center">
             <a href="GSP-1700.php">
                 <div class="thumbnail">

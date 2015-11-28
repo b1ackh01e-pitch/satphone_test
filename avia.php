@@ -55,12 +55,26 @@
 
         <!-- Team Members -->
         <div class="row">
+            <div class="col-lg-12">
+                <p class="lead">Вариантов оборудования спутниковой связи для авиации огромное количество. Есть решения как "под ключ", так и кастомные, с разными возможностями и функционалом. Мы можем подобрать варианты именно под Ваши нужды и бюджет. Для этого свяжитесь с нами любым удобным образом указанным в <a href="contact.php">контактах</a>.</p>
+            </div>
             <div class="col-md-4 text-center">
             <a href="Iridium-Pilot.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Pilot/prev.jpg" alt="">
                     <div class="caption">
                         <h3><small>Спутниковый терминал </small> <br> Iridium Pilot </h3>
+                       
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="satdock9555.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/beamdrivedock/dock-prev.jpeg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый комплект </small> <br> SatDOCK-G 9555 </h3>
                        
                     </div>
                 </div>
