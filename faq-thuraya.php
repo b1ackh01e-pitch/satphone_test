@@ -129,6 +129,21 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapse4">Как зачислить ваучер Thuraya на счет?</a>
+                            </h4>
+                        </div>
+                        <div id="collapse4" class="panel-collapse collapse">
+                            <div class="panel-body">
+                            <p>Позвонить на номер 150 и прослушать инструкцию.</p>
+                            <p>Ввести 14-ти значный код ваучера и нажать #.</p>
+                            <p>При успешном зачислении автоответчик сообщит Вам обновленный остаток на счету.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.panel -->
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFive">Настройка SMS в спутниковой сети Thuraya?</a>
                             </h4>
                         </div>

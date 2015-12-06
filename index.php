@@ -271,6 +271,20 @@
         <br>
     		<div class="list-group">
 
+             <div class="media">
+              <div class="pull-left">
+                <a href="blog/blog-14.php">
+                  <img class="media-object" src="img/blog/unnamed.png" style="border-radius: 15px;" alt="cпутниковая рация">
+                </a>
+              </div>
+              <div class="media-body">
+              <a href="blog/blog-14.php" class="list-group-item">
+                <h4 class="media-heading">Новинка от Iridium — спутниковая рация</h4>
+                <p>В этом году компания Iridium расширила свой спектр услуг новой — спутниковая рация Iridium Push to Talk. Сервис дает возможность использовать модифицированный Iridium 9575 Extreme в качестве спутниковой рации...</p>
+                </a>        
+              </div>
+            </div>    
+
             <div class="media">
               <div class="pull-left">
                 <a href="blog/blog-11.php">
@@ -295,20 +309,6 @@
 			  <a href="blog/blog-10.php" class="list-group-item">
 				<h4 class="media-heading">Таблица сравнения самых популярные моделей спутниковых телефонов.</h4>
 				<p>Сравнение самых популярных моделей спутниковых телефонов по основным параметрам. Inmarsat IsatPhone 2, Iridium 9575 Extreme, Iridium 9555 и Thuraya XT какой лучше купить, основные отличия? Подробнее...</p>
-				</a>		
-			  </div>
-			</div>
-			
-       		 <div class="media">
-			  <div class="pull-left">
-				<a href="blog/blog.php">
-				  <img class="media-object" src="img/blog/Discussion.png" alt="satphone">
-				</a>
-			  </div>
-			  <div class="media-body">
-			  <a href="blog/blog.php" class="list-group-item">
-				<h4 class="media-heading">Мнение о спутниковой связи от Марка Вебера.</h4>
-				<p >Марк Вебер (Marc Weber) — специалист по безопасности, рассуждает о необходимости и полезности спутниковых телефонов в современном мире, сравнивая самые популярные модели и тарифы Iridium, Inmarsat и Globalstar. Подробнее в статье...</p>
 				</a>		
 			  </div>
 			</div>

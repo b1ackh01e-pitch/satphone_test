@@ -210,6 +210,9 @@
                 <a href="https://www.youtube.com/watch?v=--dfHnEVBxw" target="_blank">Видео обзор Iridium 9575 Extreme</a> <br>
                 <br>
                 <a href="blog/blog-8.php">Использование спутникового телефона Iridium 9575</a>
+                <br>
+                <br>
+                <a href="blog/blog-14.php">Услуга спутниковой рации — Iridium Push To Talk (PTT)</a>
                 </p>
                 <p><h4>Аксессуары:</h4>
                 <li><a href="beamdrivedock.php" target="_blank">Док-станция Beam Drive DOCK для  Irdium 9575.</a></li>

@@ -459,7 +459,12 @@
 <priority>0.7</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/satsleeve-hotspot.php</loc>
+<loc>http://satphone.com.ua/satsleeve-hotspot.php</loc>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>http://satphone.com.ua/blog/blog-14.php</loc>
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
