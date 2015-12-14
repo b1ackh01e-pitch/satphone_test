@@ -271,6 +271,20 @@
         <br>
     		<div class="list-group">
 
+            <div class="media">
+              <div class="pull-left">
+                <a href="blog/blog-15.php">
+                  <img class="media-object" src="img/blog/gsp-2900.jpg" alt="globalstaer">
+                </a>
+              </div>
+              <div class="media-body">
+              <a href="blog/blog-15.php" class="list-group-item">
+                <h4 class="media-heading">Стационарный спутниковый телефон для офиса или моря</h4>
+                <p>Globalstar GSP-2900 — отличное решение спутниковой связи по критерию цена-качества для небольших морских суден, офисов или частных домов. Подробнее...</p>
+                </a>        
+              </div>
+            </div>
+
              <div class="media">
               <div class="pull-left">
                 <a href="blog/blog-14.php">
@@ -312,22 +326,10 @@
 				</a>		
 			  </div>
 			</div>
-			
-			<div class="media">
-			  <div class="pull-left">
-				<a href="Thuraya-XT.php">
-				  <img class="media-object" src="img/blog/Logo-Thuraya.png" alt="satphone">
-				</a>
-			  </div>
-			  <div class="media-body">
-			  <a href="blog/blog-6.php" class="list-group-item">
-				<h4 class="media-heading">Обзор Thuraya XT. Для каких целей стоит купить.</h4>
-				<p>Thuraya XT — это простота и функциональность. Идеальное решение для бизнес-поездок и простых путешествий. И конечно тарифы Thuraya, которые будут радовать не только Вас, но и Ваш кошелек.  Подробнее...</p>
-				</a>		
-			  </div>
+            
               <br>
               <span style="float: right"><a href="blog/blog.php">Все статьи</a></span>
-			</div>
+              <br>
 			
 		</div>	
    		

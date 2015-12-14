@@ -175,6 +175,16 @@
                 </div>
                 </a>
             </div>
+            <div class="col-md-4 text-center">
+                <a href="gsp-2900.php">
+                 <div class="thumbnail">
+                <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
+                <div class="caption">
+                    <h3><small><span class="label label-success">В наличии</span><br>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
+                </div>
+                </div>
+                </a>
+            </div>
             <div style="margin-top: 3px" class="col-lg-12">
         	<h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, Thuraya IP, Globalstar GSP-1700, но если Вы хотите купить несколько штук, пожалуйста, уточняйте наличие у наших менеджеров. Купить спутниковый телефон в Киеве. <br> Средний срок поставки любой позиции от 2 до 7 дней. Есть также услуга <a href="arenda.php">аренды спутниковых телефонов</a> и оборудования. <br> <br> <a href="phone-bu.php">Спутниковые телефоны б/у</a></h5>
         	<br>
