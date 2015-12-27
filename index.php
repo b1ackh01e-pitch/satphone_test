@@ -218,7 +218,7 @@
         <!-- Features Section -->
         <div class="row">
 
-            <div class="col-lg-12">
+            <!--<div class="col-lg-12">
                 <h2 class="page-header"><span style="margin-left:0px">Iridium 9575 + 200 min + Pelican Case</span>  <small><span class="label label-danger">Акция</span></small></h2>
             </div>
             <div class="col-md-4" style="margin-left:85px">
@@ -236,7 +236,7 @@
                 </ul>
                 <br>
                 <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-primary btn-md">Подробнее</a></p>
-            </div>
+            </div>-->
 
             
             
