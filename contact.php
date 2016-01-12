@@ -67,8 +67,8 @@
                 <br>
                 <h3>Контакты</h3>
                 <p>
-                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (066) 956-41-47 <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (093) 409-09-64 <br>
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (050) 239-94-97 <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (097) 392-26-19
                 </p>
                 <p>

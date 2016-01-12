@@ -119,8 +119,59 @@
                 </div>
                 </a>
             </div>
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-300.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/BGAN Explorer 300/prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 300</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+           <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-500.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 500</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-510.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/earth/explorer-510-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-700.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/BGAN Explorer 700/prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал </small><br> BGAN Explorer 700 </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-710.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/earth/explorer-710-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+           </div> 
      </div> 
-     <div><p>На сайте представлены только самые популярные модели спутниковых терминалов. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div>
+     <div class="col-lg-12"><p>На сайте представлены только самые популярные модели спутниковых терминалов. <br> Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div>
 
         <!-- Footer -->
         <footer>
