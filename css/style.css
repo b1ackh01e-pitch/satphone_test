@@ -28,20 +28,20 @@
    border-radius: 15px;
 }
 .close {
-    background-color: rgba(0, 0, 0, 0.8);
-    border: 2px solid #ccc;
-    height: 24px;
-    line-height: 24px;
+    background-color: #fff;
+    border: 1px solid #333333;
+    height: 26px;
+    width: 105px;
+    line-height: 29px;
     position: absolute;
-    right: -29px;
+    right: -9px;
     cursor: pointer;
     text-align: center;
     text-decoration: none;
-    color: rgba(255, 255, 255, 0.9);
-    font-size: 14px;
+    color: #fff;
+    font-size: 12px;
     text-shadow: 0 -1px rgba(0, 0, 0, 0.9);
-    top: -24px;
-    width: 24px;
+    bottom: -37px;
     -webkit-border-radius: 15px;
     -moz-border-radius: 15px;
     -ms-border-radius: 15px;

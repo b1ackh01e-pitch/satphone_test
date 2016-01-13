@@ -377,7 +377,7 @@
                     <br>
                     <br>
                     <p style="text-align:center"><a href="GSP-1700.php" class="btn btn-danger btn-md">Подробнее</a></p>
-                <a class="close" title="Закрыть" onclick="document.getElementById('parent_popup').style.display='none';">—</a>
+                <a class="close" title="Закрыть" onclick="document.getElementById('parent_popup').style.display='none';">Закрыть</a>
             </div>
         </div>
 
