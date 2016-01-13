@@ -110,16 +110,16 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>GSP-1700 + 800 min</b> </h3>
+                        <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>GSP-1700 + 900 min</b> </h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>999<sup>$</sup></span>
+                        <span class="price"><sup></sup>950<sup>$</sup></span>
                         <span class="period" style="color:#c92a33"><strong>Акционное предложение</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Globalstar GSP-1700</li>
-                   		<li class="list-group-item">800 минут эфирного времени</li>
-                   		<li class="list-group-item">Активированная сим-карта</li>
+                   		<li class="list-group-item">900 минут эфирного времени</li>
+                   		<li class="list-group-item">Активация</li>
                         <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
                         <li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Качественный сервис</li>
@@ -140,7 +140,7 @@
                     <ul class="list-group">
                         <li class="list-group-item">Globalstar GSP-1600</li>
                    		<li class="list-group-item">900 минут эфирного времени</li>
-                   		<li class="list-group-item">Активная сим-карта</li>
+                   		<li class="list-group-item">Активация</li>
                         <li class="list-group-item">Автомобильный/морской комплект <a href="gik-1700.php">GIK-1700</a></li>
                         <li class="list-group-item">Тех. поддержка</li>
                         <li class="list-group-item">Своевременная доставка</li>

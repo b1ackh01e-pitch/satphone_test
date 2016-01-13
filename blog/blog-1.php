@@ -13,7 +13,6 @@
 
     <!-- Bootstrap Core CSS -->
     <link href="../css/bootstrap.min.css" rel="stylesheet">
-    <link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet">
     
 
     <!-- Custom CSS -->
@@ -21,7 +20,8 @@
 
     <!-- Custom Fonts -->
     <link href="../font-awesome-4.1.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-
+	<script src="http://code.jquery.com/jquery-2.0.3.min.js" type="text/javascript"></script>
+	<script src="../js/jquery.twbsPagination.js" type="text/javascript"></script>
     <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
     <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
     <!--[if lt IE 9]>
@@ -111,12 +111,12 @@
 			<p>Спутниковый телефоны теперь это main-streame. Они спасают жизни, обеспечивая связь во время стихийных бедствий, и конечно связь пользователей с внешним миром. Сотовые сети зачастую хрупки и могут быть недоступны из-за множества причин. Спутниковые сети редко, если когда-либо вообще, выходили из строя, это значит, что если вы решили <a href="../phone.php">купить спутниковый телефон</a>, вы почти гарантированно будете на связи с авариными службами, бизнесом, родными и друзьями. Это, на мой взгляд, недорогой способ страхования связи.</p>
 			<p>Посмотрите на это так, в ситуации если бы Вы потеряли дом, офис и мобильный телефон, уверен, в этот момент Вы бы многое отдали просто за работающий телефон.</p>
             <hr>
-            
-            
             </div>
            </div> 
 
-
+		<script type="text/javascript">
+		$('div.pagination li').each(function () {if (this.getElementsByTagName("a")[0].href == location.href) this.className = "active";}); 
+		</script>
         <!-- Footer -->
     	<footer>
 	   <?php include ("../include/footer-blog.htm"); ?>
@@ -126,6 +126,7 @@
 
     <!-- jQuery Version 1.11.0 -->
     <script src="../js/jquery-1.11.0.js"></script>
+	<script type="text/javascript" src="../js/jquery.simplePagination.js"></script>
 
     <!-- Bootstrap Core JavaScript -->
     <script src="../js/bootstrap.min.js"></script>

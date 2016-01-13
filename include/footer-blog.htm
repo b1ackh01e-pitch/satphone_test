@@ -1,25 +1,11 @@
-		
-		 <div class="menul" style="text-align:center">
-			  <ul class="pagination">
-				<li><a href="blog.php">1</a></li>
-				<li><a href="blog-2.php">2</a></li>
-				<li><a href="blog-3.php">3</a></li>
-				<li><a href="blog-4.php">4</a></li>
-				<li><a href="blog-5.php">5</a></li>
-				<li><a href="blog-6.php">6</a></li>
-				<li><a href="blog-7.php">7</a></li>
-				<li><a href="blog-8.php">8</a></li>
-				<li><a href="blog-9.php">9</a></li>
-				<li><a href="blog-10.php">10</a></li>
-				<li><a href="blog-11.php">11</a></li>
-				<li><a href="blog-12.php">12</a></li>
-				<li><a href="blog-13.php">13</a></li>
-				<li><a href="blog-14.php">14</a></li>
-				<li><a href="blog-15.php">15</a></li>
-			  </ul>
-		</div>
-        <!-- /.row -->
-
+	<div class="text-center"><ul id="pagination-demo" class="pagination-md"></ul></div>
+	<script type="text/javascript">
+	$('#pagination-demo').twbsPagination({
+        totalPages: 16,
+        visiblePages: 8,
+        href: 'blog-{{number}}.php',
+    });
+	</script>
 
     <div class="footer" style="text-align:center">
     <hr>

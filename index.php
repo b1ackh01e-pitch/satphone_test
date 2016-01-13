@@ -260,6 +260,25 @@
                 </ul>
                 <p style="text-align:center"><a href="thuraya-xt-lite.php" class="btn btn-primary btn-md">Подробнее</a></p>
             </div>
+
+       		<div class="col-lg-12">
+                <h2 class="page-header"><span style="margin-left:0px"><small>Надёжный</small> Globalstar GSP-2900</span></h2>
+            </div>
+            <div class="col-md-4" style="margin-left:85px">
+                <img class="img-responsive" src="img/blog/Globalstar-GSP-2900-2.jpg" alt="Globalstar GSP-2900">
+            </div>
+            <div class="col-md-6" style="margin-left:15px">
+                <ul>
+                	<li>Стационарный спутниковый телефон (до 4х линий).</li>
+                	<li>Возможность передчи данных.</li>
+                	<li>Идеально подходит для установки в домах, офисах или на подвижном транспорте.</li>
+                    <li>Доступные тарифы Globalstar.</li>
+                    <li>Лучшее сочетание цена-качество.</li>
+                    <li>Легкость в установке и использовании.</li>
+
+                </ul>
+                <p style="text-align:center"><a href="blog/blog-15.php" class="btn btn-primary btn-md">Подробнее</a></p>
+            </div>
             
         </div>     
         <!-- /.row -->
@@ -349,18 +368,18 @@
         </div>
 
         <!--Всплывающее окно -->
-        <!--<div id="parent_popup">
+        <div id="parent_popup">
             <div id="popup">
                 <p class="lead" style="text-align:center; color:#c92a33; font-size:30pt;">Лучшее предложение!</p>
                     <p><img src="img/gsp.jpg" style="float: left"></p>
                     <br>
-                    <p class="text-center lead" style="font-size: 14pt;">Спутниковый телефон Globalstar <b>GSP-1700 + 900 минут</b> <br> эфирного времени всего за <span style="color:#c92a33"><b>999$</b></span> !</h4>
+                    <p class="text-center lead" style="font-size: 14pt;">Спутниковый телефон Globalstar <b>GSP-1700 + 900 минут</b> <br> эфирного времени всего за <span style="color:#c92a33"><b>950$</b></span> !</h4>
                     <br>
                     <br>
                     <p style="text-align:center"><a href="GSP-1700.php" class="btn btn-danger btn-md">Подробнее</a></p>
                 <a class="close" title="Закрыть" onclick="document.getElementById('parent_popup').style.display='none';">—</a>
             </div>
-        </div>-->
+        </div>
 
         <!-- Footer -->
         <footer>
@@ -385,10 +404,10 @@
     </script>
 
     <!-- Время всплывания окна -->
-    <!-- <script type="text/javascript">
+     <script type="text/javascript">
     var delay_popup = 3000;
     setTimeout("document.getElementById('parent_popup').style.display='block'", delay_popup);
-    </script> -->
+    </script>
 
 </body>
 
