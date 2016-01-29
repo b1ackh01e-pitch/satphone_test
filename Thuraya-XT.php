@@ -95,7 +95,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup></sup>1050<sup>$</sup></span>
-                        <span class="period"><strong>Анонимное подключение в АОЭ</strong></span>
+                        <span class="period"><strong>Анонимное подключение в ОАЭ</strong></span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>
