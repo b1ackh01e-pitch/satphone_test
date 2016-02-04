@@ -118,16 +118,15 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>Iridium + 200 min + Pelican Case</b></h3>
+                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>Iridium 9575 + Pelican Case</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1400<sup>$</sup></span>
-                        <span class="period"><i><del>2050 $</del></i> <br> <strong>экономия 650$</strong></span>
+                        <span class="price"><sup></sup>1450<sup>$</sup></span>
+                        <span class="period">Максимальная защита</span>
                     </div>
                     <ul class="list-group">
                     	<li class="list-group-item">Iridium 9575 Extreme</li>
-                    	<li class="list-group-item"><b>Сим-карта + 200 мин</b></li>
-                        <li class="list-group-item"><b>Pelican Case 1200</b></li>
+                        <li class="list-group-item"><b><a href="pelican-case.php">Pelican Case 1200</a></b></li>
                         <li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>
