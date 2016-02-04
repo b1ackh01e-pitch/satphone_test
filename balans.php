@@ -54,11 +54,11 @@
 
 				<select class="form-control operators-time" id="Iridium" style="width: 355px;display:none;">
 					<option value="75">75 мин (199$)</option>
-					<option value="200">200 мин (559$)</option>
-					<option value="500">500 мин (851$)</option>
-					<option value="1000">1000 мин (1605$)</option>
-					<option value="3000">3000 мин (4777$)</option>
-					<option value="5000">5000 мин (7979$)</option>
+					<option value="200">200 мин (540$)</option>
+					<option value="500">500 мин (745$)</option>
+					<option value="1000">1000 мин (1400$)</option>
+					<option value="3000">3000 мин (4000$)</option>
+					<option value="5000">5000 мин (5000$)</option>
 				</select>
 
 				<select class="form-control operators-time" id="Thuraya" style="width: 355px;display:none;">

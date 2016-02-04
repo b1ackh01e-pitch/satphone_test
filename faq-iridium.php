@@ -117,6 +117,51 @@
                     <div class="panel panel-default">
                         <div class="panel-heading">
                             <h4 class="panel-title">
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapse8">Как отправить сообщение на телефон Iridium через электронную почту?</a>
+                            </h4>
+                        </div>
+                        <div id="collapse8" class="panel-collapse collapse">
+                            <div class="panel-body">
+                            <p> Отправьте письмом с любого e-mail на адрес в формате 8816XXXXXXXX@msg.iridium.com, где 8816XXXXXXXX — номер спутникового телефона.</p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.panel -->
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapse9">Какова максимальная длинна отправляемого SMS?</a>
+                            </h4>
+                        </div>
+                        <div id="collapse9" class="panel-collapse collapse">
+                            <div class="panel-body">
+                            <p> Максимальная длинна сообщения — 160 латинских символов. Если размер отправляемого сообщения превышает 160 знаков, то оно будет урезано.</p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.panel -->
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapse10">Телефон не регистрируется в сети / Я не могу поймать сигнал сети Iridium</a>
+                            </h4>
+                        </div>
+                        <div id="collapse10" class="panel-collapse collapse">
+                            <div class="panel-body">
+                            <p> Проверьте, вставлена ли SIM–карта в телефон. <br>
+                                Убедитесь, что антенна полностью выдвинута и направлено в небо. Вы также должны находиться на открытой местности. <br>
+                                Попробуйте перезагрузить телефон путем выключения/включения. <br>
+                                Если телефон по-прежнему не зарегистрировался, попробуйте произвести попытку ручной регистрации.</p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <!-- /.panel -->
+                    <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
                                 <a class="accordion-toggle" data-toggle="collapse" data-parent="#accordion" href="#collapseFour">Как тарифицируются звонки в спутниковой сети Иридиум?</a>
                             </h4>
                         </div>
