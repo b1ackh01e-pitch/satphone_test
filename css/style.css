@@ -28,31 +28,26 @@
    border-radius: 15px;
 }
 .close {
-    background-color: #fff;
-    border: 1px solid #333333;
     height: 26px;
-    width: 105px;
-    line-height: 29px;
-    position: absolute;
-    right: -9px;
+    width: 55px;
+    left: 10px;
+    margin-top: 10px;
+    margin-right: 20px;
     cursor: pointer;
     text-align: center;
-    text-decoration: none;
-    color: #fff;
-    font-size: 12px;
-    text-shadow: 0 -1px rgba(0, 0, 0, 0.9);
-    bottom: -37px;
-    -webkit-border-radius: 15px;
-    -moz-border-radius: 15px;
-    -ms-border-radius: 15px;
-    -o-border-radius: 15px;
-     border-radius: 15px;
-    -moz-box-shadow: 1px 1px 3px #000;
-    -webkit-box-shadow: 1px 1px 3px #000;
-     box-shadow: 1px 1px 3px #000;
+    text-decoration: underline;
+    color: #000 !important;
+    font-size: 18px !important;
+    bottom: -35px;
 }
 .close:hover {
     background-color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .close {
+    margin-right: 250px;
+  }
 }
 
 .bordered {

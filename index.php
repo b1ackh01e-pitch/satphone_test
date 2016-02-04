@@ -405,7 +405,7 @@
 
     <!-- Время всплывания окна -->
      <script type="text/javascript">
-    var delay_popup = 3000;
+    var delay_popup = 1000;
     setTimeout("document.getElementById('parent_popup').style.display='block'", delay_popup);
     </script>
 
