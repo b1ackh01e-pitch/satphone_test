@@ -168,13 +168,11 @@
 		<h6>На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Любой заказ доставляем по территории Украины. Возможность доставки на судно по всему миру</h6>
 		</div>
 
-        <!-- Footer -->
-        <footer>
-            <?php echo file_get_contents('include/footer.htm') ?>
-        </footer>
-
     </div>
     <!-- /.container -->
+        <!-- Footer -->
+
+        <?php include ("include/footer.htm"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

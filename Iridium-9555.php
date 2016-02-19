@@ -246,13 +246,11 @@
 		<h5>Купить спутниковый телефон Iridium 9555. Всегда в наличии! Бесплатная доставка по всей Украине, также возможен самовывоз из офиса в Киеве или Одессе. <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год.</h5>
 		</div>
 
-        <!-- Footer -->
-        <footer>
-          <?php include ("include/footer.htm"); ?>
-        </footer>
-
     </div>
     <!-- /.container -->
+        <!-- Footer -->
+
+        <?php include ("include/footer.htm"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

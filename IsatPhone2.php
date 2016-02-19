@@ -254,13 +254,11 @@
 		<h5>Купить спутниковый телефон Inmarsat iSatPhone 2 можно у нас в офисе в Киеве, в Одессе. <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Бесплатная доставка по Украине.</h5>
 		</div>
 
-        <!-- Footer -->
-        <footer>
-   <?php include ("include/footer.htm"); ?>
-        </footer>
-
     </div>
     <!-- /.container -->
+        <!-- Footer -->
+
+        <?php include ("include/footer.htm"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

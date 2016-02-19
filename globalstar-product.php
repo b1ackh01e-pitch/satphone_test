@@ -81,13 +81,11 @@
      </div> 
      <div><p>На сайте представлены только самые популярные модели. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div>
 
-        <!-- Footer -->
-        <footer>
-         <?php include ("include/footer.htm"); ?>
-        </footer>
-
     </div>
     <!-- /.container -->
+        <!-- Footer -->
+
+        <?php include ("include/footer.htm"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

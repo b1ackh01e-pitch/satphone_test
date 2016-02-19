@@ -234,13 +234,11 @@
 		<h5>Купить спутниковый терминал Thuraya SatSleeve Hotspot в Киеве, Одессе. Бесплатная доставка по Украине. <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. </h5>
 		</div>
 
-        <!-- Footer -->
-        <footer>
-            <?php include ("include/footer.htm"); ?>
-        </footer>
-
     </div>
     <!-- /.container -->
+        <!-- Footer -->
+
+        <?php include ("include/footer.htm"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

@@ -69,7 +69,7 @@
                 <p>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (093) 409-09-64 <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (050) 239-94-97 <br>
-                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (097) 392-26-19
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: (097) 392-26-19 (<span style="color:#7b519d">Viber</span>, <span style="color:#55cc61">WhatsApp</span>, <span style="color:#37aee2">Telegram</span>)
                 </p>
                 <p>
                     <b>Киев</b>, ул. Владимирская 83
@@ -81,7 +81,7 @@
                     <abbr title="Email"></abbr>: <a href="mailto:info@satphone.com.ua">info@satphone.com.ua</a>
                 </p>
                 <p><i class="fa fa-clock-o"></i> 
-                    <abbr title="Hours"></abbr>: 09:00 — 22:00 без выходных</p>
+                    <abbr title="Hours"></abbr>: 10:00 — 21:00 без выходных</p>
                 <p><i class="glyphicon glyphicon-shopping-cart"></i> 
                     <abbr title="Hours"></abbr>: 24/7 оформление заказов online</p>
                     <br>
@@ -131,15 +131,11 @@
         </div>
         <!-- /.row -->
 
-        <!-- Footer -->
-        <footer>
-            <div class="row">
-           <?php include ("include/footer.htm"); ?>
-            </div>
-        </footer>
-
     </div>
     <!-- /.container -->
+        <!-- Footer -->
+
+        <?php include ("include/footer.htm"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

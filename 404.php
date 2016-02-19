@@ -52,15 +52,12 @@
            <input class="btn btn-primary btn-md" type="button" value="Вернуться назад" onclick="history.back()">
         </div>
         <!-- /.row -->
-
+ </div>
+    <!-- /.container -->
 
         <!-- Footer -->
-    	<footer>
 		   <?php include ("include/footer.htm"); ?>
-        </footer>
 
-    </div>
-    <!-- /.container -->
 
     <!-- jQuery Version 1.11.0 -->
     <script src="../js/jquery-1.11.0.js"></script>

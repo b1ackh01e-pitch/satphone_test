@@ -381,13 +381,11 @@
             </div>
         </div>
 
-        <!-- Footer -->
-        <footer>
-        <?php echo file_get_contents('include/footer.htm') ?>
-        </footer>
-
     </div>
     <!-- /.container -->
+        <!-- Footer -->
+
+        <?php include ("include/footer.htm"); ?>
 
 
     <!-- jQuery Version 1.11.0 -->
@@ -405,7 +403,7 @@
 
     <!-- Время всплывания окна -->
      <script type="text/javascript">
-    var delay_popup = 1000;
+    var delay_popup = 3000;
     setTimeout("document.getElementById('parent_popup').style.display='block'", delay_popup);
     </script>
 

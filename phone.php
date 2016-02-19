@@ -191,14 +191,11 @@
         	<h5><a href="iridium.php">Тарифы Iridium</a>, <a href="inmarsat.php">Тарифы Inmarsat</a>, <a href="thuraya.php">Тарифы Thuraya</a>, <a href="globalstar.php">Тарифы Globalstar</a>.</h5>
     		</div>
            </div> 
-
-        <!-- Footer -->
-        <footer>
-   <?php include ("include/footer.htm"); ?>
-        </footer>
-
     </div>
     <!-- /.container -->
+        <!-- Footer -->
+   <?php include ("include/footer.htm"); ?>
+
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>
