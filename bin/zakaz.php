@@ -7,7 +7,7 @@ $message = $_POST['tovar_url'];
 $tovar = $_POST['zakaz_type'];
 	
 // create email body and send it	
-$to = 'info@satphone.com.ua'; // PUT YOUR EMAIL ADDRESS HERE
+$to = 'a.bub@me.com'; // PUT YOUR EMAIL ADDRESS HERE
 $email_subject = "Satphone заказ:  $tovar"; // EDIT THE EMAIL SUBJECT LINE HERE
 $email_body = "Заказ товара онлайн."."Детали:<br>Имя: $name<br>Телефон: $phone<br>Email: $email_address<br>Товар:\n$message";
 $headers = "From: noreply@satphone.com.ua\n";

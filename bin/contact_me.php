@@ -16,7 +16,7 @@ $email_address = $_POST['email'];
 $message = $_POST['message'];
 	
 // create email body and send it	
-$to = 'info@satphone.com.ua'; // PUT YOUR EMAIL ADDRESS HERE
+$to = 'a.bub@me.com'; // PUT YOUR EMAIL ADDRESS HERE
 $email_subject = "Satphone обратная связь от:  $name"; // EDIT THE EMAIL SUBJECT LINE HERE
 $email_body = "Сообщение отправлено через форму обратной связи.\n\n"."Детали:\n\nName: $name\n\nPhone: $phone\n\nEmail: $email_address\n\nMessage:\n$message";
 $headers = "From: noreply@satphone.com.ua\n";
