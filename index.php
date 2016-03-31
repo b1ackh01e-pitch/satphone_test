@@ -367,7 +367,7 @@
             </div>
         </div>
 
-        <!--Всплывающее окно -->
+        <!--Всплывающее окно 
         <div id="parent_popup">
             <div id="popup">
                 <p class="lead" style="text-align:center; color:#c92a33; font-size:30pt;">Лучшее предложение!</p>
@@ -379,7 +379,7 @@
                     <p style="text-align:center"><a href="GSP-1700.php" class="btn btn-danger btn-md">Подробнее</a></p>
                 <a class="close" title="Закрыть" onclick="document.getElementById('parent_popup').style.display='none';">Закрыть</a>
             </div>
-        </div>
+        </div> -->
 
     </div>
     <!-- /.container -->
@@ -401,11 +401,11 @@
     })
     </script>
 
-    <!-- Время всплывания окна -->
-     <script type="text/javascript">
+    <!-- Время всплывания окна
+    <script type="text/javascript">
     var delay_popup = 3000;
     setTimeout("document.getElementById('parent_popup').style.display='block'", delay_popup);
-    </script>
+    </script> -->
 
 </body>
 
