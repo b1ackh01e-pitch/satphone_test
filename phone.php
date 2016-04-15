@@ -86,21 +86,21 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="Iridium-9575-Extreme.php">
+            <a href="Iridium-9555.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/9575 Extreme/prev.jpg" alt="iridium 9575">
+                    <img class="img-responsive" src="img/Iridium 9555/prev-1.png" alt="iridium 9555">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Iridium 9555 </h3>
                     </div>
                 </div>
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="Iridium-9555.php">
+            <a href="Iridium-9575-Extreme.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/Iridium 9555/prev.png" alt="iriidum 9555">
+                    <img class="img-responsive" src="img/9575 Extreme/prev.jpg" alt="iridium 9575">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Iridium 9555 </h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
                     </div>
                 </div>
                 </a>
@@ -120,7 +120,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/thuraya xt pro/prev.jpeg" alt="thuraya xt pro">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Ожидается</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO </h3>
+                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO </h3>
                     </div>
                 </div>
                 </a>
@@ -150,7 +150,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya XT dual/prev.jpg" alt="thuraya xt dual">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Thuraya XT Dual </h3>
+                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT Dual </h3>
                     </div>
                 </div>
                 </a>
@@ -160,7 +160,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya XT/prev.png" alt="thuraya xt">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Thuraya XT </h3>
+                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT </h3>
                     </div>
                 </div>
                 </a>

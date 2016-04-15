@@ -218,29 +218,28 @@
         <!-- Features Section -->
         <div class="row">
 
-            <!--<div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px">Iridium 9575 + 200 min + Pelican Case</span>  <small><span class="label label-danger">Акция</span></small></h2>
+            <div class="col-lg-12">
+                <h2 class="page-header"><span style="margin-left:0px"><small>Полный набор:</small> Iridium 9555 + 500 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>
             </div>
-            <div class="col-md-4" style="margin-left:85px">
-                <img class="img-responsive" src="img/iridium9575_kit.png" alt="Iridium 9575">
+            <div class="col-md-4" style="margin-left:25px">
+                <img class="img-responsive" src="img/Iridium-9555-Phone-Pelican-2.jpg" alt="Iridium 9555">
             </div>
             <div class="col-md-6" style="margin-left:15px">
-                <p class="lead">Акционное предложение от Iridium:</p>
-                <p>Спутниковый телефон Iridium 9575 с сим-картой + 200 минут эфирного времени и Pelican Case 1200 <br> <h4>по цене <b>1400 $</b></h4> <del>вместо 2050 $</del>. Количество акционных предложений ограничено. </p>
+                <p class="lead">Cпецпредложение от Iridium:</p>
+                <p>Спутниковый телефон Iridium 9555 с сим-картой + 500 минут эфирного времени <br> <h4>по цене <b>1550 $</b></h4> <br> Количество акционных предложений ограничено.</p>
                 <ul>
-                    <li>Самый защищенный спутниковый телефон</li>
-                    <li>Противоударный, пыле-, влаго- защищённый кейс</li>
-                    <li>200 минут эфирного времени</li>
+                    <li>Защищенный спутниковый телефон</li>
+                    <li>500 минут эфирного времени</li>
                     <li>100% покрытие Земли</li>
                     <li>Надежность и качество Иридиум</li>
                 </ul>
                 <br>
-                <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-primary btn-md">Подробнее</a></p>
-            </div>-->
+                <p style="text-align:center"><a href="Iridium-9555.php" class="btn btn-primary btn-md">Подробнее</a></p>
+            </div>
 
             
             
-            <div class="col-lg-12">
+            <!--<div class="col-lg-12">
                 <h2 class="page-header"><span style="margin-left:0px"><small>Новинка 2015 года!</small> Thuraya XT Lite</span>  <small><span class="label label-danger">New</span></small></h2>
             </div>
             <div class="col-md-4" style="margin-left:85px">
@@ -259,12 +258,12 @@
                     <li>Цена-качество</li>
                 </ul>
                 <p style="text-align:center"><a href="thuraya-xt-lite.php" class="btn btn-primary btn-md">Подробнее</a></p>
-            </div>
+            </div>-->
 
        		<div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Надёжный</small> Globalstar GSP-2900</span></h2>
+                <h2 class="page-header"><span style="margin-left:0px"><small>Надёжный:</small> Globalstar GSP-2900</span></h2>
             </div>
-            <div class="col-md-4" style="margin-left:85px">
+            <div class="col-md-4" style="margin-left:25px">
                 <img class="img-responsive" src="img/blog/Globalstar-GSP-2900-2.jpg" alt="Globalstar GSP-2900">
             </div>
             <div class="col-md-6" style="margin-left:15px">

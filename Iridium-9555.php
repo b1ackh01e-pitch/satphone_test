@@ -94,11 +94,10 @@
                         <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1100<sup>$</sup></span>
+                        <span class="price"><sup></sup>1250<sup>$</sup></span>
                         <span class="period"><b>Анонимное подключение в США</b></span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item">Iridium 9555</li>
                    		<li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>
@@ -111,21 +110,18 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>Iridium 9555 + Pelican Case</b></h3>
+                        <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>Iridium 9555 + 500 min</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1350<sup>$</sup></span>
-                        <span class="period">Максимальная защита</span>
+                        <span class="price"><sup></sup>1550<sup>$</sup></span>
+                        <span class="period">Полный набор</span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item">Iridium 9555</li>
-                        <li class="list-group-item"><b><a href="pelican-case.php">Pelican Case 1200</a></b></li>
+                        <li class="list-group-item"><b>Сим-карта + 500 минут эфирного времени</b></li>
                         <li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
-                   		<li class="list-group-item">Хорошие скидки</li>
                         <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item">Возможность открытия кредитной линии</li>
                         <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Iridium">Заказать</button>
                         </li>
                     </ul>
@@ -154,51 +150,51 @@
                     </ul>
                 </div>
             </div>
-        <div class="col-md-12" align="center" style="margin-top: 10px">
-        	<img class="img-responsive" src="img/Iridium 9555/4.jpg" alt="Iridium 9555">
+                <div class="col-md-12" align="center" style="margin-top: 10px">
+                	<img class="img-responsive" src="img/Iridium 9555/4.jpg" alt="Iridium 9555">
+                </div>
         </div>
-            </div>
 
-            <form method="post" action="../bin/zakaz.php">
-           <input type="hidden" name="zakaz_type" value="Iridium">
-           <input type="hidden" name="tovar" value="">
-           <input type="hidden" name="tovar_url" value="">
-            <div class="modal fade" id="Iridium" tabindex="-1" role="dialog" aria-labelledby="IridiumLabel" aria-hidden="true">
-			  <div class="modal-dialog">
-				<div class="modal-content">
-				  <div class="modal-header">
-					<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Закрыть</span></button>
-					<h4 class="modal-title" id="IridiumLabel">Форма заказа</h4>
-				  </div>
-				  <div class="modal-body">
-				  	<h4 style="padding-top:0;margin-top:0;">Вы заказываете – Iridium 9555</h4>
-					<div class="input-group">
-					  <span class="input-group-addon">&#9997</span>
-					  <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
-					</div>
-					<br />
-					<div class="input-group">
-					  <span class="input-group-addon">&#8481</span>
-					  <input type="text" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
-					</div>
-					<br />
-					<div class="input-group">
-					  <span class="input-group-addon">&#9993</span>
-					  <input type="text" class="form-control" placeholder="E-mail" name='u_mail'>
-					</div>
-				  </div>
-				  <div class="modal-footer">
-					<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
-				  </div>
-				</div>
-			  </div>
-			</div>
-			</form>
+                        <form method="post" action="../bin/zakaz.php">
+                           <input type="hidden" name="zakaz_type" value="Iridium">
+                           <input type="hidden" name="tovar" value="">
+                           <input type="hidden" name="tovar_url" value="">
+                            <div class="modal fade" id="Iridium" tabindex="-1" role="dialog" aria-labelledby="IridiumLabel" aria-hidden="true">
+                			  <div class="modal-dialog">
+                				<div class="modal-content">
+                				  <div class="modal-header">
+                					<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Закрыть</span></button>
+                					<h4 class="modal-title" id="IridiumLabel">Форма заказа</h4>
+                				  </div>
+                				  <div class="modal-body">
+                				  	<h4 style="padding-top:0;margin-top:0;">Вы заказываете – Iridium 9555</h4>
+                					<div class="input-group">
+                					  <span class="input-group-addon">&#9997</span>
+                					  <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
+                					</div>
+                					<br />
+                					<div class="input-group">
+                					  <span class="input-group-addon">&#8481</span>
+                					  <input type="text" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
+                					</div>
+                					<br />
+                					<div class="input-group">
+                					  <span class="input-group-addon">&#9993</span>
+                					  <input type="text" class="form-control" placeholder="E-mail" name='u_mail'>
+                					</div>
+                				  </div>
+                				  <div class="modal-footer">
+                					<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
+                				  </div>
+                				</div>
+                			  </div>
+                			</div>
+            			</form>
 			
             <div class="col-md-4">
                 <h3>Описание модели</h3>
-                <p>Спутниковый телефон <b>Iridium 9555</b> - улучшенная и доработанная версия, можно уже сказать, легендарной модели спутникового телефона Iridium Motorola 9505A. Новая модель отличается меньшим весом, размером и степенью защищенности. Но основное преимущество спутникового телефона <b>Iridium 9555</b> перед предшественником — это наличие USB интерфейса, что позволяет использование телефона в качестве модема (dial-up) для передачи данных. Ранее для такой функции необходимо было приобретение дорогостоящего комплекта DataKit. <b>Иридиум 9555</b> не воспроизводит картинки, на нем нельзя прослушать музыку или поиграть в игры, он предназначен чтобы звонить и принимать звонки. Всегда и везде, без каких-либо исключений. Но теперь еще и с возможностью передачи данных. Настоящий, суровый телефон!</p>
-                <p><b>Iridium 9555</b> обладает простым интерфейсом, а следовательно и легок в эксплуатации. Если сравнивать с прошлыми моделями Иридиум, то данный телефон имеет дисплей в более ярком исполнении и больший спектр возможностей работы с эл. почтой и SMS. Конечно, от предшественников сохранилось все самое лучшее, в том чиле главный козырь связи Иридиум — действительно глобальное покрытие. С ним вы сможете совершать звонки на любом континенте, будь то Австралия или Северный полюс. Экспедиции, спасательные операции, военные США — все эти чрезвычайно требовательные клиенты выбирают именно Иридиум для обеспечения связи в любых условиях.</p>
+                <p>Спутниковый телефон <b>Iridium 9555</b> - улучшенная и доработанная версия, можно уже сказать, легендарной модели спутникового телефона Iridium Motorola 9505A. Новая модель отличается меньшим весом, размером и высокой степенью защищенности. Но основное преимущество перед предшественником — это наличие USB интерфейса, что позволяет использование телефона в качестве модема (dial-up) для передачи данных. Ранее для такой функции необходимо было приобретение дорогостоящего комплекта DataKit. Этот телефон не воспроизводит картинки, на нем нельзя прослушать музыку или поиграть в игры, он предназначен чтобы звонить и принимать звонки всегда и везде, без каких-либо исключений. А теперь еще и с возможностью передачи данных. </p>
+                <p><b>Iridium 9555</b> обладает простым интерфейсом, а следовательно и легок в эксплуатации. Если сравнивать с прошлыми моделями Иридиум, то данный телефон имеет дисплей в более ярком исполнении и больший спектр возможностей работы с эл. почтой и SMS. Конечно, от предшественников сохранилось все самое лучшее, в том чиле главное преймущество связи Иридиум — действительно глобальное покрытие. С ним вы сможете совершать звонки на любом континенте, будь то Австралия или Северный полюс. Экспедиции, спасательные операции, военные США — все эти чрезвычайно требовательные клиенты выбирают именно Иридиум для обеспечения связи в любых условиях.</p>
                 <a href="http://www.youtube.com/watch?v=w3xr5lFjUcY" target="_blank">Видео обзор Iridium 9555</a>
             </div>
             
