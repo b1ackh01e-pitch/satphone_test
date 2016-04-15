@@ -27,7 +27,7 @@
   -moz-border-radius: 15px;
    border-radius: 15px;
 }
-.close {
+/*.close {
     height: 26px;
     width: 55px;
     left: 10px;
@@ -42,7 +42,7 @@
 }
 .close:hover {
     background-color: #ffffff;
-}
+}*/
 
 @media (max-width: 600px) {
   .close {
