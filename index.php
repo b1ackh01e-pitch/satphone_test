@@ -288,6 +288,21 @@
         <h3>Последние новости и статьи</h3>
         <br>
     		<div class="list-group">
+            
+            <div class="media">
+              <div class="pull-left">
+                <a href="blog/blog-17.php">
+                  <img class="media-object" src="img/blog/car-internet.png" style="border-radius: 15px;" alt="интернет в машине">
+                </a>
+              </div>
+              <div class="media-body">
+              <a href="blog/blog-17.php" class="list-group-item">
+                <h4 class="media-heading">Спутниковый интернет и телефон в машине</h4>
+                <p>Каждый любитель дальних путешествий на автомобиле, особенно путешествий в отдаленные от цивилизации районы, задумывался о возможности использовать интернет и связь в автомобиле...</p>
+                </a>        
+              </div>
+            </div>   
+
 
             <div class="media">
               <div class="pull-left">
@@ -346,7 +361,7 @@
 			</div>
             
               <br>
-              <span style="float: right"><a href="blog/blog.php">Все статьи</a></span>
+              <span style="float: right"><a href="blog/blog-17.php">Все статьи</a></span>
               <br>
 			
 		</div>	

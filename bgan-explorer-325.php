@@ -94,7 +94,7 @@
                         <h3 class="panel-title">Купить</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>10 350<sup></sup></span>
+                        <span class="price"><sup>$</sup> 9300<sup></sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> Покажите где и получите дешевле найденного!</span>
                     </div>
                     <ul class="list-group">
@@ -163,7 +163,7 @@
                 	  <li>Активная следящая комбинированная Inmarsat BGAN и GPS/LNA антенна</li>
                 	  <li>Голос: 2-двухпроводная линия, RJ-11 телефон/факс 4 кбит, 3.1kHz аудио, поддержка SMS</li>
                 	  <li>Интерфейсы: 2 x Ethernet, 1 x RJ-11</li>
-                	  <li>Температура использования: -25°C...+55°C</li>
+                	  <li>Температура использования: -40°C...+80°C</li>
                 </ul>
                 <br />
                 <b>Особенности:</b>
