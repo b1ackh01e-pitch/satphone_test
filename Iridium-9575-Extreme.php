@@ -160,7 +160,9 @@
         
             </div>
             
-            <form method="post" action="../bin/zakaz.php">
+           <form action="https://formspree.io/a.bub@me.com" method="POST">
+            <input type="hidden" name="_next" value="//satphone.com.ua/done.php" />
+            <input type="hidden" name="_subject" value="Заказ Satphone" />
            <input type="hidden" name="zakaz_type" value="Iridium">
            <input type="hidden" name="tovar" value="">
            <input type="hidden" name="tovar_url" value="">

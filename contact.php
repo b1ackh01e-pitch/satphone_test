@@ -97,30 +97,32 @@
         <div class="row">
             <div class="col-md-8">
                 <h3>Обратная связь</h3>
-                <form name="sentMessage" id="contactForm" novalidate>
+                <form action="https://formspree.io/a.bub@me.com" method="POST">
+                <input type="hidden" name="_next" value="//satphone.com.ua/done-zvonok.php" />
+                <input type="hidden" name="_subject" value="Обратная связь" />
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Имя:</label>
-                            <input type="text" class="form-control" id="name" required data-validation-required-message="Ваше имя">
+                            <input type="text" name="name" class="form-control" id="name" required data-validation-required-message="Ваше имя">
                             <p class="help-block"></p>
                         </div>
                     </div>
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Номер телефона:</label>
-                            <input type="tel" class="form-control" id="phone" required data-validation-required-message="Ваш номер телефона">
+                            <input type="text" name="tel" class="form-control" id="phone" required data-validation-required-message="Ваш номер телефона">
                         </div>
                     </div>
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Email:</label>
-                            <input type="email" class="form-control" id="email" required data-validation-required-message="Ваш контактный Email">
+                            <input type="email" name="email" class="form-control" id="email" required data-validation-required-message="Ваш контактный Email">
                         </div>
                     </div>
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Сообщение:</label>
-                            <textarea rows="10" cols="100" class="form-control" id="message" required data-validation-required-message="Ваше сообщение" maxlength="999" style="resize:none"></textarea>
+                            <textarea rows="10" cols="100" type="text" name="info" class="form-control" id="message" required data-validation-required-message="Ваше сообщение" maxlength="999" style="resize:none"></textarea>
                         </div>
                     </div>
                     <div id="success"></div>
