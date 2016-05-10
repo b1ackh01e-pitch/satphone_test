@@ -110,8 +110,9 @@
         <div class="head-line"><button type="button" class="btn btn-primary btn-sm" data-toggle="modal" data-target="#zvonok"><i class="fa fa-comments-o"></i> Бесплатная консультация</button></div>
     </nav>
 
-    <form method="post" action="../bin/online.php">
-               <input type="hidden" name="kurs" value="Обратный звонок">
+            <form action="https://formspree.io/a.bub@me.com" method="POST">
+               <input type="hidden" name="_next" value="//satphone.com.ua/done-zvonok.php" />
+               <input type="hidden" name="_subject" value="Обратный звонок Satphone" />
                 <div class="modal fade" id="zvonok" tabindex="-1" role="dialog" aria-labelledby="zvonokLabel" aria-hidden="true">
                   <div class="modal-dialog">
                     <div class="modal-content">
@@ -124,16 +125,16 @@
                         <br>
                         <div class="input-group">
                           <span class="input-group-addon"><i class="fa fa-user fa-lg"></i></span>
-                          <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
+                          <input type="text" class="form-control" placeholder="Ваше имя" name='name'>
                         </div>
                         <br />
                         <div class="input-group">
                           <span class="input-group-addon"><i class="fa fa-phone fa-lg"></i></span>
-                          <input type="text" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
+                          <input type="text" class="form-control" placeholder="Контактный номер телефона" name='tel'>
                         </div>
                       </div>
                       <div class="modal-footer">
-                        <button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
+                        <button type="submit" class="btn btn-primary" value="Send">Отправить</button>
                       </div>
                     </div>
                   </div>
