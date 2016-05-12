@@ -47,14 +47,15 @@
 				<select class="form-control" id="first" name="operator" style="width: 355px;" onChange="$('.operators-time').hide(); $('#' + this.value).show();">
 					<option value="0">Выберите оператора</option>
 					<option value="Iridium">Iridium</option>
+					<option value="Inmarsat">Inmarsat</option>
 					<option value="Thuraya">Thuraya</option>
 					<option value="Globalstar">Globalstar</option>
-					<option value="Inmarsat">Inmarsat</option>
 				</select>
 
 					<br>
-
-				<select class="form-control operators-time" id="Iridium" style="width: 355px;display:none;">
+				
+				<select class="form-control operators-time" name="voucher" id="Iridium" style="width: 355px;display:none;">
+					<option value="0">Выберите ваучер</option>
 					<option value="75">75 мин (199$)</option>
 					<option value="200">200 мин (540$)</option>
 					<option value="500">500 мин (745$)</option>
@@ -63,7 +64,19 @@
 					<option value="5000">5000 мин (5000$)</option>
 				</select>
 
-				<select class="form-control operators-time" id="Thuraya" style="width: 355px;display:none;">
+				<select class="form-control operators-time" name="voucher" id="Inmarsat" style="width: 355px;display:none;">
+					<option value="0">Выберите ваучер</option>
+					<option value="25">25 unit (32$)</option>
+					<option value="50">50 unit (62$)</option>
+					<option value="100">100 unit (122$)</option>
+					<option value="250">250 unit (305$)</option>
+					<option value="500">500 unit (612$)</option>
+					<option value="1000">1000 unit (1224$)</option>
+					<option value="2500">2500 unit (3058$)</option>
+				</select>
+
+				<select class="form-control operators-time" name="voucher" id="Thuraya" style="width: 355px;display:none;">
+					<option value="0">Выберите ваучер</option>
 					<option value="20">20 unit (29$)</option>
 					<option value="50">50 unit (73$)</option>
 					<option value="160">160 unit (226$)</option>
@@ -72,22 +85,13 @@
 					<option value="2500">2500 unit (3011$)</option>
 				</select>
 
-				<select class="form-control operators-time" id="Globalstar" style="width: 355px;display:none;">
+				<select class="form-control operators-time" name="voucher" id="Globalstar" style="width: 355px;display:none;">
+					<option value="0">Выберите ваучер</option>
 					<option value="50">50 мин (56$)</option>
 					<option value="100">100 мин (103$)</option>
 					<option value="250">250 мин (242$)</option>
 					<option value="500">500 мин (465$)</option>
 					<option value="1000">1000 мин (839$)</option>
-				</select>
-
-				<select class="form-control operators-time" id="Inmarsat" style="width: 355px;display:none;">
-					<option value="25">25 unit (32$)</option>
-					<option value="50">50 unit (62$)</option>
-					<option value="100">100 unit (122$)</option>
-					<option value="250">250 unit (305$)</option>
-					<option value="500">500 unit (612$)</option>
-					<option value="1000">1000 unit (1224$)</option>
-					<option value="2500">2500 unit (3058$)</option>
 				</select>
 
 					<br>
@@ -148,6 +152,13 @@
     
     <script type="text/javascript">
 		selectList = document.forms["balans"].elements["operator"];
+		selectedIndex = selectList.selectedIndex;
+		value = selectList.options[selectedIndex].value;
+		text = selectList.options[selectedIndex].text;
+	</script>
+
+	<script type="text/javascript">
+		selectList = document.forms["balans"].elements["voucher"];
 		selectedIndex = selectList.selectedIndex;
 		value = selectList.options[selectedIndex].value;
 		text = selectList.options[selectedIndex].text;
