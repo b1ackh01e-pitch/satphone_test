@@ -54,6 +54,16 @@
 
         <!-- Team Members -->
         <div class="row">
+         <div class="col-md-4 text-center">
+        <a href="bgan540.php">
+            <div class="thumbnail">
+                <img class="img-responsive" src="img/bgan540/prew.png" alt="bgan 540 m2m">
+                <div class="caption">
+                    <h3><small>Спутниковый терминал</small><br> BGAN Explorer 540 M2M</h3>
+                </div>
+            </div>
+            </a>
+        </div>
         <div class="col-md-4 text-center">
         <a href="gsp-2900.php">
             <div class="thumbnail">

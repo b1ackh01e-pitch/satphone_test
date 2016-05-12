@@ -488,4 +488,9 @@
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>http://satphone.com.ua/bgan540.php</loc>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
 </urlset>

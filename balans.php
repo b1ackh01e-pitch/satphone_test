@@ -58,6 +58,7 @@
 					<option value="0">Выберите ваучер</option>
 					<option value="75">75 мин (199$)</option>
 					<option value="200">200 мин (540$)</option>
+					<option value="MENA">500 MENA (485$)</option>
 					<option value="500">500 мин (745$)</option>
 					<option value="1000">1000 мин (1400$)</option>
 					<option value="3000">3000 мин (4000$)</option>
