@@ -23,14 +23,10 @@ $(function() {
                 firstName = name.split(' ').slice(0, -1).join(' ');
             }
             $.ajax({
-                url: "./bin/contact_me.php",
+                url: "https://formspree.io/a.bub@me.com", 
                 type: "POST",
-                data: {
-                    name: name,
-                    phone: phone,
-                    email: email,
-                    message: message
-                },
+                data: {message: "hello!"},
+                dataType: "json",
                 cache: false,
                 success: function() {
                     // Success message
@@ -50,7 +46,7 @@ $(function() {
                     $('#success').html("<div class='alert alert-danger'>");
                     $('#success > .alert-danger').html("<button type='button' class='close' data-dismiss='alert' aria-hidden='true'>&times;")
                         .append("</button>");
-                    $('#success > .alert-danger').append("<strong>Извините, " + firstName + " похоже почтовый сервер не отвечает...</strong> Но вы можете нам написать прямо на <a href='mailto:info@satphone.com.ua?Subject=Связь;>info@satphone.com.ua</a> ? Извините за временное неудобство!");
+                    $('#success > .alert-danger').append("<strong>Извините, " + firstName + " что-то пошло не так.</strong> Но вы можете нам написать прямо на <a href='mailto:info@satphone.com.ua?Subject=Связь;>info@satphone.com.ua</a> . Извините за временное неудобство!");
                     $('#success > .alert-danger').append('</div>');
                     //clear all fields
                     $('#contactForm').trigger("reset");

@@ -127,7 +127,7 @@
                     </div>
                     <div id="success"></div>
                     <!-- For success/fail messages -->
-                    <button type="submit" class="btn btn-primary">Отправить</button>
+                    <button type="submit" value="Send" class="btn btn-primary">Отправить</button>
                 </form>
             </div>
 
