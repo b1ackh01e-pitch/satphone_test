@@ -10,7 +10,7 @@
     <meta name="keywords" content="">
 
 
-    <title>Спутниковая накладка Thuraya SatSleeve | Спутниковая связь Турайя</title>
+    <title>Спутниковая накладка Thuraya SatSleeve iPhone, Android, Galaxy | Спутниковая связь Турайя</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -92,7 +92,7 @@
                 <div class="col-md-4">
                 <div class="panel panel-default text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title">1 шт</h3>
+                        <h3 class="panel-title">1 шт <br /> <span class="label label-info">для iPhone 5/6</span></h3>
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup></sup>830<sup>$</sup></span>
@@ -109,21 +109,19 @@
                 </div>
             </div>
             <div class="col-md-4">
-                <div class="panel panel-info text-center">
+                <div class="panel panel-default text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
+                        <h3 class="panel-title"> 1 шт <br /> <span class="label label-info">для Samsung Galaxy S3/S4</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><sup></sup>700<sup>$</sup></span>
+                        <span class="period"><strong>Анонимное подключение в АОЭ</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
-                   		<li class="list-group-item">Хорошие скидки</li>
-                        <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
+                        <li class="list-group-item">Тех. поддержка</li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item">Возможность открытия кредитной линии</li>
                         <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#SatSleeve">Заказать</button>
                         </li>
                     </ul>
