@@ -160,3 +160,21 @@ float:left;
 width:100%;
 background: url(img/sim-fon.jpg) no-repeat;
 }
+
+.col-lg-act {
+position:relative;
+min-height:1px;
+height: 480px;
+padding-right:15px;
+padding-left:15px;
+float:left;
+width:100%;
+}
+
+.background-tracking {
+position:relative;
+height: 330px;
+width:100%;
+background-size: cover;
+background-image:url(../img/iridium_products_extreme_desktop.jpg);
+}

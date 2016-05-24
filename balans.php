@@ -41,7 +41,7 @@
 	 <form action="https://formspree.io/a.bub@me.com" method="POST" name="balans">      
 	 <input type="hidden" name="_next" value="//satphone.com.ua/done.php" />
      <input type="hidden" name="_subject" value="Заказ баланс Satphone" />  
-		<div class="col-lg-me" style="background-image:url(img/sim-fon.jpg)">      
+		<div class="col-lg-me" style="background-image:url(img/sim-fon.jpg); border-radius: 4px;">      
 			<div class="col-md-4-me text-center">
  
 				<select class="form-control" id="first" name="operator" style="width: 355px;" onChange="$('.operators-time').hide(); $('#' + this.value).show();">
