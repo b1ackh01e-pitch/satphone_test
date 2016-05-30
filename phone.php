@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="">
-    <meta name="keywords" content="спутниковый телефон купить, купить спутниковый телефон в Киеве, iridium 9575, inmarsat, thuraya, globalstar, gsp-1700">
+    <meta name="keywords" content="спутниковый телефон, iridium 9575, inmarsat, thuraya">
 
    <title>Спутниковая связь, спутниковые телефоны Thuraya, Inmarsat, Iridium, Globalstar</title>
 

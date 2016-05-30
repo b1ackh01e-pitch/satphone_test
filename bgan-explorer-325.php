@@ -95,7 +95,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup>$</sup> 9300<sup></sup></span>
-                        <span class="period"><strong>Нашли дешевле?</strong> Покажите где и получите дешевле найденного!</span>
+                        <span class="period"><b>Уточняйте актуальную цену.</b> Из-за сезонности спроса на подобное оборудование и различных поставщиков, иногда цена может ощутимо меняться в меньшую сторону.</span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>

@@ -121,7 +121,7 @@
 						</div>
 						<div class="checkbox text-left">
 						  <label>
-						    <input type="checkbox" value="Оплачено">
+						    <input type="checkbox" name="Oplacheno" value="Оплачено">
 						    Я оплачивал ваучер и активацию
 						  </label>
 						</div>

@@ -11,10 +11,10 @@
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
     <meta name='wmail-verification' content='ffd6386bef6b85d72e7c991594008a6b' />
     <meta name="description" content="Купить спутниковый телефон Iridium, Inmarsat, Thuraya, Globalstar. Лучшие цены в Украине. Официально, доставка, гарантия, сервис.">
-    <meta name="keywords" content="спутниковый телефон, Iridium, Inmarsat, Thuraya, Globalstar">
+    <meta name="keywords" content="спутниковый телефон, оборудование, Iridium, Inmarsat, Thuraya, Globalstar">
 
     <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar</title>
-    <link rel="shortcut icon" href="favicon.ico"></link>
+    <link rel="shortcut icon" href="favicon.ico">
 
     <!-- Bootstrap Core CSS -->
     <link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet">
@@ -173,7 +173,7 @@
             <h2 class="text-center"> Iridium 9575 Extreme </h2>
             <br>
                 <a href="Iridium-9575-Extreme.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/Iridium 9575 Extr.png" alt="Спутниковый телефон Iridium 9575 Extreme">
+                    <img class="img-responsive img-portfolio img-hover" src="img/Iridium9575.png" alt="Спутниковый телефон Iridium 9575 Extreme">
                 </a>
             <p class="text-center well"><b>Iridium 9575</b> самый прочный и надежный спутниковый телефон на данный момент. Создан для экстремальных условий. <br> <a href="Iridium-9575-Extreme.php">Подробнее...</a></p>
             </div>
@@ -192,7 +192,7 @@
             <h2 class="text-center"> Thuraya XT </h2>
             <br>
                 <a href="Thuraya-XT.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/Thuraya XT.png" alt="Спутниковый телефон Thuraya XT">
+                    <img class="img-responsive img-portfolio img-hover" src="img/ThurayaXT.png" alt="Спутниковый телефон Thuraya XT">
                 </a>
         		<p class="text-center well"><b>Thuraya XT</b> — элегантный и функциональный телефон бизнес-класса для деловых поездок и туризма. <br> <a href="Thuraya-XT.php">Подробнее...</a></p>
             </div>
@@ -379,7 +379,7 @@
         <div class="well">
             <div class="row">
                 <div class="col-lg-8">
-                    <p>Если Вы не нашли то, что искали, но всё еще хотите <b>купить спутниковый телефон</b> или спутниковое оборудование — оставьте заявку, мы свяжемся с Вами и найдем решение именно для Вас.</p>
+                    <p> Если Вы не нашли то, что искали, но всё еще хотите <b>купить спутниковый телефон</b> или спутниковое оборудование — оставьте заявку, мы свяжемся с Вами и найдем решение именно для Вас. </p>
                 </div>
                 <div class="col-md-4">
                     <a class="btn btn-lg btn-default btn-block" href="contact.php#sos">Оставить заявку</a>

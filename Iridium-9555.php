@@ -7,9 +7,9 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Купить спутниковый телефон Iridium 9555, описание, цены. Сервис, доставка, гарантия. По всей Украине.">
-    <meta name="keywords" content="спутниковый телефон, иридиум, iridium, iridium 9555, купить спутниковый телефон">
+    <meta name="keywords" content="спутниковый телефон, иридиум, iridium, iridium 9555,">
 
-    <title>Спутниковый телефон Iridium 9555</title>
+    <title>Купить спутниковый телефон Iridium 9555 в Киеве, описание, характеристики, лучшие цены на спутниковую связь.</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -39,14 +39,14 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				Спутниковый телефон Iridium 9555
+				 Iridium 9555
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
                     <li><a href="phone.php">Спутниковые телефоны</a>
 					</li>
-                    <li class="active">Спутниковый телефон Iridium 9555</li>
+                    <li class="active">Iridium 9555</li>
                 </ol>
             </div>
         </div>

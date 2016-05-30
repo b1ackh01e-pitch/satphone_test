@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>Спутниковый терминал Iridium Pilot</title>
+    <title>Спутниковый терминал Iridium Pilot — спутниковая связь и стабильный интернет по всей планете</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -46,7 +46,7 @@
                     </li>
                     <li><a href="wae.php">Спутниковое оборудование</a>
                     </li>
-                    <li class="active">Спутниковый терминал Iridium Pilot</li>
+                    <li class="active">Iridium Pilot</li>
                 </ol>
             </div>
         </div>
@@ -95,7 +95,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="period"><b>Уточняйте актуальную цену.</b> Из-за сезонности спроса на подобное оборудование и различных поставщиков, иногда цена может ощутимо меняться в меньшую сторону.</span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>
