@@ -13,7 +13,7 @@
     <meta name="description" content="Купить спутниковый телефон Iridium, Inmarsat, Thuraya, Globalstar. Лучшие цены в Украине. Официально, доставка, гарантия, сервис.">
     <meta name="keywords" content="спутниковый телефон, оборудование, Iridium, Inmarsat, Thuraya, Globalstar">
 
-    <title>Спутниковые телефоны и оборудование Iridium, Inmarsat, Thuraya, Globalstar</title>
+    <title>Спутниковый телефон и оборудование Iridium, Inmarsat, Thuraya, Globalstar</title>
     <link rel="shortcut icon" href="favicon.ico">
 
     <!-- Bootstrap Core CSS -->
@@ -52,7 +52,7 @@
             <div class="item active">
                 <div class="fill" style="background-image:url('img/slidex.jpeg');"></div>
                 <div class="carousel-caption">
-                    <h2>Спутниковые телефоны</h2>
+                    <h2>Спутниковый телефон</h2>
                     <h4>У нас можно купить спутниковый телефон по лучшим ценам в Украине. <br> Подбор, сервис, поддержка. В Киеве, Одессе. Доставка по Украине.</h4>
                 </div>
             </div>
