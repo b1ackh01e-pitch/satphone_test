@@ -228,7 +228,7 @@
         
         
          <form action="https://formspree.io/a.bub@me.com" method="POST">
-            <input type="hidden" name="_next" value="//satphone.com.ua/done.php" />
+            <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
             <input type="hidden" name="_subject" value="Заказ Satphone" />
            <input type="hidden" name="zakaz_type" value="GlobalSim">
            <input type="hidden" name="tovar" value="">

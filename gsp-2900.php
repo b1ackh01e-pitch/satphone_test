@@ -98,7 +98,6 @@
            <form action="https://formspree.io/a.bub@me.com" method="POST">
             <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
             <input type="hidden" name="_subject" value="Заказ Satphone" />
-           <input type="hidden" name="zakaz_type" value="Sailor150">
            <input type="hidden" name="tovar" value="">
            <input type="hidden" name="tovar_url" value="">
             <div class="modal fade" id="Sailor150" tabindex="-1" role="dialog" aria-labelledby="Sailor150Label" aria-hidden="true">
