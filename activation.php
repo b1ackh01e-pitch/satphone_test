@@ -47,7 +47,7 @@
             </div>
 
 			 <form action="https://formspree.io/a.bub@me.com" method="POST" name="balans">      
-			 <input type="hidden" name="_next" value="//satphone.com.ua/done.php" />
+			 <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
 		     <input type="hidden" name="_subject" value="Активация Satphone" />
 		     <input type="hidden" name="zakaz_type" value="Активация сим-карты">
 			 <input type="hidden" name="tovar_url" value="">

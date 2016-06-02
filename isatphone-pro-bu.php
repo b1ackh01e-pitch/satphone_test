@@ -92,7 +92,7 @@
             </div>
             
             <form action="https://formspree.io/a.bub@me.com" method="POST">
-            <input type="hidden" name="_next" value="//satphone.com.ua/done.php" />
+            <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
             <input type="hidden" name="_subject" value="Заказ Satphone" />
            <input type="hidden" name="zakaz_type" value="Isatphone BU">
            <input type="hidden" name="tovar" value="">
@@ -161,7 +161,7 @@
                         <li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Explorer325">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary disabled" data-toggle="modal" data-target="#Explorer325">Заказать</button>
                         </li>
                     </ul>
                 </div>

@@ -98,7 +98,7 @@
             <div class="col-md-8">
                 <h3>Обратная связь</h3>
                 <form action="https://formspree.io/a.bub@me.com" method="POST">
-                <input type="hidden" name="_next" value="//satphone.com.ua/done-zvonok.php" />
+                <input type="hidden" name="_next" value="http://satphone.com.ua/done-zvonok.php" />
                 <input type="hidden" name="_subject" value="Обратная связь" />
                     <div class="control-group form-group">
                         <div class="controls">
