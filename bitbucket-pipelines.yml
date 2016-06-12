@@ -6,4 +6,4 @@ pipelines:
         script:
           - apt-get update
           - apt-get install -y ssh
-          - ssh -i id_rsa root@mysimple.name "cd /bad/satphone && git pull && chown -R root:root ../satphone"
+          - ssh -i id_rsa -o StrictHostKeyChecking=no root@mysimple.name "cd /bad/satphone && git pull && chown -R root:root ../satphone"
