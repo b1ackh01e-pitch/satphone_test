@@ -4,5 +4,6 @@ pipelines:
   default:
     - step:
         script:
+          - apt-get update
           - apt-get install sshpass
           - sshpass -p 'test' ssh root@mysimple.name "cd /bad/satphone && git pull && chown -R root:root ../satphone"
