@@ -1,0 +1,8 @@
+image: ubuntu:16.04
+
+pipelines:
+  default:
+    - step:
+        script:
+          - apt-get install sshpass
+          - sshpass -p 'test' ssh root@mysimple.name "cd /bad/satphone && git pull && chown -R root:root ../satphone"
