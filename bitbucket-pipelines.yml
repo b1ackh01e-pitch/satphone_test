@@ -4,6 +4,35 @@ pipelines:
   default:
     - step:
         script:
-          - apt-get update
-          - apt-get install -y sshpass
-          - sshpass -p 'test' ssh root@mysimple.name "cd /bad/satphone && git pull && chown -R root:root ../satphone"
+          - >
+             cat <<EOT >> greetings.txt
+              -----BEGIN RSA PRIVATE KEY-----
+              MIIEpQIBAAKCAQEAnh3j2O/lz4hzultwK+a0SH96UWvr5xhEz+rzHAFZL3GMLfvv
+              EmY7MGxH2vR+mvNOpZ1EdqshdiuzAb3Ra5EnDJEWc5Dh5yRJz+FoAOGusfz29iWQ
+              1cA2zi8VEz3+Hixh5mMFrgTegrEWfM6ln0q/wxjTJDqeb4a1Sr8NbBPUk3khrAUX
+              j8DSFjky/FaUgewrHL/QIsVNoosDK6ReaCGb/M0nxmmR+JrZDdTOFaB6xbDM+vAQ
+              rTB1LVr95kFZ6Zs5i4hI176vo+b36vePPMp0QqTv33+Alefvn+CXRt0PvMHLrq7P
+              qBVWsglyCRAYu2OzFtXxhjdKYiTAUWJHODU8JwIDAQABAoIBAFmhugq9G3pE8M2g
+              jfrlAifi09UaJ5VOJZvzpTKn9QW3CW771O+KMl1l1GnjlW2DJX8uoqPeqM5TQVto
+              XjHrC8bM7HxAkj60TH9iWNG/HYfaTakFbJAvMSI6gGjzCH3UTP8L/SlDq1tMxeGk
+              RzEAb6pKBU8RR8UTCOxBV3t/1k5uRTEPvEHYh6MfrzcVE3F7M0RldI/m771Re0ZI
+              2aHGZnYLex1LRLT0gRJHEI6w081qw1+zes/5iuZnkvoJKHHEmSwLwXoPvPbVbca3
+              ThTHWpmQmlNcIazsaDaB6XuNMxwrMFTfgje4LRIhyYvxBO6r77w5N6N0MyQ6dhQ8
+              dnS/dXECgYEAy5Aw6V1oLXMZZSr3CNr+me87MGmNcJZSKaC331awX8sv+arWRPTu
+              eYcfYXtD+L7kdtAso6U42lsiKUGbjdaVriYjGr+zbUf5K/H6vsdSK0kesbxKn9LN
+              qn0EZfY0/c6UoYUP31vW5Qwwv1rWpfNWvDpnChTAUcjY3gMBx7wIuDkCgYEAxtjE
+              ofN/LFHDKy0No0wk6mxdMe/Wj501tdtaMsvmciqV9RvM1sfPwBTg8NUIqghoIAsk
+              fHMYkjqNYo4PBfGYF20pYo/MM4v9T4YYw8d7K3D5lqnyMEgS4dci5GyipjmEse54
+              qqMe0Q5BvlWzilYZMxXlWdbwkaIx9zG6aUZJ118CgYEAg372iZlENa/XZMnXYIoO
+              06N9Sa21p1gDZU6j2IroTkk0CYS4+zx5XFnUBKWa5/FwJeweGeweCLe8Hoh6Eqre
+              b+vE23+gSWSn6iJbRqf9RWbrhAbM8ec74fj2QWNFIfszeg85jKCH9dflGYd1hyfl
+              DJxxeUqkXXBv3yJ0IPEvdMkCgYEAus93nDboqTh/RRbkkx+8Jsh7naiXSQEHLrzP
+              Np28+FDt5QKjJL0/flOfKGLb6vJO8JvHQWvYD7kWjxqrHohkvM1/betuipbf+lAe
+              //9uxdczhMpQj++GXcoCK9urysKK2acSki0BjKH6PdjB/hr5Pbc6a3a1N/zLOFLt
+              sG2qfb0CgYEAgiUFI/MMSHwbhgSLIyn9uiz/IXhKETgFp3QHBbOltm9FlR+8ANe9
+              YuFd6xJSZf30TQcY6iDGYHwFFfK/nEszCW7lP4LVlyonBXkjyysVqnOyP8+fohDm
+              k30S5dT4P3oTdA3XlGD4mGELLgBxyHzU7rqzW5M0MFotwzg070/GVm8=
+              -----END RSA PRIVATE KEY-----
+        
+              EOT
+          - ssh -i id_rsa root@mysimple.name "cd /bad/satphone && git pull && chown -R root:root ../satphone"
