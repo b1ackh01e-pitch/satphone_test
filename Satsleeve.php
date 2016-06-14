@@ -95,7 +95,7 @@
                         <h3 class="panel-title">1 шт <br /> <span class="label label-info">для iPhone 5/6</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>830<sup>$</sup></span>
+                        <span class="price"><sup></sup>800<sup>$</sup></span>
                         <span class="period"><strong>Анонимное подключение в АОЭ</strong></span>
                     </div>
                     <ul class="list-group">

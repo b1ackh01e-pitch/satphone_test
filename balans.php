@@ -56,24 +56,23 @@
 				
 				<select class="form-control operators-time" name="voucher" id="Iridium" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
-					<option value="75">75 мин (199$)</option>
-					<option value="200">200 мин (540$)</option>
-					<option value="MENA">500 MENA (485$)</option>
+					<option value="75">75 мин (180$)</option>
+					<option value="200">200 мин (495$)</option>
+					<option value="MENA">220 MENA (485$)</option>
 					<option value="500">500 мин (745$)</option>
-					<option value="1000">1000 мин (1400$)</option>
-					<option value="3000">3000 мин (4000$)</option>
-					<option value="5000">5000 мин (5000$)</option>
+					<option value="1000">1000 мин (1480$)</option>
+					<option value="3000">3000 мин (2975$)</option>
 				</select>
 
 				<select class="form-control operators-time" name="voucher" id="Inmarsat" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
 					<option value="25">25 unit (32$)</option>
-					<option value="50">50 unit (62$)</option>
-					<option value="100">100 unit (122$)</option>
-					<option value="250">250 unit (305$)</option>
-					<option value="500">500 unit (612$)</option>
-					<option value="1000">1000 unit (1224$)</option>
-					<option value="2500">2500 unit (3058$)</option>
+					<option value="50">50 unit (52$)</option>
+					<option value="100">100 unit (102$)</option>
+					<option value="250">250 unit (249$)</option>
+					<option value="500">500 unit (498$)</option>
+					<option value="1000">1000 unit (975$)</option>
+					<option value="2500">2500 unit (2390$)</option>
 				</select>
 
 				<select class="form-control operators-time" name="voucher" id="Thuraya" style="width: 355px;display:none;">
@@ -88,11 +87,10 @@
 
 				<select class="form-control operators-time" name="voucher" id="Globalstar" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
-					<option value="50">50 мин (56$)</option>
-					<option value="100">100 мин (103$)</option>
-					<option value="250">250 мин (242$)</option>
-					<option value="500">500 мин (465$)</option>
-					<option value="1000">1000 мин (839$)</option>
+					<option value="100">100 мин (95$)</option>
+					<option value="250">250 мин (220$)</option>
+					<option value="500">500 мин (420$)</option>
+					<option value="1000">1000 мин (800$)</option>
 				</select>
 
 					<br>

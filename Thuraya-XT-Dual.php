@@ -96,7 +96,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1320<sup>$</sup></span>
+                        <span class="price"><sup></sup>1300<sup>$</sup></span>
                         <span class="period"><strong>Анонимное подключение в ОАЭ</strong></span>
                     </div>
                     <ul class="list-group">
