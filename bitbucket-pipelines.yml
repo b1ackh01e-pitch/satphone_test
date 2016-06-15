@@ -7,4 +7,4 @@ pipelines:
           - apt-get update
           - apt-get install -y ssh
           - chmod 400 id_rsa
-          - ssh -i id_rsa -o StrictHostKeyChecking=no root@mysimple.name "cd /bad/satphone && git pull && chown -R root:root ../satphone"
+          - ssh -i id_rsa -o StrictHostKeyChecking=no root@mysimple.name "cd /bad/satphone && git pull origin master && chown -R root:root ../satphone"
