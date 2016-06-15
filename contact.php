@@ -83,6 +83,8 @@
                 </p>
                 <p><i class="fa fa-clock-o"></i> 
                     <abbr title="Hours"></abbr>: 10:00 — 20:00 без выходных</p>
+                <p><i class="fa fa-users"></i> 
+                    <abbr title="Users"></abbr>: <u>Встречи по договоренности</u></p>   
                 <p><i class="glyphicon glyphicon-shopping-cart"></i> 
                     <abbr title="Hours"></abbr>: 24/7 оформление заказов online</p>
                     <br>
