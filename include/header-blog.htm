@@ -25,9 +25,6 @@
                                 <a href="../phone.php">Спутниковые телефоны</a>
                             </li>
                             <li>
-                                <a href="../phone-bu.php">Спутниковые телефоны б/у</a>
-                            </li>
-                            <li>
                                 <a href="../arenda.php">Аренда</a>
                             </li>
                             <li>
@@ -54,10 +51,25 @@
                             <li>
                                 <a href="../accessories.php">Аксессуары</a>
                             </li>
+                            <li>
+                                <a href="../phone-bu.php">Спутниковые телефоны б/у</a>
+                            </li>
                         </ul>
                     </li>
-                    <li>
-                        <a href="../services.php">Услуги</a>
+
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Услуги <b class="caret"></b></a>
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="../activation.php">Активировать сим-карту</a>
+                            </li>
+                            <li>
+                                <a href="../balans.php">Пополнить счет</a>
+                            </li>
+                            <li>
+                                <a href="../iridium-tracking.php">Iridium Tracking</a>
+                            </li>
+                        </ul>
                     </li>
                     <li class="dropdown">
                         <a href="#" class="dropdown-toggle" data-toggle="dropdown">Операторы и тарифы <b class="caret"></b></a>
@@ -76,13 +88,13 @@
                             </li>
                         </ul>
                     </li>
-                    <li>
-                        <a href="../balans.php">Пополнение счета</a>
-                    </li>
                     <li class="dropdown">
                         <a href="#" class="dropdown-toggle" data-toggle="dropdown">Инфо<b class="caret"></b></a>
                         <ul class="dropdown-menu">
-                        	<li>
+                            <li>
+                                <a href="../satinfo.php">Безопасность спутниковой связи</a>
+                            </li>
+                            <li>
                                 <a href="../blog/blog-17.php">Статьи</a>
                             </li>
                             <li>
@@ -90,6 +102,9 @@
                             </li>
                             <li>
                                 <a href="../why.php">Наши преимущества</a> 
+                            </li>
+                            <li>
+                                <a href="../services.php">Услуги</a>
                             </li>
                             <li>
                                 <a href="../sms.php">Бесплатно отправить SMS</a> 
@@ -104,7 +119,39 @@
             <!-- /.navbar-collapse -->
         </div>
         <!-- /.container -->
+        <div class="head-line"><button type="button" class="btn btn-primary btn-sm" data-toggle="modal" data-target="#zvonok"><i class="fa fa-comments-o"></i> Бесплатная консультация</button></div>
     </nav>
+
+            <form action="https://formspree.io/a.bub@me.com" method="POST">
+               <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
+               <input type="hidden" name="_subject" value="Обратный звонок Satphone" />
+                <div class="modal fade" id="zvonok" tabindex="-1" role="dialog" aria-labelledby="zvonokLabel" aria-hidden="true">
+                  <div class="modal-dialog">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Закрыть</span></button>
+                        <h4 class="modal-title text-center" id="zvonokLabel">Обратный звонок</h4>
+                      </div>
+                      <div class="modal-body">
+                        <p class="lead text-center" style="padding-top:0;margin-top:0;">Нет времени искать на сайте? <br> Оставьте Ваш номер телефона. Мы сами перезвоним и c удовольствием ответим на все Ваши вопросы.</p>
+                        <br>
+                        <div class="input-group">
+                          <span class="input-group-addon"><i class="fa fa-user fa-lg"></i></span>
+                          <input type="text" class="form-control" placeholder="Ваше имя" name='name'>
+                        </div>
+                        <br />
+                        <div class="input-group">
+                          <span class="input-group-addon"><i class="fa fa-phone fa-lg"></i></span>
+                          <input type="text" class="form-control" placeholder="Контактный номер телефона" name='tel'>
+                        </div>
+                      </div>
+                      <div class="modal-footer">
+                        <button type="submit" class="btn btn-primary" value="Send">Отправить</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+            </form>
 
     <!-- Page Content -->
     <div class="container">

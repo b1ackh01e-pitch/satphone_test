@@ -140,7 +140,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Satsleeve/sshotspot-prev.jpg" alt="satsleeve hotspot">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал</small> <br> Thuraya SatSleeve Hotspot </h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал</small> <br> Thuraya SatSleeve+ / Hotspot </h3>
                     </div>
                 </div>
                 </a>

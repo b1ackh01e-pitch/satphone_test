@@ -40,7 +40,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				Спутниковый терминал Thuraya SatSleeve Hotspot
+				Спутниковый терминал Thuraya SatSleeve Hotspot / Satsleeve+
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
@@ -63,15 +63,19 @@
                         <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="1"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="2"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="3"></li>
                     </ol>
 
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
-                        <div class="item active">
+                    	<div class="item active">
+                            <img class="img-responsive" src="img/Satsleeve/sshotspot01.jpg" alt="Thuraya SatSleeve Hotspot">
+                        </div>
+                        <div class="item">
                             <img class="img-responsive" src="img/Satsleeve/sshotspot1.jpg" alt="Thuraya SatSleeve Hotspot">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/Satsleeve/sshotspot2.jpg" alt="Thuraya SatSleeve Hotspot">
+                            <img class="img-responsive" src="img/Satsleeve/sshotspot02.jpg" alt="Thuraya SatSleeve Hotspot">
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/Satsleeve/sshotspot3.jpg" alt="Thuraya SatSleeve Hotspot">
@@ -95,7 +99,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>920<sup>$</sup></span>
+                        <span class="price"><sup></sup>930<sup>$</sup></span>
                         <span class="period"><strong>Анонимное подключение в АОЭ</strong></span>
                     </div>
                     <ul class="list-group">
@@ -170,7 +174,7 @@
 					<h4 class="modal-title" id="SatSleeveLabel">Форма заказа</h4>
 				  </div>
 				  <div class="modal-body">
-				  	<h4 style="padding-top:0;margin-top:0;">Вы заказываете – Thuraya SatSleeve Hot Spot</h4>
+				  	<h4 style="padding-top:0;margin-top:0;">Вы заказываете – Thuraya SatSleeve HotSpot / Satsleeve+ </h4>
 					<div class="input-group">
 					  <span class="input-group-addon">&#9997</span>
 					  <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
@@ -197,7 +201,7 @@
 			
             <div class="col-md-4">
                 <h3>Описание модели</h3>
-                <p>Новинка конца 2015 года от Thuraya — спутниковый терминал SatSleeve Hotspot. Терминал сделан на базе достаточно популярного адаптера для смартфонов <a href="Satsleeve.php" target="_blank">SatSleeve</a>. Основное отличие — это то, что теперь у пользователя нет привязки к конкретному смартфону, с которым может работать адаптер. Терминал создает точку доступа Wi-Fi, подключаясь к нему с любого устройства Вы можете полноценно использовать спутниковую связь Thuraya: звонки, смс и интернет. </p>
+                <p>Новинка конца 2015 года от Thuraya — спутниковый терминал SatSleeve Hotspot / Satsleeve+. Терминал сделан на базе достаточно популярного адаптера для смартфонов <a href="Satsleeve.php" target="_blank">SatSleeve</a>. Основное отличие — это то, что теперь у пользователя нет привязки к конкретному смартфону, с которым может работать адаптер. Также, теперь терминал создает точку доступа Wi-Fi (в предыдущей версии подключение к устройству происходило через Bluetooth), что дает возможность использовать устройство на расстоянии действия Wi-Fi сети (до 30 метров). <br> Подключаясь к Satsleeve с любого устройства Вы можете полноценно использовать спутниковую связь Thuraya: звонки, смс и интернет. </p>
                 <p>Благодаря своей компактности и легкости, SatSleeve Hotspot идеально подходит для любых целей: туризм, профессиональная деятельность, связь на экстренный случай и т.п. Терминал очень легок в использовании — просто установите его на откртом пространстве, направьте антенну в небо и можете использовать возможности устройства. Подключение через Wi-Fi позволяет использовать терминал удаленно (на расстоянии до 30 метров), что дает возможность пользователю совершать звонки, отправляеть сообщения и работать с почтой, находясь при этом внутри помещения или укрытия.</p>
                 <p>Пребывая вдали от цивилизации, вместе с Thuraya SatSleeve, Вы будете уверены что останетесь всегда на связи.</p>
                 <br><a href="https://youtu.be/0pC3MFV-boc" target="_blank">Видео обзор Thuraya SatSleeve Hotspot</a></p> 
