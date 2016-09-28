@@ -102,7 +102,7 @@
                     <div class="tab-pane fade" id="service-sim">
                     	<br>
                    		 <div class="col-lg-12" align="center">
-                   		 	<p>Sim-карту Вы получаете бесплатно, оплачивая только минуты, который зачисляются на счет. </p>
+                   		 	<p>Sim-карту Вы получаете бесплатно, оплачивается только эфирное время. </p>
 							 <button type="button" class="btn btn-primary navbar-btn" data-toggle="modal" data-target="#InmarsatSim">Купить sim-карту Inmarsat</button>
 						</div>
                     </div>
