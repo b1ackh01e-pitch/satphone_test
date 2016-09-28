@@ -27,6 +27,7 @@
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
 
+
 </head>
 
 <body>
@@ -82,6 +83,8 @@
                     <li>Практически невозможно отследить/прослушать</li>
                     <li>Полная анонимность пользователя</li>
                 </p>
+                <br>
+                <p>Более подробно о безопасности спутниковой связи можно почитать <a href="blog/blog-18.php">тут</a>.</p>
             </div>
             
             
