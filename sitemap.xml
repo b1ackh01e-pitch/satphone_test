@@ -487,4 +487,9 @@
 <changefreq>weekly</changefreq>
 <priority>0.7</priority>
 </url>
+<url>
+<loc>http://satphone.com.ua/blog/blog-18.php</loc>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
 </urlset>

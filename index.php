@@ -289,6 +289,20 @@
         <h3>Последние новости и статьи</h3>
         <br>
     		<div class="list-group">
+
+            <div class="media">
+              <div class="pull-left">
+                <a href="blog/blog-18.php">
+                  <img class="media-object" src="img/blog/security.png" alt="непрослушиваемый телефон">
+                </a>
+              </div>
+              <div class="media-body">
+              <a href="blog/blog-18.php" class="list-group-item">
+                <h4 class="media-heading">Безопасный канал связи и непрослушиваемый телефон</h4>
+                <p>Как известно, 100% защиты не бывает, но как же обезопасить свои данные от утечки. Разбираем систему работы связи и почему спутниковый телефон невозможно прослушать. Подробнее...</p>
+                </a>        
+              </div>
+            </div>
             
             <div class="media">
               <div class="pull-left">
@@ -346,20 +360,6 @@
                 </a>        
               </div>
             </div>    
-    		
-    		<div class="media">
-			  <div class="pull-left">
-				<a href="blog/blog-10.php">
-				  <img class="media-object" src="img/blog/iridium.png" alt="satphone">
-				</a>
-			  </div>
-			  <div class="media-body">
-			  <a href="blog/blog-10.php" class="list-group-item">
-				<h4 class="media-heading">Таблица сравнения самых популярные моделей телефонов.</h4>
-				<p>Сравнение самых популярных моделей спутниковых телефонов по основным параметрам. Inmarsat IsatPhone 2, Iridium 9575 Extreme, Iridium 9555 и Thuraya XT какой лучше купить, основные отличия? Подробнее...</p>
-				</a>		
-			  </div>
-			</div>
             
               <br>
               <span style="float: right"><a href="blog/blog-17.php">Все статьи</a></span>
