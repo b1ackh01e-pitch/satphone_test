@@ -71,7 +71,7 @@
             <div class="col-md-4 text-center">
                 <a href="iridium-9505a-bu.php">
                     <div class="thumbnail">
-                        <img class="img-responsive" src="img/Iridium 9505/prew.jpg" alt="Iridium 9505">
+                        <img class="img-responsive" src="img/iridium 9505/prew.jpg" alt="Iridium 9505">
                         <div class="caption">
                             <h3><small>Спутниковый телефон</small> <br>Iridium 9505A</h3>
                         </div>
