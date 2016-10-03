@@ -219,14 +219,14 @@
         <div class="row">
 
             <div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Полный набор:</small> Iridium 9555 + 500 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>
+                <h2 class="page-header"><span style="margin-left:0px"><small>Полный набор:</small> Iridium 9575 + 500 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>
             </div>
             <div class="col-md-4" style="margin-left:25px">
-                <img class="img-responsive" src="img/Iridium-9555-Phone-Pelican-2.jpg" alt="Iridium 9555">
+                <img class="img-responsive" src="img/Iridium 9575 Extreme.png" alt="Iridium 9555">
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <p class="lead">Cпецпредложение от Iridium:</p>
-                <p>Iridium 9555 с сим-картой + 500 минут эфирного времени <br> <h5>Цена: <del> 1735 $ </del></h5> <h4>Акционная цена: <b>1550 $</b></h4> 
+                <p>Iridium 9575 с сим-картой + 500 минут эфирного времени <br> <h5>Цена: <del> 1835 $ </del></h5> <h4>Акционная цена: <b>1750 $</b></h4> 
                 <br> Количество акционных предложений ограничено.</p>
                 <ul>
                     <li>Защищенный</li>
@@ -235,7 +235,7 @@
                     <li>Надежность и качество Иридиум</li>
                 </ul>
                 <br>
-                <p style="text-align:center"><a href="Iridium-9555.php" class="btn btn-primary btn-md">Подробнее</a></p>
+                <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-primary btn-md">Подробнее</a></p>
             </div>
 
             
