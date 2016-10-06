@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="keywords" content="">
 
-    <title>Спутниковый интернет и телефон а автомобиле, машине</title>
+    <title>Спутниковый интернет и телефон в автомобиле, машине</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="../css/bootstrap.min.css" rel="stylesheet">
