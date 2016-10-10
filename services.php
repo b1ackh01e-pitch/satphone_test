@@ -28,68 +28,89 @@
     <![endif]-->
 
     <style>
-    	#support {
+
+    #recreation {
     margin-left: 15px;
-	background:url("img/support.jpg") no-repeat;
+	background:url("img/recreation.png") no-repeat;
 	display: block;
 	width: 1111px;
-	height: 180px;
+	height: 250px;
 	margin-bottom: 7px;
 	border-radius: 5px;
 		}
 
-		#support:hover {
-			background-position: 0 -180px;
+		#recreation:hover {
+			background-position: 0 -250px;
 		}
 
-		#connection {
+    #aviation {
     margin-left: 15px;
-	background:url("img/connect.jpg") no-repeat;
+	background:url("img/aviation.png") no-repeat;
 	display: block;
 	width: 1111px;
-	height: 180px;
+	height: 250px;
 	margin-bottom: 7px;
 	border-radius: 5px;
 		}
 
-		#connection:hover {
-			background-position: 0 -180px;
+		#aviation:hover {
+			background-position: 0 -250px;
 		}
 
-		#buy {
+	#marine {
     margin-left: 15px;
-	background:url("img/buy.jpg") no-repeat;
+	background:url("img/marine.png") no-repeat;
 	display: block;
 	width: 1111px;
-	height: 180px;
+	height: 250px;
 	margin-bottom: 7px;
 	border-radius: 5px;
 		}
 
-		#buy:hover {
-			background-position: 0 -180px;
+		#marine:hover {
+			background-position: 0 -250px;
 		}
 
-		#services {
+	#industry {
     margin-left: 15px;
-	background:url("img/services.jpg") no-repeat;
+	background:url("img/industry.png") no-repeat;
 	display: block;
 	width: 1111px;
-	height: 180px;
+	height: 250px;
 	margin-bottom: 7px;
 	border-radius: 5px;
 		}
 
-		#services:hover {
-			background-position: 0 -180px;
+		#industry:hover {
+			background-position: 0 -250px;
 		}
 
-		.services-text{
-			font-size: 18pt;
-			color: #fff;
-			padding: 30px;
-			text-shadow: 1px 1px 2px black, 0 0 1em black;
+	#goverment {
+    margin-left: 15px;
+	background:url("img/goverment.png") no-repeat;
+	display: block;
+	width: 1111px;
+	height: 250px;
+	margin-bottom: 7px;
+	border-radius: 5px;
 		}
+
+		#goverment:hover {
+			background-position: 0 -250px;
+		}
+
+	.services-text{
+		font-size: 15pt;
+		color: #fff;
+		padding: 30px;
+		text-shadow: 1px 1px 2px black, 0 0 1em black;
+	}
+	.services-text h1{
+		font-size: 21pt;
+		color: #fff;
+		padding: 0px;
+		text-shadow: 1px 1px 2px black, 0 0 1em black;
+	}
     </style>
 
 </head>
@@ -103,21 +124,45 @@
                 <h4 class="page-header">Мы предоставляем полный спектр услуг в сфере спутниковой связи: продажа, подключение, поддержка и обслуживание.</h4>
             </div>
         <div class="row">
+			
+			<div class="col-lg-12">
+        		<div id="recreation">
+        			<div class="services-text lead"><h1>Досуг и путешествия</h1>
+        			<p></p>
+        			</div>
+        		</div>
+			</div>
 
         	<div class="col-lg-12">
-        		<div id="buy"><div class="services-text lead"><b>Продажа и аренда спутникового оборудования любого типа</b> <br> Iridium, Inmarsat, Thuraya, Globalstar. <br> От небольших спутниковых телефонов до профессионального спутникового оборудования.</div></div>
+        		<div id="aviation">
+        			<div class="services-text lead"><h1>Авиация</h1>
+        				<p>Глобальные коммуникационные решения — от салона до кокпита для регулярной и бизнес авиации. Будь то на земле или в воздухе, бизнес никогда не останавливается. Системы спутниковой связи предоставляют возможность качественной и надежной связи в воздухе: голосовые звонки, SMS, факс, электронная почта и широкополосная передача данных по всей планете, не зависимо от маршрута и местоположения.</p>
+        			</div>
+        		</div>
 			</div>
 
 			<div class="col-lg-12">
-        		<div id="connection"><div class="services-text lead"><b>Подключение и пополнение счета</b> <br> Официальное подключение, с сохранением анонимности клиента. <br> Возможность открытия кредитной линии по счету.</div></div>
-			</div>
-
-        	<div class="col-lg-12">
-        		<div id="support"><div class="services-text lead"><b>Support 24/7</b> <br> Мы всегда на связи для наших клиентов. <br> Постоянная помощь, консультации и поддержка в использовании оборудования.</div></div>
+        		<div id="marine">
+        			<div class="services-text lead"><h1>Морской транспорт</h1>
+        			<p></p>
+        			</div>
+        		</div>
 			</div>
 
 			<div class="col-lg-12">
-        		<div id="services"><div class="services-text lead"><b>Обслуживание</b> <br> Официальная гарантия. <br> Помощь в обслуживании и ремонт оборудования.</div></div>
+        		<div id="industry">
+        			<div class="services-text lead"><h1>Промышленность и бизнес</h1>
+        			<p></p>
+        			</div>
+        		</div>
+			</div>
+
+			<div class="col-lg-12">
+        		<div id="goverment">
+        			<div class="services-text lead"><h1>Государственный и военный сектор</h1>
+        			<p></p>
+        			</div>
+        		</div>
 			</div>
 	
     	</div>
