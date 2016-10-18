@@ -110,14 +110,16 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>Iridium 9555 + 500 min</b></h3>
+                        <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>Iridium 9555 + Pelican Case</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1735 $</del></h4><sup></sup>1550<sup>$</sup></span>
+                        <span class="price"><h4><del>1300 $</del></h4><sup></sup>1150<sup>$</sup></span>
                         <span class="period">Полный набор</span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item"><b>Сим-карта + 500 минут эфирного времени</b></li>
+                        <li class="list-group-item">Iridium 9555</li>
+                        <li class="list-group-item"><b><a href="pelican-case.php">Pelican Case</a></b></li>
+                        <li class="list-group-item"><b>Сим-карта в подарок</b></li>
                         <li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>

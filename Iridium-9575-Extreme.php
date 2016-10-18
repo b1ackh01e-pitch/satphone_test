@@ -101,7 +101,7 @@
                         <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1300<sup>$</sup></span>
+                        <span class="price"><sup></sup>1350<sup>$</sup></span>
                         <span class="period"><strong>Анонимное подключение в США</strong></span>
                     </div>
                     <ul class="list-group">
@@ -117,14 +117,17 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>Iridium 9575 + Pelican Case</b></h3>
+                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>Iridium 9575 + 500 min</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1350<sup>$</sup></span>
-                        <span class="period">Максимальная защита</span>
+                        <span class="price"><sup></sup>1800<sup>$</sup></span>
+                        <span class="period">Полный набор</span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item"><b><a href="pelican-case.php">Pelican Case 1200</a></b></li>
+                        <li class="list-group-item">Iridium 9575</li>
+                        <li class="list-group-item"><b>Сим-ката в подарок</b></li>
+                        <li class="list-group-item">Бесплатная активация</li>
+                        <li class="list-group-item"><b>500 минут эфирного времени</b></li>
                         <li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>

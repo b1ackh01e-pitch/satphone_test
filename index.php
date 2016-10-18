@@ -165,7 +165,7 @@
             	<h2 class="text-center"> Thuraya SatSleeve+ </h2>
                 <br>
                 <a href="satsleeve-hotspot.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/Thuraya-SatSleeve.jpg" alt="Спутниковая накладка Thuraya-SatSleeve">
+                    <img class="img-responsive img-portfolio img-hover" src="img/Thuraya-SatSleeve.jpg" alt="Thuraya-SatSleeve">
                 </a>
                 <p class="text-center well"><b>Thuraya SatSleeve</b> с легкостью превращает Ваш iPhone или Samsung Galaxy в полноценный спутниковый смартфон. <br> <a href="satsleeve-hotspot.php">Подробнее...</a></p>
             </div>
@@ -173,7 +173,7 @@
             <h2 class="text-center"> Iridium 9575 Extreme </h2>
             <br>
                 <a href="Iridium-9575-Extreme.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/Iridium9575.png" alt="Спутниковый телефон Iridium 9575 Extreme">
+                    <img class="img-responsive img-portfolio img-hover" src="img/Iridium9575.png" alt="Iridium 9575 Extreme">
                 </a>
             <p class="text-center well"><b>Iridium 9575</b> самый прочный и надежный спутниковый телефон на данный момент. Создан для экстремальных условий. <br> <a href="Iridium-9575-Extreme.php">Подробнее...</a></p>
             </div>
@@ -181,7 +181,7 @@
                 <h2 class="text-center"> Inmarsat IsatPhone 2 </h2>
                 <br>
                 <a href="IsatPhone2.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/isatphone2.jpg" alt="Спутниковый телефон IsatPhone2">
+                    <img class="img-responsive img-portfolio img-hover" src="img/isatphone2.jpg" alt="IsatPhone 2">
                 </a>
             <p class="text-center well"><b>iSatPhone Pro 2</b> — новая модель от Inmarsat с невероятно продолжительной работой аккумулятора и качеством Inmarsat. <br> <a href="IsatPhone2.php">Подробнее...</a></p>
             </div>
@@ -189,12 +189,12 @@
         <hr />
         	<div class="row"> 
             <div class="col-md-4 col-sm-6">
-            <h2 class="text-center"> Thuraya XT </h2>
+            <h2 class="text-center"> Thuraya XT Lite </h2>
             <br>
-                <a href="Thuraya-XT.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/ThurayaXT.png" alt="Спутниковый телефон Thuraya XT">
+                <a href="thuraya-xt-lite.php">
+                    <img class="img-responsive img-portfolio img-hover" src="img/xt-lite.jpg" alt="Thuraya XT Lite">
                 </a>
-        		<p class="text-center well"><b>Thuraya XT</b> — элегантный и функциональный телефон бизнес-класса для деловых поездок и туризма. <br> <a href="Thuraya-XT.php">Подробнее...</a></p>
+        		<p class="text-center well"><b>Thuraya XT Lite</b> — элегантный и функциональный телефон бизнес-класса для деловых поездок и туризма. <br> <a href="thuraya-xt-lite.php">Подробнее...</a></p>
             </div>
             <div class="col-md-4 col-sm-6">
             <h2 class="text-center">Iridium Go </h2>
@@ -208,9 +208,9 @@
             <h2 class="text-center">Inmarsat iSatHub iSavi </h2>
             <br>
                 <a href="iSatHub.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/Isathub/Isathub.png" alt="Спутниковый терминал Иридиум">
+                    <img class="img-responsive img-portfolio img-hover" src="img/Isathub/Isathub.png" alt="iSavi">
                 </a>
-             <p class="text-center well">Новый терминал <b>iSatHub</b> — портативный и быстрый спутниковый интернет и связь, скорость интернета до 384 Кб/сек. <br> <a href="iSatHub.php">Подробнее...</a></p>
+             <p class="text-center well">Новый терминал <b>iSavi</b> — портативный и быстрый спутниковый интернет и связь, скорость интернета до 384 Кб/сек. <br> <a href="iSatHub.php">Подробнее...</a></p>
             </div>
         </div>
         <!-- /.row -->
@@ -222,11 +222,11 @@
                 <h2 class="page-header"><span style="margin-left:0px"><small>Полный набор:</small> Iridium 9575 + 500 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>
             </div>
             <div class="col-md-4" style="margin-left:25px">
-                <img class="img-responsive" src="img/Iridium 9575 Extreme.png" alt="Iridium 9555">
+                <img class="img-responsive" src="img/Iridium 9575 Extreme.png" alt="Iridium 9575">
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <p class="lead">Cпецпредложение от Iridium:</p>
-                <p>Iridium 9575 с сим-картой + 500 минут эфирного времени <br> <h5>Цена: <del> 1835 $ </del></h5> <h4>Акционная цена: <b>1750 $</b></h4> 
+                <p>Iridium 9575 с сим-картой + 500 минут эфирного времени <br> <h5>Цена: <del> 1885 $ </del></h5> <h4>Акционная цена: <b>1800 $</b></h4> 
                 <br> Количество акционных предложений ограничено.</p>
                 <ul>
                     <li>Защищенный</li>
@@ -236,6 +236,27 @@
                 </ul>
                 <br>
                 <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-primary btn-md">Подробнее</a></p>
+            </div>
+
+
+            <div class="col-lg-12">
+                <h2 class="page-header"><span style="margin-left:0px"><small>Защищенный:</small> Iridium 9555 + Pelican Case</span>  <small><span class="label label-danger">Акция</span></small></h2>
+            </div>
+            <div class="col-md-4" style="margin-left:25px">
+                <img class="img-responsive" src="img/Iridium-9555-Phone-Pelican-2.jpg" style="width: 350px" alt="Iridium 9555">
+            </div>
+            <div class="col-md-6" style="margin-left:15px">
+                <p class="lead">Cпецпредложение:</p>
+                <p>Iridium 9555 + Pelican Case <br> <h5>Цена: <del> 1300 $ </del></h5> <h4>Акционная цена: <b>1150 $</b></h4> 
+                <br> Количество акционных предложений ограничено.</p>
+                <ul>
+                    <li>Максимальная защита</li>
+                    <li>Упаковываем в защитный <a href="pelican-case.php">Pelican Case 1200</a></li>
+                    <li>100% покрытие Земли</li>
+                    <li>Надежность и качество Иридиум</li>
+                </ul>
+                <br>
+                <p style="text-align:center"><a href="Iridium-9555.php" class="btn btn-primary btn-md">Подробнее</a></p>
             </div>
 
             
