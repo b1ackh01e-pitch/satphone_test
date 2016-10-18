@@ -173,7 +173,7 @@
             <h2 class="text-center"> Iridium 9575 Extreme </h2>
             <br>
                 <a href="Iridium-9575-Extreme.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/Iridium9575.png" alt="Iridium 9575 Extreme">
+                    <img class="img-responsive img-portfolio img-hover" src="img/iridium9575mini.jpg" alt="Iridium 9575 Extreme">
                 </a>
             <p class="text-center well"><b>Iridium 9575</b> самый прочный и надежный спутниковый телефон на данный момент. Создан для экстремальных условий. <br> <a href="Iridium-9575-Extreme.php">Подробнее...</a></p>
             </div>
@@ -222,7 +222,7 @@
                 <h2 class="page-header"><span style="margin-left:0px"><small>Полный набор:</small> Iridium 9575 + 500 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>
             </div>
             <div class="col-md-4" style="margin-left:25px">
-                <img class="img-responsive" src="img/Iridium 9575 Extreme.png" alt="Iridium 9575">
+                <img class="img-responsive" src="img/iridium9575mini.jpg" alt="Iridium 9575">
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <p class="lead">Cпецпредложение от Iridium:</p>
