@@ -294,7 +294,7 @@
    	</div>
 
     <div class="row">
-        <h2 class="page-header"><small>Мы пердоставляем решения для:</small></h2>
+        <h2 class="page-header"><small>Мы пердоставляем решения для: </small></h2>
             <div class="col-lg-12">
                 <div id="recreation">
                     <div class="services-text lead"><h1>Досуг и путешествия</h1>
