@@ -178,3 +178,86 @@ width:100%;
 background-size: cover;
 background-image:url(../img/iridium_products_extreme_desktop.jpg);
 }
+
+    #recreation {
+    margin-left: 15px;
+  background:url("../img/recreation.png") no-repeat;
+  display: block;
+  width: 1111px;
+  height: 250px;
+  margin-bottom: 7px;
+  border-radius: 5px;
+    }
+
+    #recreation:hover {
+      background-position: 0 -250px;
+    }
+
+    #aviation {
+    margin-left: 15px;
+  background:url("../img/aviation.png") no-repeat;
+  display: block;
+  width: 1111px;
+  height: 250px;
+  margin-bottom: 7px;
+  border-radius: 5px;
+    }
+
+    #aviation:hover {
+      background-position: 0 -250px;
+    }
+
+  #marine {
+    margin-left: 15px;
+  background:url("../img/marine.png") no-repeat;
+  display: block;
+  width: 1111px;
+  height: 250px;
+  margin-bottom: 7px;
+  border-radius: 5px;
+    }
+
+    #marine:hover {
+      background-position: 0 -250px;
+    }
+
+  #industry {
+    margin-left: 15px;
+  background:url("../img/industry.png") no-repeat;
+  display: block;
+  width: 1111px;
+  height: 250px;
+  margin-bottom: 7px;
+  border-radius: 5px;
+    }
+
+    #industry:hover {
+      background-position: 0 -250px;
+    }
+
+  #goverment {
+    margin-left: 15px;
+  background:url("../img/goverment.png") no-repeat;
+  display: block;
+  width: 1111px;
+  height: 250px;
+  margin-bottom: 7px;
+  border-radius: 5px;
+    }
+
+    #goverment:hover {
+      background-position: 0 -250px;
+    }
+
+  .services-text{
+    font-size: 15pt;
+    color: #fff;
+    padding: 30px;
+    text-shadow: 1px 1px 2px black, 0 0 1em black;
+  }
+  .services-text h1{
+    font-size: 21pt;
+    color: #fff;
+    padding: 0px;
+    text-shadow: 1px 1px 2px black, 0 0 1em black;
+  }
