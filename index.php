@@ -314,7 +314,7 @@
 		</div>
    	</div>
 
-    <div class="row">
+    <div class="row hidden-xs">
         <h2 class="page-header"><small>Пердоставляем решения для:</small></h2>
             <div class="col-lg-12">
                 <div id="recreation">
