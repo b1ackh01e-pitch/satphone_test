@@ -41,6 +41,7 @@
         .features-table
 			{
 			  width: 100%;
+			  max-width: 100%;
 			  margin: 0 auto;
 			  border-collapse: separate;
 			  border-spacing: 0;
@@ -65,12 +66,14 @@
 			  text-align: center;
 			  vertical-align: middle;
 			  display: table-cell;
+			  max-width: 100%;
 			}
  
 			.features-table tbody td
 			{
 			  text-align: center;
 			  width: 150px;
+			  max-width: 100%;
 			}
  
  
@@ -79,12 +82,14 @@
 			  background: #efefef;
 			  background: rgba(144,144,144,0.15);
 			  border-right: 1px solid white;
+			  max-width: 100%;
 			}
  
 			.features-table td.green
 			{
 			  background: #dfdfdf;
 			  background: rgba(223,223,223,0.3);
+			  max-width: 100%;
 			}
  
 			.features-table td:nowrap
@@ -101,6 +106,7 @@
 			  border-top-right-radius: 10px;
 			  border-top-left-radius: 10px;
 			  border-top: 1px solid #eaeaea;
+			  max-width: 100%;
 			}
  
 			.features-table tfoot td
@@ -112,6 +118,7 @@
 			  border-bottom-right-radius: 10px;
 			  border-bottom-left-radius: 10px;
 			  border-bottom: 1px solid #dadada;
+			  max-width: 100%;
 			}
         </style>
         

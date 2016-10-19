@@ -33,6 +33,7 @@
     margin-left: 15px;
 	background:url("img/recreation.png") no-repeat;
 	display: block;
+	max-width: 100%;
 	width: 1111px;
 	height: 250px;
 	margin-bottom: 7px;
@@ -47,6 +48,7 @@
     margin-left: 15px;
 	background:url("img/aviation.png") no-repeat;
 	display: block;
+	max-width: 100%;
 	width: 1111px;
 	height: 250px;
 	margin-bottom: 7px;
@@ -61,6 +63,7 @@
     margin-left: 15px;
 	background:url("img/marine.png") no-repeat;
 	display: block;
+	max-width: 100%;
 	width: 1111px;
 	height: 250px;
 	margin-bottom: 7px;
@@ -75,6 +78,7 @@
     margin-left: 15px;
 	background:url("img/industry.png") no-repeat;
 	display: block;
+	max-width: 100%;
 	width: 1111px;
 	height: 250px;
 	margin-bottom: 7px;
@@ -89,6 +93,7 @@
     margin-left: 15px;
 	background:url("img/goverment.png") no-repeat;
 	display: block;
+	max-width: 100%;
 	width: 1111px;
 	height: 250px;
 	margin-bottom: 7px;
