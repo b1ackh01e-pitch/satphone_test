@@ -174,11 +174,11 @@
 						<table class="bordered" align='center' width='80%'>
 						<tr>
 						<td> <b>Ежемесячная плата</b> </td>
-						<td> 55 $ </td>
+						<td> 60 $ </td>
 						</tr>
 						<tr>
 						<td> <b>Исходящие на любые стационарные и мобильные по всему миру</b> </td>
-						<td> 1,2 $ </td>
+						<td> 1,5 $ </td>
 						</tr>
 						<tr>
 						<td> <b>Исходящие внутри сети Iridium</b> </td>
