@@ -179,6 +179,14 @@ background-size: cover;
 background-image:url(../img/iridium_products_extreme_desktop.jpg);
 }
 
+.background-trackers {
+position:relative;
+height: 330px;
+width:100%;
+background-size: cover;
+background-image:url(../img/tracker-background.png);
+}
+
     #recreation {
   margin-left: 15px;
   background:url("../img/recreation.png") no-repeat;

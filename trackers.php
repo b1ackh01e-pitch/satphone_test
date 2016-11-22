@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+   <title>Спутниковые трекеры</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="css/modern-business.css" rel="stylesheet">
+	<link href="css/style.css" rel="stylesheet">
+    <!-- Custom Fonts -->
+    <link href="font-awesome-4.1.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+ <?php include ("include/header.htm"); ?>
+
+    <!-- Page Content -->
+    <div class="row">
+        <div class="background-trackers"></div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <h2 class="page-header">Спутниковые трекеры</h2>
+                <p>Персональные спутниковые трекеры позволяют отправлять данные, геопозицию или подать сигнал о бедствии. Спутниковые трекеры работают по всей планете, отличаются длительной автономной работой и высокой степенью защиты от негативных воздействий внешней среды. Отправлясь в отдаленные районы, где нет покрытия стационарных и сотовых сетей — спутниковый трекер является неотъемлемым атрибутом подобной поездки. Более того, некоторые модели трекеров позволяют не только отправлять координаты и мелкие пакеты данных, но и использовать двухстороннюю текстовую связь. Спутниковый трекер может быть отличной альтернативой спутниковому телефону из-за сравнительно меньшей стоимости как оборудования, так и услуг.</p>
+            </div>	 
+                <div class="col-lg-12">
+                <hr>
+                        <div class="col-md-4 text-center">
+                            <a href="rockstar.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/trackers/rockstar-1.jpg" alt="Iridium RockSTAR">
+                                <div class="caption">
+                                    <h3><small><span class="label label-warning">Под заказ 3 дня</span><br>Iridium</small> <br>RockSTAR</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <a href="#">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/trackers/delmore-1.jpg" alt="DeLorme inReach">
+                                <div class="caption">
+                                    <h3><small><span class="label label-warning">Под заказ 3 дня</span><br>Iridium</small> <br>DeLorme inReach</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <a href="#">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/trackers/shautnano-1.png" alt="Shaut Nano">
+                                <div class="caption">
+                                    <h3><small><span class="label label-warning">Под заказ 3 дня</span><br>Iridium</small> <br>Shaut Nano</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+                </div>
+		</div>  
+    </div>
+    <!-- /.container -->
+        <!-- Footer -->
+      <?php include ("include/footer.htm"); ?>
+
+
+    <!-- jQuery Version 1.11.0 -->
+    <script src="js/jquery-1.11.0.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="js/bootstrap.min.js"></script>
+    
+</body>
+
+</html>
