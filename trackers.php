@@ -55,7 +55,7 @@
                             </a>
                         </div>
                         <div class="col-md-4 text-center">
-                            <a href="#">
+                            <a href="delorme.php">
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/delmore-1.jpg" alt="DeLorme inReach">
                                 <div class="caption">
