@@ -101,7 +101,7 @@
                         <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1350<sup>$</sup></span>
+                        <span class="price"><sup></sup>1300<sup>$</sup></span>
                         <span class="period"><strong>Анонимное подключение в США</strong></span>
                     </div>
                     <ul class="list-group">
@@ -236,7 +236,7 @@
                 <h3>Комплектация</h3>
                 <ul>
                 	<li>Телефон</li>
-                	<li>Аккумулятор на 23000 мАч</li>
+                	<li>Аккумулятор на 2300 мАч</li>
                 	<li>Блок питания 220в</li>
                 	<li>Зарядка от автомобильного прикуривателя 12в</li>
                 	<li>Адаптер для зарядки через USB</li>
