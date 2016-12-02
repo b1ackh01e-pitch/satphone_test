@@ -65,11 +65,11 @@
                             </a>
                         </div>
                         <div class="col-md-4 text-center">
-                            <a href="#">
+                            <a href="shaut-nano.php">
                             <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/shautnano-1.png" alt="Shaut Nano">
+                                <img class="img-responsive" src="img/trackers/shautnano-1.jpg" alt="Shaut Nano">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 3 дня</span><br>Iridium</small> <br>Shaut Nano</h3>
+                                    <h3><small><span class="label label-warning">Под заказ 3 дня</span><br>Iridium</small> <br>Shaut Nano TS</h3>
                                 </div>
                             </div>
                             </a>
