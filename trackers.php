@@ -65,7 +65,7 @@
                             </a>
                         </div>
                         <div class="col-md-4 text-center">
-                            <a href="shaut-nano.php">
+                            <a href="shout-nano.php">
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/shautnano-1.jpg" alt="Shaut Nano">
                                 <div class="caption">
