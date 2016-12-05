@@ -116,6 +116,26 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="thuraya-xt-pro-dual.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/xt-pro-dual/prew.png" alt="thuraya xt pro dual">
+                    <div class="caption">
+                        <h3><small><span class="label label-info">Ожидается</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="satsleeve-hotspot.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Satsleeve/sshotspot-prev.jpg" alt="satsleeve hotspot">
+                    <div class="caption">
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал</small> <br> Thuraya SatSleeve+ / Hotspot </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="thuraya-xt-lite.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="thuraya xt lite">
@@ -131,36 +151,6 @@
                     <img class="img-responsive" src="img/thuraya xt pro/prev.jpeg" alt="thuraya xt pro">
                     <div class="caption">
                         <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO </h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="Satsleeve.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Satsleeve/prev.jpg" alt="satsleeve">
-                    <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="satsleeve-hotspot.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Satsleeve/sshotspot-prev.jpg" alt="satsleeve hotspot">
-                    <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал</small> <br> Thuraya SatSleeve+ / Hotspot </h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-           <div class="col-md-4 text-center">
-            <a href="Thuraya-XT-Dual.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Thuraya XT dual/prev.jpg" alt="thuraya xt dual">
-                    <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT Dual </h3>
                     </div>
                 </div>
                 </a>
@@ -192,6 +182,26 @@
                 <div class="caption">
                     <h3><small><span class="label label-success">В наличии</span><br>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
                 </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="Satsleeve.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Satsleeve/prev.jpg" alt="satsleeve">
+                    <div class="caption">
+                        <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="Thuraya-XT-Dual.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Thuraya XT dual/prev.jpg" alt="thuraya xt dual">
+                    <div class="caption">
+                        <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковый телефон</small> <br> Thuraya XT Dual </h3>
+                    </div>
                 </div>
                 </a>
             </div>
