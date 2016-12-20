@@ -194,7 +194,7 @@
                 <a href="thuraya-xt-pro-dual.php">
                     <img class="img-responsive img-portfolio img-hover" src="img/XTPro.png" alt="Thuraya XT PRO DUAL">
                 </a>
-        		<p class="text-center well"><b>Thuraya XT PRO DUAL</b> — спутниковый телефон с двумя сим-картами и поддержкой двух форматов связи — GSM и SAT. <br> <a href="thuraya-xt-pro-dual.php">Подробнее...</a></p>
+        		<p class="text-center well"><b>Thuraya XT PRO DUAL</b> — спутниковый телефон с двумя сим-картами и поддержкой двух форматов связи: GSM и SAT. <br> <a href="thuraya-xt-pro-dual.php">Подробнее...</a></p>
             </div>
             <div class="col-md-4 col-sm-6">
             <h2 class="text-center">Iridium Go </h2>
