@@ -165,7 +165,7 @@
             	<h2 class="text-center"> Thuraya SatSleeve+ </h2>
                 <br>
                 <a href="satsleeve-hotspot.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/Thuraya-SatSleeve.jpg" alt="Thuraya-SatSleeve">
+                    <img class="img-responsive img-portfolio img-hover" src="img/optus-satsleeve.jpg" alt="Thuraya-SatSleeve">
                 </a>
                 <p class="text-center well"><b>Thuraya SatSleeve</b> с легкостью превращает Ваш iPhone или Samsung Galaxy в полноценный спутниковый смартфон. <br> <a href="satsleeve-hotspot.php">Подробнее...</a></p>
             </div>
@@ -189,12 +189,12 @@
         <hr />
         	<div class="row"> 
             <div class="col-md-4 col-sm-6">
-            <h2 class="text-center"> Thuraya XT Lite </h2>
+            <h2 class="text-center"> Thuraya XT PRO DUAL </h2>
             <br>
                 <a href="thuraya-xt-lite.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/xt-lite.jpg" alt="Thuraya XT Lite">
+                    <img class="img-responsive img-portfolio img-hover" src="img/XTPro.png" alt="Thuraya XT PRO DUAL">
                 </a>
-        		<p class="text-center well"><b>Thuraya XT Lite</b> — элегантный и функциональный телефон бизнес-класса для деловых поездок и туризма. <br> <a href="thuraya-xt-lite.php">Подробнее...</a></p>
+        		<p class="text-center well"><b>Thuraya XT PRO DUAL</b> — спутниковый телефон с двумя сим-картами и поддержкой двух форматов связи — GSM и SAT. <br> <a href="thuraya-xt-pro-dual.php">Подробнее...</a></p>
             </div>
             <div class="col-md-4 col-sm-6">
             <h2 class="text-center">Iridium Go </h2>

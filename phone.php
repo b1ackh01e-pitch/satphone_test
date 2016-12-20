@@ -120,7 +120,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/xt-pro-dual/prew.png" alt="thuraya xt pro dual">
                     <div class="caption">
-                        <h3><small><span class="label label-info">Ожидается</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
+                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
                     </div>
                 </div>
                 </a>

@@ -94,8 +94,8 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>--<sup>$</sup></span>
-                        <span class="period"><strong>Ожидается в январе 2017</strong></span>
+                        <span class="price"><sup></sup>1350<sup>$</sup></span>
+                        <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Thuraya XT PRO DUAL</li>
