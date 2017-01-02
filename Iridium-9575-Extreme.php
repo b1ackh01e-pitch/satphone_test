@@ -120,7 +120,7 @@
                         <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>Iridium 9575 + 500 min</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1800<sup>$</sup></span>
+                        <span class="price"><sup></sup>2070<sup>$</sup></span>
                         <span class="period">Полный набор</span>
                     </div>
                     <ul class="list-group">

@@ -226,13 +226,13 @@
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <p class="lead">Cпецпредложение от Iridium:</p>
-                <p>Iridium 9575 с сим-картой + 500 минут эфирного времени <br> <h5>Цена: <del> 1885 $ </del></h5> <h4>Акционная цена: <b>1800 $</b></h4> 
-                <br> Количество акционных предложений ограничено.</p>
+                <p>Iridium 9575 с сим-картой + 500 минут эфирного времени <br> <h4>Цена: <b>2070 $</b></h4> </p>
                 <ul>
                     <li>Защищенный</li>
                     <li>500 минут эфирного времени</li>
                     <li>100% покрытие Земли</li>
                     <li>Надежность и качество Иридиум</li>
+                    <li>Бесплатная сим-карта и активация</li>
                 </ul>
                 <br>
                 <p style="text-align:center"><a href="Iridium-9575-Extreme.php" class="btn btn-primary btn-md">Подробнее</a></p>
@@ -247,7 +247,7 @@
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <p class="lead">Cпецпредложение:</p>
-                <p>Iridium 9555 + Pelican Case <br> <h5>Цена: <del> 1300 $ </del></h5> <h4>Акционная цена: <b>1150 $</b></h4> 
+                <p>Iridium 9555 + Pelican Case <br> <h5>Цена: <del> 1300 $ </del></h5> <h4>Цена: <b>1150 $</b></h4> 
                 <br> Количество акционных предложений ограничено.</p>
                 <ul>
                     <li>Максимальная защита</li>
