@@ -93,7 +93,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>3990<sup></sup></span>
+                        <span class="price"><sup>$</sup>2900<sup></sup></span>
                         <span class="period"><b>Уточняйте актуальную цену.</b> Из-за сезонности спроса на подобное оборудование и различных поставщиков, иногда цена может ощутимо меняться в меньшую сторону.</span>
                     </div>
                     <ul class="list-group">
