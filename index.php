@@ -23,6 +23,8 @@
 
     <!-- Custom CSS -->
     <link href="css/modern-business.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/default.css" />
+    <link rel="stylesheet" type="text/css" href="css/component.css" />
 
     <!-- Custom Fonts -->
     <link href="font-awesome-4.1.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
@@ -33,7 +35,24 @@
         <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
+    <script src="js/modernizr.custom.js"></script>
 
+    <style type="text/css">
+    .popular{
+    background-image: radial-gradient(rgba(219,219,219,1), rgba(248,248,248,0.7));
+    -moz-background-size: 100%; /* Firefox 3.6+ */
+    -webkit-background-size: 100%; /* Safari 3.1+ и Chrome 4.0+ */
+    -o-background-size: 100%; /* Opera 9.6+ */
+    background-size: 100%; /* Современные браузеры */
+    margin-bottom: 30px;
+    }
+    .popular h2 {
+    font-size: 19pt;
+    font-weight: 400;
+    color: #606060;
+    font-family: Calibri;
+    }
+    </style>
 </head>
 
 <body>
@@ -133,89 +152,111 @@
         <!-- /.row -->
         <!-- Portfolio Section -->
         <div class="row">
-   		 <div class="col-lg-12">
+   		   <div class="col-lg-12">
        		
        			 <h2 class="page-header"><small>Операторы</small></h2>
-					<div class="col-md-3 col-sm-4">
+					<div class="col-md-3">
 						<a href="iridium.php">
 								<img class="img-responsive img-portfolio img-hover" src="img/logo/iridium.png" alt="Iridium">
 						</a>		
 					</div>
-					<div class="col-md-3 col-sm-4">
+					<div class="col-md-3">
 					 	<a href="inmarsat.php">
 								<img class="img-responsive img-portfolio img-hover" src="img/logo/inmarsat.png" alt="Inmarsat">
 						</a>		
 					</div>
-					<div class="col-md-3 col-sm-4">
+					<div class="col-md-3 ">
 						<a href="thuraya.php">
 								<img class="img-responsive img-portfolio img-hover" src="img/logo/thuraya.png" alt="Thuraya">
 						</a>		
 					</div>
-					<div class="col-md-3 col-sm-4">
+					<div class="col-md-3">
 						<a href="globalstar.php">
 								<img class="img-responsive img-portfolio img-hover" src="img/logo/globalstar.jpg" alt="Globalstar">
 						</a>		       
 					</div>
-   			   </div>
-   			   
-            <div class="col-lg-12">
-                <h2 class="page-header"><small>Популярные модели</small></h2>
-            </div>
-            <div class="col-md-4 col-sm-6">
-            	<h2 class="text-center"> Thuraya SatSleeve+ </h2>
-                <br>
-                <a href="satsleeve-hotspot.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/optus-satsleeve.jpg" alt="Thuraya-SatSleeve">
-                </a>
-                <p class="text-center well"><b>Thuraya SatSleeve</b> с легкостью превращает Ваш iPhone или Samsung Galaxy в полноценный спутниковый смартфон. <br> <a href="satsleeve-hotspot.php">Подробнее...</a></p>
-            </div>
-            <div class="col-md-4 col-sm-6" >
-            <h2 class="text-center"> Iridium 9575 Extreme </h2>
-            <br>
-                <a href="Iridium-9575-Extreme.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/iridium9575-main.jpg" alt="Iridium 9575 Extreme">
-                </a>
-            <p class="text-center well"><b>Iridium 9575</b> самый прочный и надежный спутниковый телефон на данный момент. Создан для экстремальных условий. <br> <a href="Iridium-9575-Extreme.php">Подробнее...</a></p>
-            </div>
-            <div class="col-md-4 col-sm-6">
-                <h2 class="text-center"> Inmarsat IsatPhone 2 </h2>
-                <br>
-                <a href="IsatPhone2.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/isatphone2.jpg" alt="IsatPhone 2">
-                </a>
-            <p class="text-center well"><b>iSatPhone Pro 2</b> — новая модель от Inmarsat с невероятно продолжительной работой аккумулятора и качеством Inmarsat. <br> <a href="IsatPhone2.php">Подробнее...</a></p>
-            </div>
+
+   			</div>
         </div>
-        <hr />
-        	<div class="row"> 
-            <div class="col-md-4 col-sm-6">
-            <h2 class="text-center"> Thuraya XT PRO DUAL </h2>
-            <br>
-                <a href="thuraya-xt-pro-dual.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/XTPro.png" alt="Thuraya XT PRO DUAL">
-                </a>
-        		<p class="text-center well"><b>Thuraya XT PRO DUAL</b> — спутниковый телефон с двумя сим-картами и поддержкой двух форматов связи: GSM и SAT. <br> <a href="thuraya-xt-pro-dual.php">Подробнее...</a></p>
-            </div>
-            <div class="col-md-4 col-sm-6">
-            <h2 class="text-center">Iridium Go </h2>
-            <br>
-                <a href="Iridium-go.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/Iridium_Go_Side_View.jpg" alt="Iridium Go">
-                </a>
-            	<p class="text-center well">Спутниковый терминал <b>Iridium Go</b> — обеспечит Вас доступом в интернет и голосовой связью, в любой точке планеты. <br> <a href="Iridium-go.php">Подробнее...</a></p>
-            </div>
-             <div class="col-md-4 col-sm-6">
-            <h2 class="text-center">Inmarsat iSatHub iSavi </h2>
-            <br>
-                <a href="iSatHub.php">
-                    <img class="img-responsive img-portfolio img-hover" src="img/Isathub/Isathub.png" alt="iSavi">
-                </a>
-             <p class="text-center well">Новый терминал <b>iSavi</b> — портативный и быстрый спутниковый интернет и связь, скорость интернета до 384 Кб/сек. <br> <a href="iSatHub.php">Подробнее...</a></p>
-            </div>
+    </div>
+
+    <div class="popular">
+        <div class="row">
+            <ul class="grid cs-style-4">
+                <h2>Популярные модели</h2>
+                <li>
+                    <figure>
+                        <div><img src="img/optus-satsleeve.jpg" alt="thuraya satsleeve"></div>
+                        <figcaption>
+                            <h3>SatSleeve+</h3>
+                            <span>Thuraya</span>
+                            <p>Thuraya SatSleeve превращает Ваш смартфон в полноценный спутниковый смартфон.</p>
+                            <a href="satsleeve-hotspot.php">Подробнее</a>
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <div><img src="img/iridium_extreme_index.jpg" alt="Iridium 9575"></div>
+                        <figcaption>
+                            <h3>9575 Extreme</h3>
+                            <span>Iridium</span>
+                            <p>Iridium 9575 самый прочный и надежный спутниковый телефон. Создан для экстремальных условий.</p>
+                            <a href="Iridium-9575-Extreme.php">Подробнее</a>
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <div><img src="img/isatphone2.jpg" alt="IsatPhone 2"></div>
+                        <figcaption>
+                            <h3>IsatPhone 2</h3>
+                            <span>Inmarsat</span>
+                            <p>iSatPhone Pro 2 — новая модель от Inmarsat с невероятно продолжительной работой аккумулятора и качеством Inmarsat.</p>
+                            <a href="IsatPhone2.php">Подробнее</a>
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <div><img src="img/xt-pro-dual-index.jpg" alt="XT PRO DUAL"></div>
+                        <figcaption>
+                            <h3>XT PRO DUAL</h3>
+                            <span>Thuraya</span>
+                            <p>Первый спутниковый телефон с двумя сим-картами и поддержкой двух форматов связи: GSM и SAT.</p>
+                            <a href="thuraya-xt-pro-dual.php">Подробнее</a>
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <div><img src="img/iridium_go_index.jpg" alt="Iridium GO"></div>
+                        <figcaption>
+                            <h3>GO!</h3>
+                            <span>Iridium</span>
+                            <p>Спутниковый терминал Iridium Go — обеспечит Вас доступом в интернет и голосовой связью, в любой точке планеты.</p>
+                            <a href="Iridium-go.php">Подробнее</a>
+                        </figcaption>
+                    </figure>
+                </li>
+                <li>
+                    <figure>
+                        <div><img src="img/Isathub/Isathub.png" alt="Isavi"></div>
+                        <figcaption>
+                            <h3>IsatHub Isavi</h3>
+                            <span>Inmarsat</span>
+                            <p>Новый терминал iSavi — портативный и быстрый спутниковый интернет и связь, скорость интернета до 384 Кб/сек.</p>
+                            <a href="iSatHub.php">Подробнее</a>
+                        </figcaption>
+                    </figure>
+                </li>
+            </ul>
         </div>
+    </div>
         <!-- /.row -->
 
         <!-- Features Section -->
+    <div class="container">
         <div class="row">
 
             <div class="col-lg-12">
@@ -474,7 +515,7 @@
 
         <?php include ("include/footer.htm"); ?>
 
-
+    <script src="js/toucheffects.js"></script>
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>
 
