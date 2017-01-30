@@ -26,7 +26,13 @@
         <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
-
+<style type="text/css">
+@media (max-width:760px){
+    .contact-map{
+        display: none;
+    }
+}
+</style>
 </head>
 
 <body>
@@ -59,7 +65,7 @@
         </div>
             <div class="col-md-8">
                 <!-- Embedded Google Map -->
-                <iframe src="https://www.google.com/maps/d/embed?mid=zL5uP6C9sx6o.kTQfUMvL4psA" width="740" height="480"></iframe>
+                <iframe class="contact-map" src="https://www.google.com/maps/d/embed?mid=zL5uP6C9sx6o.kTQfUMvL4psA" width="740" height="480"></iframe>
                 </div>
             <!-- Contact Details Column -->
             <div class="col-md-4">

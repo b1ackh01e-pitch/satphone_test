@@ -171,11 +171,11 @@
 						</thead>
 						<tr>
 						<td> Стационарные телефоны по всему миру</td>
-						<td> 1.0 </td>
+						<td> 1.3 </td>
 						</tr>
 						<tr>
 						<td> Мобильные телефоны по всему миру</td>
-						<td> 1.0 </td>
+						<td> 1.3 </td>
 						</tr>
 						<tr>
 						<td> SMS </td>
@@ -183,11 +183,11 @@
 						</tr>
 						<tr>
 						<td> Прослушивание голосовой почты </td>
-						<td>  1.0 </td>
+						<td>  1.3 </td>
 						</tr>
 						<tr>
 						<td> Inmarsat BGAN / FBB / SBB </td>
-						<td> 1.0 </td>
+						<td> 2.5 </td>
 						</tr>
 						<tr>
 						<td> Inmarsat B </td>
