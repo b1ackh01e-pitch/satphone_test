@@ -36,23 +36,6 @@
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
     <script src="js/modernizr.custom.js"></script>
-
-    <style type="text/css">
-    .popular{
-    background-image: radial-gradient(rgba(219,219,219,1), rgba(248,248,248,0.7));
-    -moz-background-size: 100%; /* Firefox 3.6+ */
-    -webkit-background-size: 100%; /* Safari 3.1+ и Chrome 4.0+ */
-    -o-background-size: 100%; /* Opera 9.6+ */
-    background-size: 100%; /* Современные браузеры */
-    margin-bottom: 30px;
-    }
-    .popular h2 {
-    font-size: 19pt;
-    font-weight: 400;
-    color: #606060;
-    font-family: Calibri;
-    }
-    </style>
 </head>
 
 <body>
@@ -100,6 +83,19 @@
             <span class="icon-next"></span>
         </a>
     </header>
+
+    <style type="text/css">
+    .centred {
+        margin-top: 25px;
+    }
+
+    @media(max-width:767px) {
+        .centred {
+            margin: 0 auto;
+            display: inline;
+        }
+    }
+    </style>
 
     <!-- Page Content -->
     <div class="container">
@@ -153,29 +149,29 @@
         <!-- Portfolio Section -->
         <div class="row">
    		   <div class="col-lg-12">
-       		
        			 <h2 class="page-header"><small>Операторы</small></h2>
-					<div class="col-md-3">
-						<a href="iridium.php">
-								<img class="img-responsive img-portfolio img-hover" src="img/logo/iridium.png" alt="Iridium">
-						</a>		
-					</div>
-					<div class="col-md-3">
-					 	<a href="inmarsat.php">
-								<img class="img-responsive img-portfolio img-hover" src="img/logo/inmarsat.png" alt="Inmarsat">
-						</a>		
-					</div>
-					<div class="col-md-3 ">
-						<a href="thuraya.php">
-								<img class="img-responsive img-portfolio img-hover" src="img/logo/thuraya.png" alt="Thuraya">
-						</a>		
-					</div>
-					<div class="col-md-3">
-						<a href="globalstar.php">
-								<img class="img-responsive img-portfolio img-hover" src="img/logo/globalstar.jpg" alt="Globalstar">
-						</a>		       
-					</div>
-
+                    <div class="centred">
+    					<div class="col-md-3">
+    						<a href="iridium.php">
+    							<img class="img-responsive img-portfolio img-hover" src="img/logo/iridium.png" alt="Iridium">
+    						</a>		
+    					</div>
+    					<div class="col-md-3">
+    					 	<a href="inmarsat.php">
+    							<img class="img-responsive img-portfolio img-hover" src="img/logo/inmarsat.png" alt="Inmarsat">
+    						</a>		
+    					</div>
+    					<div class="col-md-3 ">
+    						<a href="thuraya.php">
+    							<img class="img-responsive img-portfolio img-hover" src="img/logo/thuraya.png" alt="Thuraya">
+    						</a>		
+    					</div>
+    					<div class="col-md-3">
+    						<a href="globalstar.php">
+    							<img class="img-responsive img-portfolio img-hover" src="img/logo/globalstar.jpg" alt="Globalstar">
+    						</a>		       
+    					</div>
+                    </div>    
    			</div>
         </div>
     </div>

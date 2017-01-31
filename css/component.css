@@ -1,3 +1,19 @@
+.popular {
+    background-image: radial-gradient(rgba(219,219,219,1), rgba(248,248,248,0.7));
+    -moz-background-size: 100%; /* Firefox 3.6+ */
+    -webkit-background-size: 100%; /* Safari 3.1+ и Chrome 4.0+ */
+    -o-background-size: 100%; /* Opera 9.6+ */
+    background-size: 100%; /* Современные браузеры */
+    margin-bottom: 30px;
+    height: auto;
+    }
+.popular h2 {
+    font-size: 19pt;
+    font-weight: 400;
+    color: #606060;
+    font-family: inherit;
+    }
+
 .grid {
 	padding: 20px 20px 20px 20px;
 	max-width: 1300px;
@@ -397,5 +413,11 @@
 	.grid li {
 		width: 100%;
 		min-width: 300px;
+	}
+}
+
+@media(max-width:767px) {
+	.grid figcaption p {
+		display: none;
 	}
 }
