@@ -33,7 +33,7 @@
  <?php include ("include/header.htm"); ?>
 
     <!-- Page Content -->
-    <div class="row">
+    <div class="content">
         <div class="background-repair"></div>
     </div>
     <div class="container">

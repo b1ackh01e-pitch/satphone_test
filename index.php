@@ -147,7 +147,7 @@
         </div>
         <!-- /.row -->
         <!-- Portfolio Section -->
-        <div class="row">
+        <div class="content">
    		   <div class="col-lg-12">
        			 <h2 class="page-header"><small>Операторы</small></h2>
                     <div class="centred">
@@ -177,7 +177,7 @@
     </div>
 
     <div class="popular">
-        <div class="row">
+        <div class="content">
             <ul class="grid cs-style-4">
                 <h2>Популярные модели</h2>
                 <li>

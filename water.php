@@ -137,6 +137,26 @@
                 </div>
                 </a>
             </div>
+            <div class="col-md-4 text-center">
+                            <a href="vsat-sailor-600.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/vsat/vsat600prew.jpg" alt="VSAT SAILOR 600">
+                                <div class="caption">
+                                    <h3><small>VSAT THOR 7</small> <br>Sailor 600 Ka</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <a href="vsat-sailor-900.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/vsat/vsat900prew.jpg" alt="VSAT THOR 7 SAILOR 900">
+                                <div class="caption">
+                                    <h3><small>VSAT THOR 7</small> <br>Sailor 900 Ka</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
            </div> 
 
     </div>
