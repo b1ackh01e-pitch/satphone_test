@@ -19,7 +19,6 @@
     <!-- Bootstrap Core CSS -->
     <link href="//maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet">
     <link href="/css/style.css" rel="stylesheet">
-    <link href="/css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
     <link href="css/modern-business.css" rel="stylesheet">
@@ -36,6 +35,7 @@
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
     <script src="js/modernizr.custom.js"></script>
+
 </head>
 
 <body>
@@ -84,22 +84,9 @@
         </a>
     </header>
 
-    <style type="text/css">
-    .centred {
-        margin-top: 25px;
-    }
-
-    @media(max-width:767px) {
-        .centred {
-            margin: 0 auto;
-            display: inline;
-        }
-    }
-    </style>
-
     <!-- Page Content -->
     <div class="container">
-
+        
         <!-- Marketing Icons Section -->
         <div class="row">
             <div class="col-lg-12">
@@ -149,7 +136,7 @@
         <!-- Portfolio Section -->
         <div class="content">
    		   <div class="col-lg-12">
-       			 <h2 class="page-header"><small>Операторы</small></h2>
+       			  <h2 class="page-header"><small>Операторы</small></h2>
                     <div class="centred">
     					<div class="col-md-3">
     						<a href="iridium.php">
