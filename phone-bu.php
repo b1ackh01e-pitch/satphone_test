@@ -69,17 +69,6 @@
             </div>
 
             <div class="col-md-4 text-center">
-                <a href="iridium-9555bu.php">
-                    <div class="thumbnail">
-                        <img class="img-responsive" src="img/bu/iridiumbu1.JPG" alt="Iridium 9555">
-                        <div class="caption">
-                            <h3><small>Спутниковый телефон</small> <br>Iridium 9555</h3>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
-            <div class="col-md-4 text-center">
                 <a href="iridium-9505a-bu.php">
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/iridium 9505/prew.jpg" alt="Iridium 9505">
@@ -93,9 +82,20 @@
             <div class="col-md-4 text-center">
                 <a href="iridium-9555-bu.php">
                     <div class="thumbnail">
-                        <img class="img-responsive" src="img/Iridium 9555/prev-bu.jpg" alt="Спутниковый телефон">
+                        <img class="img-responsive" src="img/bu/9555-prew.jpg" alt="Спутниковый телефон">
                         <div class="caption">
                             <h3><small>Спутниковый телефон</small> <br>Iridium 9555</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <a href="iridium-9575-bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/bu/9575-prew.JPG" alt="Iridium 9575">
+                        <div class="caption">
+                            <h3><small>Спутниковый телефон</small> <br>Iridium 9575</h3>
                         </div>
                     </div>
                 </a>
@@ -107,6 +107,17 @@
                         <img class="img-responsive" src="img/IsatPhone2/bu-prev.JPG" alt="Isatphone PRO">
                         <div class="caption">
                             <h3><small>Спутниковый телефон</small> <br>Inmarsat IsatPhone PRO</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <a href="iridium-9555bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/bu/iridiumbu1.JPG" alt="Iridium 9555">
+                        <div class="caption">
+                            <h3><small>Спутниковый телефон</small> <br>Iridium 9555</h3>
                         </div>
                     </div>
                 </a>

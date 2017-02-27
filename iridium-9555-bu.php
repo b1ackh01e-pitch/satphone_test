@@ -68,13 +68,13 @@
                     <div class="carousel-inner">
                     
                         <div class="item active">
-                            <img class="img-responsive" src="img/Iridium 9555/IMG_3700.jpg" alt="спутниковый телефон">
+                            <img class="img-responsive" src="img/bu/9555-1.JPG" alt="спутниковый телефон">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/Iridium 9555/IMG_3701.jpg" alt="спутниковый телефон">
+                            <img class="img-responsive" src="img/bu/9555-2.JPG" alt="спутниковый телефон">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/Iridium 9555/IMG_3702.jpg" alt="спутниковый телефон">
+                            <img class="img-responsive" src="img/bu/9555-3.JPG" alt="спутниковый телефон">
                         </div>
                     </div>
                     
@@ -132,7 +132,7 @@
             <div class="col-md-6">
                 <h3>Описание модели</h3>
                 <p><a href="Iridium-9555.php">Описание спутникового телефона Iridium 9555</a>.</p>
-                <p>Телефон в нормальном состоянии, есть мелкие потертости по корпусу и на стекле экрана (возможна замена). Работоспособность полностью проверена. <br> Телефон был в режиме разговора 72 минуты. Вся начинка телефона в отличном состоянии.</p>
+                <p>Телефон в нормальном состоянии, есть мелкие потертости и небольшие следы использования по корпусу (в основном на резиновом покрытии). Работоспособность полностью проверена. <br> Телефон был в режиме разговора чуть более 10 минут. Телефон полностью в рабочем состоянии.</p>
                 
             </div>
             <div class="row">
@@ -152,7 +152,7 @@
                         <h3 class="panel-title">Купить</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>700<sup></sup></span>
+                        <span class="price"><sup>$</sup>800<sup></sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">

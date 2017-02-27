@@ -131,8 +131,10 @@
 
             <div class="col-md-6">
                 <h3>Описание модели</h3>
+                <h3 style="color:#a2a2a2"><u>Телефон продан</u></h3>
                 <p>Inmarsat IsatPhone PRO надежная и качественная модель проверенная временем. Является отличным выбором для любых сфер использования, хороший выбор как спутниковый телефон для моря и подобных тяжелых условий для техники.</p>
                 <p>Телефон в отличном состоянии, без потёртостей и явных признаков использования. Полная комплектация, без коробки.</p>
+                <p><b>Стоимость: 600$</b></p>
             </div>
             <div class="row">
             <div class="col-md-6">
@@ -148,23 +150,6 @@
                 <br>
                 <br>
                 <div class="col-md-6 col-md-offset-3">
-                <div class="panel panel-primary text-center">
-                    <div class="panel-heading">
-                        <h3 class="panel-title">Купить</h3>
-                    </div>
-                    <div class="panel-body">
-                        <span class="price"><sup>$</sup>600<sup></sup></span>
-                        <span class="period"><strong></strong></span>
-                    </div>
-                    <ul class="list-group">
-                        <li class="list-group-item">Качественный сервис</li>
-                        <li class="list-group-item">Своевременная доставка</li>
-                        <li class="list-group-item">Тех. поддержка</li>
-                        <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item"><button class="btn btn-primary disabled" data-toggle="modal" data-target="#Explorer325">Заказать</button>
-                        </li>
-                    </ul>
-                </div>
             </div>
           	  </div>
           	 </div> 

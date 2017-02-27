@@ -131,8 +131,10 @@
 
             <div class="col-md-6">
                 <h3>Описание модели</h3>
+                <h3 style="color:#a2a2a2"><u>Телефон продан</u></h3>
                 <p><a href="Iridium-9555.php">Описание спутникового телефона Iridium 9555</a>.</p>
                 <p>Телефон в хорошем состоянии, общее наговоренное время менее 10 минут, фактически не использовался — хранился в компании на случай экстренных ситуаций. Есть полный комплект, все инструкции и бланки. </p>
+                <p><b>Стоимость: 830$</b></p>
                 
             </div>
             <div class="row">
@@ -150,23 +152,7 @@
                 <br>
                 <br>
                 <div class="col-md-6 col-md-offset-3">
-                <div class="panel panel-primary text-center">
-                    <div class="panel-heading">
-                        <h3 class="panel-title">Купить</h3>
-                    </div>
-                    <div class="panel-body">
-                        <span class="price"><sup>$</sup>630<sup></sup></span>
-                        <span class="period"><strong></strong></span>
-                    </div>
-                    <ul class="list-group">
-                        <li class="list-group-item">Качественный сервис</li>
-                        <li class="list-group-item">Своевременная доставка</li>
-                        <li class="list-group-item">Тех. поддержка</li>
-                        <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Explorer325">Заказать</button>
-                        </li>
-                    </ul>
-                </div>
+
             </div>
           	  </div>
           	 </div> 
