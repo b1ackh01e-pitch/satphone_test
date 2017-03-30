@@ -96,7 +96,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup>$</sup>1200<sup></sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>
