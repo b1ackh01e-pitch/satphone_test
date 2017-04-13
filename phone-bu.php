@@ -69,6 +69,28 @@
             </div>
 
             <div class="col-md-4 text-center">
+                <a href="thuraya-xt-bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/bu/xt-bu-1.jpg" alt="Thuraya XT">
+                        <div class="caption">
+                            <h3><small>Спутниковый телефон</small> <br>Thuraya XT</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <a href="thuraya-sg2520-bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/bu/sg2520-1.jpg" alt="Thuraya SG 2520">
+                        <div class="caption">
+                            <h3><small>Спутниковый телефон</small> <br>Thuraya SG-2520</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
                 <a href="iridium-9505a-bu.php">
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/iridium 9505/prew.jpg" alt="Iridium 9505">

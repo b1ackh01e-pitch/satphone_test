@@ -153,7 +153,7 @@
                         <h3 class="panel-title">Купить</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>950<sup></sup></span>
+                        <span class="price"><sup>$</sup>900<sup></sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
