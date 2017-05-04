@@ -4,5 +4,4 @@ pipelines:
   default:
     - step:
         script:
-          - chmod 400 id_rsa
-          - ssh -i id_rsa -o StrictHostKeyChecking=no root@mysimple.name "cd /bad/satphone && git pull origin master && chown -R root:root ../satphone"
+          - ssh root@mysimple.name "cd /bad/satphone && git pull origin master && chown -R root:root ../satphone"
