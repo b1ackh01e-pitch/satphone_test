@@ -34,7 +34,6 @@
         <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
-    <script src="js/modernizr.custom.js"></script>
 
 </head>
 
@@ -497,7 +496,8 @@
         <!-- Footer -->
 
         <?php include ("include/footer.htm"); ?>
-
+    
+    <script src="js/modernizr.custom.js"></script>
     <script src="js/toucheffects.js"></script>
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>
