@@ -78,6 +78,8 @@
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: +38 (050) 239-94-97 <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: +38 (097) 392-26-19 (<span style="color:#7b519d">Viber</span>, <span style="color:#55cc61">WhatsApp</span>, <span style="color:#37aee2">Telegram</span>)
                 </p>
+                <p><i class="fa fa-clock-o"></i> 
+                    <abbr title="Hours"></abbr>: 10:00 — 20:00 без выходных</p>
                 <p>
                     <b>Киев</b>: ул. Владимирская 83
                 </p>
@@ -87,8 +89,6 @@
                 <p><i class="fa fa-envelope-o"></i> 
                     <abbr title="Email"></abbr>: <a href="mailto:info@satphone.com.ua">info@satphone.com.ua</a>
                 </p>
-                <p><i class="fa fa-clock-o"></i> 
-                    <abbr title="Hours"></abbr>: 10:00 — 20:00 без выходных</p>
                 <p><i class="fa fa-users"></i> 
                     <abbr title="Users"></abbr>: <u>Встречи по договоренности</u> </p>   
                 <p><i class="glyphicon glyphicon-shopping-cart"></i> 

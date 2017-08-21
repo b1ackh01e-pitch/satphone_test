@@ -80,28 +80,6 @@
             </div>
 
             <div class="col-md-4 text-center">
-                <a href="thuraya-sg2520-bu.php">
-                    <div class="thumbnail">
-                        <img class="img-responsive" src="img/bu/sg2520-1.jpg" alt="Thuraya SG 2520">
-                        <div class="caption">
-                            <h3><small>Спутниковый телефон</small> <br>Thuraya SG-2520</h3>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
-            <div class="col-md-4 text-center">
-                <a href="iridium-9505a-bu.php">
-                    <div class="thumbnail">
-                        <img class="img-responsive" src="img/iridium 9505/prew.jpg" alt="Iridium 9505">
-                        <div class="caption">
-                            <h3><small>Спутниковый телефон</small> <br>Iridium 9505A</h3>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
-            <div class="col-md-4 text-center">
                 <a href="iridium-9555-bu.php">
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/bu/9555-prew.jpg" alt="Спутниковый телефон">
@@ -118,6 +96,28 @@
                         <img class="img-responsive" src="img/bu/9575-prew.JPG" alt="Iridium 9575">
                         <div class="caption">
                             <h3><small>Спутниковый телефон</small> <br>Iridium 9575</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <a href="thuraya-sg2520-bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/bu/sg2520-1.jpg" alt="Thuraya SG 2520">
+                        <div class="caption">
+                            <h3><small>Спутниковый телефон</small> <br>Thuraya SG-2520</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
+                <a href="iridium-9505a-bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/iridium 9505/prew.jpg" alt="Iridium 9505">
+                        <div class="caption">
+                            <h3><small>Спутниковый телефон</small> <br>Iridium 9505A</h3>
                         </div>
                     </div>
                 </a>

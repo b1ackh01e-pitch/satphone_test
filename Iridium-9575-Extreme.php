@@ -117,11 +117,11 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-success">Акция</span> <br> <br> <b>Iridium 9575 + 500 min</b></h3>
+                        <h3 class="panel-title"><span class="label label-success">Полный набор</span> <br> <br> <b>Iridium 9575 + 500 min</b></h3>
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup></sup>2050<sup>$</sup></span>
-                        <span class="period">Полный набор</span>
+                        <span class="period"></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Iridium 9575</li>
