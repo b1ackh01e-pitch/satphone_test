@@ -65,7 +65,17 @@
             <div class="col-lg-12">
                 <h2 class="page-header">Модели в наличии:</h2>
                 <br>
-            <!-- <span class="text-center"><h3>На данный момент нет в наличии</h3></span>-->
+            </div>
+
+            <div class="col-md-4 text-center">
+                <a href="skipper-150-bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/bu/skipper-1.jpeg" alt="Skipper 150">
+                        <div class="caption">
+                            <h3><small>Морской терминал</small> <br>Skipper 150</h3>
+                        </div>
+                    </div>
+                </a>
             </div>
 
             <div class="col-md-4 text-center">
