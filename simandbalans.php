@@ -78,6 +78,15 @@
         </div>
         <!-- /.row -->
 
+		<div class="panel panel-primary">
+		  <div class="panel-heading">
+		    <h3 class="panel-title">Акция</h3>
+		  </div>
+		  <div class="panel-body">
+		    При пополнении счета или активации сим-карты — бесплатная диагностика и, при необходимости, перепрошивка Вашего оборудования. <br> <a href="repair.php"> Подробнее о прошивках оборудования >>></a>
+		  </div>
+		</div>
+
     </div>
     <!-- /.container -->
         <!-- Footer -->

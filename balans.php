@@ -27,6 +27,7 @@
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
 
+
 </head>
 
 <body>
@@ -56,33 +57,27 @@
 				
 				<select class="form-control operators-time" name="voucher" id="Iridium" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
-					<option value="75">75 мин (180$)</option>
-					<option value="200">200 мин (495$)</option>
-					<option value="MENA">220 MENA (485$)</option>
-					<option value="500">500 мин (745$)</option>
+					<option value="75">75 мин (200$)</option>
+					<option value="200">200 мин (560$)</option>
+					<option value="500">500 мин (750$)</option>
 					<option value="1000">1000 мин (1480$)</option>
-					<option value="3000">3000 мин (2975$)</option>
 				</select>
 
 				<select class="form-control operators-time" name="voucher" id="Inmarsat" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
-					<option value="25">25 unit (32$)</option>
-					<option value="50">50 unit (52$)</option>
-					<option value="100">100 unit (102$)</option>
-					<option value="250">250 unit (249$)</option>
-					<option value="500">500 unit (498$)</option>
-					<option value="1000">1000 unit (975$)</option>
-					<option value="2500">2500 unit (2390$)</option>
+					<option value="50">50 unit (65$)</option>
+					<option value="100">100 unit (110$)</option>
+					<option value="250">250 unit (250$)</option>
+					<option value="500">500 unit (500$)</option>
+					<option value="1000">1000 unit (1000$)</option>
 				</select>
 
 				<select class="form-control operators-time" name="voucher" id="Thuraya" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
-					<option value="20">20 unit (29$)</option>
-					<option value="50">50 unit (73$)</option>
-					<option value="160">160 unit (226$)</option>
-					<option value="500">500 unit (639$)</option>
+					<option value="50">50 unit (70$)</option>
+					<option value="160">160 unit (220$)</option>
+					<option value="500">500 unit (640$)</option>
 					<option value="1000">1000 unit (1235$)</option>
-					<option value="2500">2500 unit (3011$)</option>
 				</select>
 
 				<select class="form-control operators-time" name="voucher" id="Globalstar" style="width: 355px;display:none;">
@@ -110,6 +105,14 @@
 			</div>
 		</div>
 	</form>
+		<div class="panel panel-primary">
+		  <div class="panel-heading">
+		    <h3 class="panel-title">Акция</h3>
+		  </div>
+		  <div class="panel-body">
+		    При пополнении счета или активации сим-карты — бесплатная диагностика и, при необходимости, перепрошивка Вашего оборудования. <br> <a href="repair.php"> Подробнее о прошивках оборудования >>></a>
+		  </div>
+		</div>
 	<div class="well well-sm">
 		<div class="row">
            	<div class="col-lg-12">
