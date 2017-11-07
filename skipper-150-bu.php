@@ -94,7 +94,7 @@
           <form action="https://formspree.io/a.bub@me.com" method="POST">
             <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
             <input type="hidden" name="_subject" value="Заказ Satphone" />
-           <input type="hidden" name="zakaz_type" value="б/у 9575">
+           <input type="hidden" name="zakaz_type" value="б/у Skipper 150">
            <input type="hidden" name="tovar" value="">
            <input type="hidden" name="tovar_url" value="">
             <div class="modal fade" id="Explorer325" tabindex="-1" role="dialog" aria-labelledby="Explorer325Label" aria-hidden="true">
@@ -105,7 +105,7 @@
 					<h4 class="modal-title" id="Explorer325Label">Форма заказа</h4>
 				  </div>
 				  <div class="modal-body">
-				  	<h4 style="padding-top:0;margin-top:0;">Вы заказываете – Thuraya XT б/у</h4>
+				  	<h4 style="padding-top:0;margin-top:0;">Вы заказываете – Skipper 150 б/у</h4>
 					<div class="input-group">
 					  <span class="input-group-addon">&#9997</span>
 					  <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
@@ -151,7 +151,7 @@
                         <h3 class="panel-title">Купить</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>2800<sup></sup></span>
+                        <span class="price"><sup></sup>ПРОДАН<sup></sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">

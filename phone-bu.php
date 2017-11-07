@@ -68,17 +68,6 @@
             </div>
 
             <div class="col-md-4 text-center">
-                <a href="skipper-150-bu.php">
-                    <div class="thumbnail">
-                        <img class="img-responsive" src="img/bu/skipper-1.jpeg" alt="Skipper 150">
-                        <div class="caption">
-                            <h3><small>Морской терминал</small> <br>Skipper 150</h3>
-                        </div>
-                    </div>
-                </a>
-            </div>
-
-            <div class="col-md-4 text-center">
                 <a href="thuraya-xt-bu.php">
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/bu/xt-bu-1.jpg" alt="Thuraya XT">
@@ -128,6 +117,19 @@
                         <img class="img-responsive" src="img/iridium 9505/prew.jpg" alt="Iridium 9505">
                         <div class="caption">
                             <h3><small>Спутниковый телефон</small> <br>Iridium 9505A</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Продано -->
+
+            <div class="col-md-4 text-center">
+                <a href="skipper-150-bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/bu/skipper-1.png" alt="Skipper 150">
+                        <div class="caption">
+                            <h3><small>Морской терминал</small> <br>Skipper 150</h3>
                         </div>
                     </div>
                 </a>
