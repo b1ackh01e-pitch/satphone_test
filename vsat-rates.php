@@ -440,7 +440,7 @@
     <td class="tg-beg2">недоступно</td>
   </tr>
     <tr>
-    <td class="tg-n8t7" rowspan="5">24Mbps/6Mbps</td>
+    <td class="tg-n8t7" rowspan="4">24Mbps/6Mbps</td>
     <td class="tg-beg2">12000/3000</td>
     <td class="tg-beg2">1:2</td>
     <td class="tg-beg2">15000</td>
@@ -469,7 +469,7 @@
     <td class="tg-jzjz">недоступно</td>
   </tr>
   <tr>
-    <td class="tg-n8t7" rowspan="5">512/512Kbps</td>
+    <td class="tg-n8t7" rowspan="4">512/512Kbps</td>
     <td class="tg-beg2">512/512</td>
     <td class="tg-beg2">1:1</td>
     <td class="tg-beg2">1024</td>
@@ -498,7 +498,7 @@
     <td class="tg-jzjz">$390,18</td>
   </tr>
   <tr>
-    <td class="tg-n8t7" rowspan="5">1/1Mbps</td>
+    <td class="tg-n8t7" rowspan="4">1/1Mbps</td>
     <td class="tg-beg2">1024/1024</td>
     <td class="tg-beg2">1:1</td>
     <td class="tg-beg2">2048</td>
@@ -527,7 +527,7 @@
     <td class="tg-jzjz">$780,36</td>
   </tr>
   <tr>
-    <td class="tg-n8t7" rowspan="5">2/2Mbps</td>
+    <td class="tg-n8t7" rowspan="4">2/2Mbps</td>
     <td class="tg-beg2">2048/2048</td>
     <td class="tg-beg2">1:1</td>
     <td class="tg-beg2">4096</td>
