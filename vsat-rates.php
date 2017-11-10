@@ -367,6 +367,194 @@
     <td class="tg-beg2">недоступно</td>
     <td class="tg-beg2">$4 575.77</td>
   </tr>
+  <tr>
+    <td class="tg-n8t7" rowspan="5">16Mbps/4Mbps</td>
+    <td class="tg-beg2">16000/4000</td>
+    <td class="tg-beg2">1:1</td>
+    <td class="tg-beg2">20000</td>
+    <td class="tg-beg2">$42 887,10</td>
+    <td class="tg-beg2">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">8000/2000</td>
+    <td class="tg-jzjz">1:2</td>
+    <td class="tg-jzjz">10000</td>
+    <td class="tg-jzjz">$24 396,52</td>
+    <td class="tg-jzjz">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-beg2">3200/800</td>
+    <td class="tg-beg2">1:5</td>
+    <td class="tg-beg2">4000</td>
+    <td class="tg-beg2">$10 738,46</td>
+    <td class="tg-beg2">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">1600/400</td>
+    <td class="tg-jzjz">1:10</td>
+    <td class="tg-jzjz">2000</td>
+    <td class="tg-jzjz">$5 896,65</td>
+    <td class="tg-jzjz">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-beg2">800/200</td>
+    <td class="tg-beg2">1:20</td>
+    <td class="tg-beg2">1000</td>
+    <td class="tg-beg2">$3 364, 69</td>
+    <td class="tg-beg2">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-n8t7" rowspan="5">20Mbps/5Mbps</td>
+    <td class="tg-beg2">20000/5000</td>
+    <td class="tg-beg2">1:1</td>
+    <td class="tg-beg2">25000</td>
+    <td class="tg-beg2">$51 547,12</td>
+    <td class="tg-beg2">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">10000/2500</td>
+    <td class="tg-jzjz">1:2</td>
+    <td class="tg-jzjz">12500</td>
+    <td class="tg-jzjz">$29 443,55</td>
+    <td class="tg-jzjz">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-beg2">4000/1000</td>
+    <td class="tg-beg2">1:5</td>
+    <td class="tg-beg2">5000</td>
+    <td class="tg-beg2">$13 206,24</td>
+    <td class="tg-beg2">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">2000/500</td>
+    <td class="tg-jzjz">1:10</td>
+    <td class="tg-jzjz">2000</td>
+    <td class="tg-jzjz">$7 258,06</td>
+    <td class="tg-jzjz">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-beg2">1000/250</td>
+    <td class="tg-beg2">1:20</td>
+    <td class="tg-beg2">1250</td>
+    <td class="tg-beg2">$4 144,21</td>
+    <td class="tg-beg2">недоступно</td>
+  </tr>
+    <tr>
+    <td class="tg-n8t7" rowspan="5">24Mbps/6Mbps</td>
+    <td class="tg-beg2">12000/3000</td>
+    <td class="tg-beg2">1:2</td>
+    <td class="tg-beg2">15000</td>
+    <td class="tg-beg2">$34 070,84</td>
+    <td class="tg-beg2">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">4800/1200</td>
+    <td class="tg-jzjz">1:5</td>
+    <td class="tg-jzjz">6000</td>
+    <td class="tg-jzjz">$15 587,87</td>
+    <td class="tg-jzjz">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-beg2">2400/600</td>
+    <td class="tg-beg2">1:10</td>
+    <td class="tg-beg2">3000</td>
+    <td class="tg-beg2">$8 573,03</td>
+    <td class="tg-beg2">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">1200/300</td>
+    <td class="tg-jzjz">1:20</td>
+    <td class="tg-jzjz">1500</td>
+    <td class="tg-jzjz">$4 899,24</td>
+    <td class="tg-jzjz">недоступно</td>
+  </tr>
+  <tr>
+    <td class="tg-n8t7" rowspan="5">512/512Kbps</td>
+    <td class="tg-beg2">512/512</td>
+    <td class="tg-beg2">1:1</td>
+    <td class="tg-beg2">1024</td>
+    <td class="tg-beg2">$2 871,47</td>
+    <td class="tg-beg2">$3 445,76</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">256/256</td>
+    <td class="tg-jzjz">1:2</td>
+    <td class="tg-jzjz">512</td>
+    <td class="tg-jzjz">$1 496,76</td>
+    <td class="tg-jzjz">$1 796,10</td>
+  </tr>
+  <tr>
+    <td class="tg-beg2">128/128</td>
+    <td class="tg-beg2">1:5</td>
+    <td class="tg-beg2">256</td>
+    <td class="tg-beg2">$775,94</td>
+    <td class="tg-beg2">$931,12</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">51,2/51,2</td>
+    <td class="tg-jzjz">1:10</td>
+    <td class="tg-jzjz">102,4</td>
+    <td class="tg-jzjz">$325,16</td>
+    <td class="tg-jzjz">$390,18</td>
+  </tr>
+  <tr>
+    <td class="tg-n8t7" rowspan="5">1/1Mbps</td>
+    <td class="tg-beg2">1024/1024</td>
+    <td class="tg-beg2">1:1</td>
+    <td class="tg-beg2">2048</td>
+    <td class="tg-beg2">$5 489,58</td>
+    <td class="tg-beg2">$6 587,49</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">512/512</td>
+    <td class="tg-jzjz">1:2</td>
+    <td class="tg-jzjz">1024</td>
+    <td class="tg-jzjz">$2 928,90</td>
+    <td class="tg-jzjz">$3 514,68</td>
+  </tr>
+  <tr>
+    <td class="tg-beg2">256/256</td>
+    <td class="tg-beg2">1:5</td>
+    <td class="tg-beg2">512</td>
+    <td class="tg-beg2">$1 540,78</td>
+    <td class="tg-beg2">$1 848,93</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">102,4/102,4</td>
+    <td class="tg-jzjz">1:10</td>
+    <td class="tg-jzjz">204,8</td>
+    <td class="tg-jzjz">$650,30</td>
+    <td class="tg-jzjz">$780,36</td>
+  </tr>
+  <tr>
+    <td class="tg-n8t7" rowspan="5">2/2Mbps</td>
+    <td class="tg-beg2">2048/2048</td>
+    <td class="tg-beg2">1:1</td>
+    <td class="tg-beg2">4096</td>
+    <td class="tg-beg2">$10 472,42</td>
+    <td class="tg-beg2">$12 566,90</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">1024/1024</td>
+    <td class="tg-jzjz">1:2</td>
+    <td class="tg-jzjz">2048</td>
+    <td class="tg-jzjz">$5 599,37</td>
+    <td class="tg-jzjz">$6 719,24</td>
+  </tr>
+  <tr>
+    <td class="tg-beg2">409,6/409,6</td>
+    <td class="tg-beg2">1:5</td>
+    <td class="tg-beg2">819,2</td>
+    <td class="tg-beg2">$2 429,78</td>
+    <td class="tg-beg2">$2 915,72</td>
+  </tr>
+  <tr>
+    <td class="tg-jzjz">204,8/204,8</td>
+    <td class="tg-jzjz">1:10</td>
+    <td class="tg-jzjz">409,6</td>
+    <td class="tg-jzjz">$1 300,61</td>
+    <td class="tg-jzjz">$1 560,73</td>
+  </tr>
 </table>
             </div>
         </div>
