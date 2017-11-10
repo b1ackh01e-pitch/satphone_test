@@ -102,14 +102,14 @@
     <td class="tg-jzjz">$1 130.25</td>
   </tr>
   <tr>
-    <td class="tg-beg2">1024/256</td>
+    <td class="tg-beg2">102,4/25,6</td>
     <td class="tg-beg2">1:5</td>
     <td class="tg-beg2">128</td>
     <td class="tg-beg2">$387.96</td>
     <td class="tg-beg2">$465.55</td>
   </tr>
   <tr>
-    <td class="tg-jzjz">512/128</td>
+    <td class="tg-jzjz">51,2/12,8</td>
     <td class="tg-jzjz">1:10</td>
     <td class="tg-jzjz">64</td>
     <td class="tg-jzjz">$203.22</td>
@@ -131,21 +131,21 @@
     <td class="tg-jzjz">$2 228.97</td>
   </tr>
   <tr>
-    <td class="tg-beg2">2048/512</td>
+    <td class="tg-beg2">204,8/51,2</td>
     <td class="tg-beg2">1:5</td>
     <td class="tg-beg2">256</td>
     <td class="tg-beg2">$775.94</td>
     <td class="tg-beg2">$931.12</td>
   </tr>
   <tr>
-    <td class="tg-jzjz">1024/256</td>
+    <td class="tg-jzjz">102,4/25,6</td>
     <td class="tg-jzjz">1:10</td>
     <td class="tg-jzjz">128</td>
     <td class="tg-jzjz">$406.43</td>
     <td class="tg-jzjz">$487.72</td>
   </tr>
   <tr>
-    <td class="tg-beg2">512/128</td>
+    <td class="tg-beg2">51,2/12,8</td>
     <td class="tg-beg2">1:20</td>
     <td class="tg-beg2">64</td>
     <td class="tg-beg2">$221.70</td>
@@ -167,21 +167,21 @@
     <td class="tg-beg2">$4 328.74</td>
   </tr>
   <tr>
-    <td class="tg-jzjz">4096/1024</td>
+    <td class="tg-jzjz">409,6/102,4</td>
     <td class="tg-jzjz">1:5</td>
     <td class="tg-jzjz">512</td>
     <td class="tg-jzjz">$1 540.78</td>
     <td class="tg-jzjz">$1 848.93</td>
   </tr>
   <tr>
-    <td class="tg-beg2">2048/514</td>
+    <td class="tg-beg2">204,8/51,4</td>
     <td class="tg-beg2">1:10</td>
     <td class="tg-beg2">256</td>
     <td class="tg-beg2">$812.88</td>
     <td class="tg-beg2">$975.46</td>
   </tr>
   <tr>
-    <td class="tg-jzjz">1024/256</td>
+    <td class="tg-jzjz">102,4/25,6</td>
     <td class="tg-jzjz">1:20</td>
     <td class="tg-jzjz">128</td>
     <td class="tg-jzjz">$443.40</td>
