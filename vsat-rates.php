@@ -83,8 +83,6 @@
                <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
                <input type="hidden" name="_subject" value="Заказ Satphone" />
                <input type="hidden" name="zakaz_type" value="Тарифы VSAT">
-               <input type="hidden" name="tovar" value="">
-               <input type="hidden" name="tovar_url" value="">
                 <div class="modal fade" id="Iridium" tabindex="-1" role="dialog" aria-labelledby="IridiumLabel" aria-hidden="true">
                   <div class="modal-dialog">
                     <div class="modal-content">
