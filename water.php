@@ -57,32 +57,12 @@
         <div class="row">
             <p class="lead">Работаем по индивидуальным заказам морских спутниковых терминалов и оборудования всех производителей и моделей. Возможность доставки прямо на судно по всему миру.</p>
             <div class="col-md-4 text-center">
-        <a href="gsp-2900.php">
-            <div class="thumbnail">
-                <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
-                <div class="caption">
-                    <h3><small>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
-                </div>
-            </div>
-            </a>
-        </div>
-            <div class="col-md-4 text-center">
             <a href="Iridium-Pilot.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Pilot/prev.jpg" alt="">
                     <div class="caption">
                         <h3><small>Спутниковый терминал </small> <br> Iridium Pilot </h3>
-                       
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="TranSAT-RST620.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/TranSAT RST620/prev.jpg" alt="">
-                    <div class="caption">
-                        <h3>TranSAT RST620 Fixed Satellite Telephone</h3>
+                        <span><small>Скорость до 134 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -93,6 +73,7 @@
                     <img class="img-responsive" src="img/Iridium Aurora/prev.jpg" alt="">
                     <div class="caption">
                         <h3><small>Морской WiFi Терминал</small><br> Iridium Aurora</h3>
+                        <span><small>Скорость 2.4 кбит/сек + голосовая связь и трекинг</small></span>
                     </div>
                 </div>
                 </a>
@@ -103,6 +84,7 @@
                     <img class="img-responsive" src="img/water/sailorfleet-prev.jpg" alt="">
                     <div class="caption">
                         <h3><small>Морской терминал</small><br> Cobham Sailor Fleet One</h3>
+                        <span><small>Скорость до 100 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -113,6 +95,7 @@
                     <img class="img-responsive" src="img/water/sailor250-prev.png" alt="">
                     <div class="caption">
                         <h3><small>Морской терминал</small><br> Cobham Sailor 150</h3>
+                        <span><small>Скорость до 150 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -123,6 +106,7 @@
                     <img class="img-responsive" src="img/water/sailor150-prev.jpg" alt="">
                     <div class="caption">
                         <h3><small>Морской терминал</small><br> Cobham Sailor 250</h3>
+                        <span><small>Скорость до 284 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -133,6 +117,7 @@
                     <img class="img-responsive" src="img/water/sailor500-prev.jpg" alt="">
                     <div class="caption">
                         <h3><small>Морской терминал</small><br> Cobham Sailor 500</h3>
+                        <span><small>Скорость до 432 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -143,6 +128,7 @@
                                 <img class="img-responsive" src="img/vsat/vsat600prew.jpg" alt="VSAT SAILOR 600">
                                 <div class="caption">
                                     <h3><small>VSAT THOR 7</small> <br>Sailor 600 Ka</h3>
+                                    <span><small>Скорость до 20 мбит/сек, безлимитные тарифы</small></span>
                                 </div>
                             </div>
                             </a>
@@ -153,6 +139,7 @@
                                 <img class="img-responsive" src="img/vsat/vsat900prew.jpg" alt="VSAT THOR 7 SAILOR 900">
                                 <div class="caption">
                                     <h3><small>VSAT THOR 7</small> <br>Sailor 900 Ka</h3>
+                                    <span><small>Скорость до 24 мбит/сек, безлимитные тарифы</small></span>
                                 </div>
                             </div>
                             </a>
