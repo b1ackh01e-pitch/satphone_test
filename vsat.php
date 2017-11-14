@@ -9,7 +9,7 @@
     <meta name="description" content="Спутниковое оборудование системы VSAT позволяет получить доступ к голосовым звонкам и безлимитный спутниковый интернет даже там, где нет покрытия мобильных сетей">
     <meta name="keywords" content="vsat, спутниковый интернет">
 
-   <title>Спутниковое оборудование VSAT</title>
+   <title>Спутниковое оборудование морской VSAT</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
