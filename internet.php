@@ -63,8 +63,8 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Инмарсат">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Мобильный спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
-                       
+                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
+                       <span><small>Скорость до 384 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -75,56 +75,7 @@
                     <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="Иридиум">
                     <div class="caption">
                         <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал </small> <br> Iridium Go </h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="Thuraya-Hot-Spot.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Thuraya Hot Spot/prev.jpg" alt="Турайя">
-                    <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Мобильный Wi-Fi роутер</small> <br> Thuraya Hot Spot</h3>
-					</div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="iridium-axcesspoint.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/acc/axcesspoint-prev.jpg" alt="axcesspoint">
-                    <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Мобильный Wi-Fi роутер</small> <br> Iridium AxcessPoint</h3>
-					</div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="Thuraya-IP.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Thuraya IP/prev.jpg" alt="Турая">
-                    <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый модем </small> <br> Thuraya IP </h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="Thuraya-SM–2500-Module.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Thuraya SM – 2500 Module/prev.jpg" alt="Thuraya">
-                    <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Модем</small> <br> Thuraya SM – 2500 Module </h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="BGAN-Explorer-300.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/BGAN Explorer 300/prev.jpg" alt="">
-                    <div class="caption">
-                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 300</h3>
+                        <span><small>Email + погодные данные + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -134,7 +85,8 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 500</h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал </small><br>BGAN Explorer 500</h3>
+                        <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -144,7 +96,8 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-510-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
+                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
+                        <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -154,7 +107,8 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 700/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small><br> BGAN Explorer 700 </h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал </small><br> BGAN Explorer 700 </h3>
+                        <span><small>Скорость до 492 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -164,11 +118,35 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-710-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
+                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
+                        <span><small>Скорость до 650 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
             </div>
+            <div class="col-md-4 text-center">
+            <a href="Thuraya-IP.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Thuraya IP/prev.jpg" alt="Турая">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый модем </small> <br> Thuraya IP </h3>
+                        <span><small>Скорость до 444 кбит/сек + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-300.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/BGAN Explorer 300/prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small><span class="label label-default">Снять с производства</span><br>Спутниковый терминал </small><br>BGAN Explorer 300</h3>
+                        <span><small>Скорость до 384 кбит/сек + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+
            </div>
                 <div class="col-lg-12"><p class="lead">На сайте представлены только самые популярные модели спутниковых терминалов. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div> 
      </div> 
