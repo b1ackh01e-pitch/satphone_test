@@ -93,8 +93,9 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1050<sup>$</sup></span>
-                        <span class="period"><strong>Анонимное подключение в Британии</strong> <small></span>
+                        <span class="price"><sup></sup>1150<sup>$</sup></span>
+                        <br>
+                        <span class="period" style="color: #468cc8;"><strong>Акция! До 1.03.2018: в подарок сим-карта и 400 юнитов (400$) на счету! Количество ограничено.</strong></span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>
@@ -204,18 +205,13 @@
                 <p><a href="https://www.youtube.com/watch?v=Gqe-6HF2vZc" target="_blank">Видео обзор Инмарсат IsatPhone 2</a> </p>
                 <p><a href="blog/blog-9.php">Настройка IsatPhone 2 для подключения к интернету</a></p>
             </div>
-            <div class="col-md-4">
-                <h3>Покрытие и тарифы</h3>
-            <p>Посмотреть зону покрытия спутниковой сети Инмарсат, узнать подробнее о тарифах и общую информацию об операторе можно перейдя по <a href="inmarsat.php">ссылке</a>. При необходимости, там же можно заказать сим-карту и пополнение счета Инмарсат.</p>
-                
-            </div>
             
-            <div class="col-md-4">
+            <div class="col-md-6">
                 <h3>Комплектация</h3>
                 <ul>
                 	<li>Телефон</li>
-                	<li>Зарядка основная + 4 адаптера </li>
-                	<li>Автомобильная зарядка 10/30В</li>
+                	<li>Зарядное 220В</li>
+                	<li>Автомобильная зарядное 10/30В</li>
                 	<li>Аккумулятор</li>
                 	<li>USB кабель</li>
                     <li>Инструкция пользования на 8 языках</li>
@@ -226,7 +222,7 @@
                 </ul>
             </div>
             
-            <div class="col-md-4" style="float: right">
+            <div class="col-md-6" style="float: right">
                 <h3>Технические особенности</h3>
                 <ul>
                 	<li>Качественное исполнение: ударопрочный, защищенный корпус</li>
@@ -243,8 +239,13 @@
                     <li>Выгодная ценовая политика: относится как к стоимости телефона, так и к цене эфирного времени</li>
                 </ul>
             </div>
+
 			<div class="col-md-8" align="center" style="margin-top: 20px">
             <img class="img-responsive" src="img/IsatPhone2/4.jpeg" alt="isatphone">
+            </div>
+            <div class="col-md-4">
+                <h3>Покрытие и тарифы</h3>
+            <p>Посмотреть зону покрытия спутниковой сети Инмарсат, узнать подробнее о тарифах и общую информацию об операторе можно перейдя по <a href="inmarsat.php">ссылке</a>. При необходимости, там же можно заказать сим-карту и пополнение счета Инмарсат.</p>
             </div>
         </div>
         <!-- /.row -->

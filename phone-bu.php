@@ -68,6 +68,17 @@
             </div>
 
             <div class="col-md-4 text-center">
+                <a href="isatphone2-bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/bu/isatphone2-prew.jpg" alt="isatphone 2">
+                        <div class="caption">
+                            <h3><small>Спутниковый телефон</small> <br>Inmarsat IsatPhone 2</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
                 <a href="thuraya-xt-bu.php">
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/bu/xt-bu-1.jpg" alt="Thuraya XT">
