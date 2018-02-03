@@ -66,7 +66,7 @@
                 <h2 class="page-header">Модели в наличии:</h2>
                 <br>
             </div>
-
+            <!--
             <div class="col-md-4 text-center">
                 <a href="isatphone2-bu.php">
                     <div class="thumbnail">
@@ -76,7 +76,7 @@
                         </div>
                     </div>
                 </a>
-            </div>
+            </div>-->
 
             <div class="col-md-4 text-center">
                 <a href="thuraya-xt-bu.php">

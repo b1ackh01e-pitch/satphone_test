@@ -240,19 +240,7 @@
         <!-- Features Section -->
     <div class="container">
         <div class="row">
-
-            <div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Лучшее предложение:</small> Эфирное время в подарок!</span>  <small><span class="label label-danger">Акция</span></small></h2>
-            </div>
-            <div class="col-md-4" style="margin-left:25px">
-                <img class="img-responsive" src="img/inmarsat-isatphone-2-wi-fi_1-2.png" alt="Iridium 9575">
-            </div>
-            <div class="col-md-6" style="margin-left:15px">
-                <p class="lead">До 1.03.2018:</p>
-                <p>При покупке телефона Inmarsat IsatPhone 2 — <b>сим-карта и 400 юнитов (400$) в подарок!</b> Количество комплектов ограничено.</p>
-                <br>
-                <p style="text-align:center"><a href="IsatPhone2.php" class="btn btn-primary btn-md">Подробнее</a></p>
-            </div>
+	
 
             <div class="col-lg-12">
                 <h2 class="page-header"><span style="margin-left:0px"><small>Полный набор:</small> Iridium 9575 + 500 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>

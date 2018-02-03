@@ -93,9 +93,9 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1150<sup>$</sup></span>
+                        <span class="price"><sup></sup>1050<sup>$</sup></span>
                         <br>
-                        <span class="period" style="color: #468cc8;"><strong>Акция! До 1.03.2018: в подарок сим-карта и 400 юнитов (400$) на счету! Количество ограничено.</strong></span>
+                        <span class="period""><strong>Анонимное подключение в Англии</strong></span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>
