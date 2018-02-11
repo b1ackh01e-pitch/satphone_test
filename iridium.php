@@ -137,7 +137,7 @@
 						</tr>
 						<tr>
 						<td> 300<span style="font-size: 14pt;"><b>*</b></span> </td>
-						<td> 550 $ </td>
+						<td> 600 $ </td>
 						<td> 360 (1 год) </td>
 						</tr>
 						<tr>
