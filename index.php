@@ -307,22 +307,22 @@
             </div>-->
 
        		<div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Надёжный:</small> Globalstar GSP-2900</span></h2>
+                <h2 class="page-header"><span style="margin-left:0px"><small>Надёжный:</small> Inmarsat IsatPhone 2</span></h2>
             </div>
             <div class="col-md-4" style="margin-left:25px">
-                <img class="img-responsive" src="img/blog/Globalstar-GSP-2900-2.jpg" alt="Globalstar GSP-2900">
+                <img class="img-responsive" src="img/isatphone2.jpg" alt="IsatPhone 2">
             </div>
             <div class="col-md-6" style="margin-left:15px">
+                <p>Лучший спутниковый телефон для связи в море и на открытых пространствах.</p>
                 <ul>
-                	<li>Стационарный спутниковый телефон (до 4х линий).</li>
-                	<li>Возможность передчи данных.</li>
-                	<li>Идеально подходит для установки в домах, офисах или на подвижном транспорте.</li>
-                    <li>Доступные тарифы Globalstar.</li>
-                    <li>Лучшее сочетание цена-качество.</li>
-                    <li>Легкость в установке и использовании.</li>
-
+                	<li>Лучшее соотношение цена-качество</li>
+                    <li>Отличное исполнение и качественные материалы корпуса</li>
+                    <li>Класс защиты от физических воздействий IP-65</li>
+                	<li>Автономная работа до 180 часов</li>
+                	<li>Глобальное покрытие</li>
+                    <li>Доступные тарифы Inmarsat</li>
                 </ul>
-                <p style="text-align:center"><a href="blog/blog-15.php" class="btn btn-primary btn-md">Подробнее</a></p>
+                <p style="text-align:center"><a href="IsatPhone2.php" class="btn btn-primary btn-md">Подробнее</a></p>
             </div>
             
         </div>     
