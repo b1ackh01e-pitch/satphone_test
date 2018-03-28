@@ -1,555 +1,584 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+﻿<?xml version="1.0" encoding="UTF-8"?>
+		<!--	created with www.mysitemapgenerator.com	-->
+		<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 <url>
-<loc>http://satphone.com.ua/</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.8</priority>
+	<loc>http://satphone.com.ua/</loc>
+	<lastmod>2018-03-28T21:24:32+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/phone.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/phone.php</loc>
+	<lastmod>2018-03-28T21:24:32+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/internet.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/internet.php</loc>
+	<lastmod>2018-03-28T21:24:32+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/earth.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/wae.php</loc>
+	<lastmod>2018-03-28T21:24:33+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/water.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/water.php</loc>
+	<lastmod>2018-03-28T21:24:33+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/avia.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/vsat.php</loc>
+	<lastmod>2018-03-28T21:24:34+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/simandbalans.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/earth.php</loc>
+	<lastmod>2018-03-28T21:24:34+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/iridium.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/trackers.php</loc>
+	<lastmod>2018-03-28T21:24:35+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/thuraya.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/transport.php</loc>
+	<lastmod>2018-03-28T21:24:35+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/inmarsat.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/avia.php</loc>
+	<lastmod>2018-03-28T21:24:35+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/globalstar.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/phone-bu.php</loc>
+	<lastmod>2018-03-28T21:24:36+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/faq.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/accessories.php</loc>
+	<lastmod>2018-03-28T21:24:37+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/balans.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/parts.php</loc>
+	<lastmod>2018-03-28T21:24:37+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/contact.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/arenda.php</loc>
+	<lastmod>2018-03-28T21:24:38+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/faq-iridium.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/simandbalans.php</loc>
+	<lastmod>2018-03-28T21:24:39+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/faq-inmarsat.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/activation.php</loc>
+	<lastmod>2018-03-28T21:24:39+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/faq-thuraya.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/balans.php</loc>
+	<lastmod>2018-03-28T21:24:40+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/faq-globalstar.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/repair.php</loc>
+	<lastmod>2018-03-28T21:24:41+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/wae.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/iridium-tracking.php</loc>
+	<lastmod>2018-03-28T21:24:41+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Satsleeve.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/iridium.php</loc>
+	<lastmod>2018-03-28T21:24:42+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Iridium-9575-Extreme.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/thuraya.php</loc>
+	<lastmod>2018-03-28T21:24:43+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/IsatPhone2.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/inmarsat.php</loc>
+	<lastmod>2018-03-28T21:24:44+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Thuraya-XT.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/globalstar.php</loc>
+	<lastmod>2018-03-28T21:24:44+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Thuraya-IP.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/satinfo.php</loc>
+	<lastmod>2018-03-28T21:24:45+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Iridium-Pilot.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-18.php</loc>
+	<lastmod>2018-03-28T21:24:46+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/GSP-1700.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/faq.php</loc>
+	<lastmod>2018-03-28T21:24:47+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/TranSAT-RST620.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/why.php</loc>
+	<lastmod>2018-03-28T21:24:47+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Iridium-Aurora.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/services.php</loc>
+	<lastmod>2018-03-28T21:24:48+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/BGAN-Explorer-700.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/sms.php</loc>
+	<lastmod>2018-03-28T21:24:49+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/BGAN-Explorer-500.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/contact.php</loc>
+	<lastmod>2018-03-28T21:24:49+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/BGAN-Explorer-300.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/satsleeve-hotspot.php</loc>
+	<lastmod>2018-03-28T21:24:50+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Thuraya-Hot-Spot.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/Iridium-9575-Extreme.php</loc>
+	<lastmod>2018-03-28T21:24:51+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Iridium-go.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/IsatPhone2.php</loc>
+	<lastmod>2018-03-28T21:24:51+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Thuraya-SM–2500-Module.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/thuraya-xt-pro-dual.php</loc>
+	<lastmod>2018-03-28T21:24:52+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Thuraya-XT-Dual.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/Iridium-go.php</loc>
+	<lastmod>2018-03-28T21:24:53+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/Iridium-9555.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/iSatHub.php</loc>
+	<lastmod>2018-03-28T21:24:53+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/beamdrivedock.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-17.php</loc>
+	<lastmod>2018-03-28T21:24:54+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/accessories.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-15.php</loc>
+	<lastmod>2018-03-28T21:24:55+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/allpowers.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-14.php</loc>
+	<lastmod>2018-03-28T21:24:55+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-1.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-11.php</loc>
+	<lastmod>2018-03-28T21:24:56+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-2.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-13.php</loc>
+	<lastmod>2018-03-28T21:24:57+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-3.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/Iridium-9555.php</loc>
+	<lastmod>2018-03-28T21:24:57+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-4.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/thuraya-xt-lite.php</loc>
+	<lastmod>2018-03-28T21:24:58+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-5.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/thuraya-xt-pro.php</loc>
+	<lastmod>2018-03-28T21:24:59+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-6.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/Thuraya-XT.php</loc>
+	<lastmod>2018-03-28T21:24:59+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-7.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/GSP-1700.php</loc>
+	<lastmod>2018-03-28T21:25:00+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-8.php</loc>
-<lastmod>2014-10-20</lastmod>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/gsp-2900.php</loc>
+	<lastmod>2018-03-28T21:25:01+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/iSatHub.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/Satsleeve.php</loc>
+	<lastmod>2018-03-28T21:25:01+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/arenda.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/Thuraya-XT-Dual.php</loc>
+	<lastmod>2018-03-28T21:25:02+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/anker-astro2.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/BGAN-Explorer-500.php</loc>
+	<lastmod>2018-03-28T21:25:03+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/9575-litedock.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/BGAN-Explorer-510.php</loc>
+	<lastmod>2018-03-28T21:25:03+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/isatdock.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/BGAN-Explorer-700.php</loc>
+	<lastmod>2018-03-28T21:25:04+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/iridium-product.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/BGAN-Explorer-710.php</loc>
+	<lastmod>2018-03-28T21:25:05+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/inmarsat-product.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/Thuraya-IP.php</loc>
+	<lastmod>2018-03-28T21:25:05+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/thuraya-product.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/BGAN-Explorer-300.php</loc>
+	<lastmod>2018-03-28T21:25:06+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/globalstar-product.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/Iridium-Pilot.php</loc>
+	<lastmod>2018-03-28T21:25:07+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/why.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/Iridium-Aurora.php</loc>
+	<lastmod>2018-03-28T21:25:07+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/thuraya-xt-lite.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/sailor-fleet-one.php</loc>
+	<lastmod>2018-03-28T21:25:08+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/sailor-150.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/sailor-150.php</loc>
+	<lastmod>2018-03-28T21:25:09+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/sailor-250.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/sailor-250.php</loc>
+	<lastmod>2018-03-28T21:25:10+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/sailor-500.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/sailor-500.php</loc>
+	<lastmod>2018-03-28T21:25:10+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/hughes-9450.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/vsat-sailor-600.php</loc>
+	<lastmod>2018-03-28T21:25:11+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/BGAN-Explorer-510.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/vsat-sailor-900.php</loc>
+	<lastmod>2018-03-28T21:25:12+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/BGAN-Explorer-710.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/vsat-rates.php</loc>
+	<lastmod>2018-03-28T21:25:12+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/iridium-axcesspoint.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/bgan540.php</loc>
+	<lastmod>2018-03-28T21:25:13+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/sailor-fleet-one.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/rockstar.php</loc>
+	<lastmod>2018-03-28T21:25:14+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/bgan-explorer-325.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/delorme.php</loc>
+	<lastmod>2018-03-28T21:25:14+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-9.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/shout-nano.php</loc>
+	<lastmod>2018-03-28T21:25:15+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-10.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/bgan-explorer-325.php</loc>
+	<lastmod>2018-03-28T21:25:16+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/sms.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/hughes-9450.php</loc>
+	<lastmod>2018-03-28T21:25:16+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-11.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/TranSAT-RST620.php</loc>
+	<lastmod>2018-03-28T21:25:17+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/antenna.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/satdock9555.php</loc>
+	<lastmod>2018-03-28T21:25:18+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/phone-bu.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/thuraya-xt-bu.php</loc>
+	<lastmod>2018-03-28T21:25:18+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/gik-1700.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/iridium-9555-bu.php</loc>
+	<lastmod>2018-03-28T21:25:19+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/pelican-case.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/iridium-9575-bu.php</loc>
+	<lastmod>2018-03-28T21:25:20+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-12.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/thuraya-sg2520-bu.php</loc>
+	<lastmod>2018-03-28T21:25:20+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/gsp-2900.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/iridium-9505a-bu.php</loc>
+	<lastmod>2018-03-28T21:25:21+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/rst520.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/skipper-150-bu.php</loc>
+	<lastmod>2018-03-28T21:25:22+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/thuraya-xt-pro.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/isatphone-pro-bu.php</loc>
+	<lastmod>2018-03-28T21:25:23+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/iridium-9555-bu.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/iridium-9555bu.php</loc>
+	<lastmod>2018-03-28T21:25:23+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-13.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/rst520.php</loc>
+	<lastmod>2018-03-28T21:25:24+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/satsleeve-hotspot.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/pelican-case.php</loc>
+	<lastmod>2018-03-28T21:25:25+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-14.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/beamdrivedock.php</loc>
+	<lastmod>2018-03-28T21:25:25+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-15.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/gik-1700.php</loc>
+	<lastmod>2018-03-28T21:25:26+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-16.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/antenna.php</loc>
+	<lastmod>2018-03-28T21:25:27+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/isatphone-pro-bu.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/9575-litedock.php</loc>
+	<lastmod>2018-03-28T21:25:28+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-17.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/isatdock.php</loc>
+	<lastmod>2018-03-28T21:25:28+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/bgan540.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/allpowers.php</loc>
+	<lastmod>2018-03-28T21:25:29+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/blog/blog-18.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/anker-astro2.php</loc>
+	<lastmod>2018-03-28T21:25:30+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/iridium-9505a-bu.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/iridium-product.php</loc>
+	<lastmod>2018-03-28T21:25:30+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/trackers.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/thuraya-product.php</loc>
+	<lastmod>2018-03-28T21:25:31+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/rockstar.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/inmarsat-product.php</loc>
+	<lastmod>2018-03-28T21:25:32+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/delorme.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/globalstar-product.php</loc>
+	<lastmod>2018-03-28T21:25:33+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/repair.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-1.php</loc>
+	<lastmod>2018-03-28T21:25:34+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/shout-nano.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-2.php</loc>
+	<lastmod>2018-03-28T21:25:34+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/thuraya-xt-pro-dual.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-3.php</loc>
+	<lastmod>2018-03-28T21:25:35+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/parts.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-4.php</loc>
+	<lastmod>2018-03-28T21:25:36+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/vsat.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-5.php</loc>
+	<lastmod>2018-03-28T21:25:36+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/vsat-rates.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-6.php</loc>
+	<lastmod>2018-03-28T21:25:37+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/vsat-sailor-600.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-7.php</loc>
+	<lastmod>2018-03-28T21:25:38+01:00</lastmod>
+	<priority>0.8</priority>
 </url>
 <url>
-<loc>http://satphone.com.ua/vsat-sailor-900.php</loc>
-<changefreq>weekly</changefreq>
-<priority>0.7</priority>
+	<loc>http://satphone.com.ua/blog/blog-9.php</loc>
+	<lastmod>2018-03-28T21:25:38+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/blog/blog-10.php</loc>
+	<lastmod>2018-03-28T21:25:39+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/blog/blog-12.php</loc>
+	<lastmod>2018-03-28T21:25:40+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/blog/blog-16.php</loc>
+	<lastmod>2018-03-28T21:25:40+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/blog/blog-19.php</loc>
+	<lastmod>2018-03-28T21:25:41+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/blog/blog-20.php</loc>
+	<lastmod>2018-03-28T21:25:42+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/faq-iridium.php</loc>
+	<lastmod>2018-03-28T21:25:42+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/faq-inmarsat.php</loc>
+	<lastmod>2018-03-28T21:25:43+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/faq-thuraya.php</loc>
+	<lastmod>2018-03-28T21:25:44+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/faq-globalstar.php</loc>
+	<lastmod>2018-03-28T21:25:45+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/index.php</loc>
+	<lastmod>2018-03-28T21:25:45+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/blog/blog-8.php</loc>
+	<lastmod>2018-03-28T21:25:46+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/iridium-axcesspoint.php</loc>
+	<lastmod>2018-03-28T21:25:47+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/files/isathub.txt</loc>
+	<lastmod>2018-03-28T21:25:47+01:00</lastmod>
+	<priority>0.8</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/Thuraya-Hot-Spot.php</loc>
+	<lastmod>2018-03-28T21:25:51+01:00</lastmod>
+	<priority>1.0</priority>
+</url>
+<url>
+	<loc>http://satphone.com.ua/404.php</loc>
+	<lastmod>2018-03-28T21:25:51+01:00</lastmod>
+	<priority>1.0</priority>
 </url>
 </urlset>
