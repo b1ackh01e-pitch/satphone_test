@@ -385,6 +385,20 @@
         <h2 class="page-header"><small>Последние новости и статьи</small></h2>
         <br>
             <div class="list-group">
+            
+            <div class="media">
+              <div class="pull-left">
+                <a href="blog/blog-21.php">
+                  <img class="media-object" src="img/blog/certus/certus-index.png" alt="iridium certus" style="border-radius: 20px;">
+                </a>
+              </div>
+              <div class="media-body">
+              <a href="blog/blog-21.php" class="list-group-item">
+                <h4 class="media-heading">Iridium Certus</h4>
+                <p>Новое оборудование и новые сервисы для использования в море, на земле и в воздухе. Лучше. Быстрее. Доступнее. Iridium NEXT.</p>
+                </a>        
+              </div>
+            </div>
 
             <div class="media">
               <div class="pull-left">
@@ -413,21 +427,6 @@
                 </a>        
               </div>
             </div>   
-
-
-            <div class="media">
-              <div class="pull-left">
-                <a href="blog/blog-15.php">
-                  <img class="media-object" src="img/blog/gsp-2900.jpg" alt="globalstaer">
-                </a>
-              </div>
-              <div class="media-body">
-              <a href="blog/blog-15.php" class="list-group-item">
-                <h4 class="media-heading">Стационарный спутниковый телефон для офиса или моря</h4>
-                <p>Globalstar GSP-2900 — отличное решение спутниковой связи по критерию цена-качества для небольших морских суден, офисов или частных домов. Подробнее...</p>
-                </a>        
-              </div>
-            </div>
 
              <div class="media">
               <div class="pull-left">
