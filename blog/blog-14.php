@@ -143,70 +143,81 @@
                       <li>Подобрать тарифный план с зоной осблуживания именно под ваши цели.</li>
                       <li>Активировать телефон и подключиться к абонентской группе</li>
                      </p>
-                     <p>Тарифы Iridium PTT зависят от необходимой зоны покрытия, которая может делиться на несколько малых зон. Тарифы:</p>
-                     <p>Ежемесячная плата за обслуживание PTT телефона: $ 151</p>
+                     <p>Тарифы Iridium PTT зависят от необходимой зоны покрытия, которая может делиться на несколько малых зон.</p>
+                     <p class="lead"><b>Тарифы Iridium PTT:</b></p>
+                      <p>Стоимость тарифа PTT зависит от необходимой зоны покрытия, которая может быть разделена на несколько меньших зон и одного из двух тарифных планов.</p>
                       <table class="features-table">
                       <thead>
                         <tr>
-                          <td>Кол-во минут в месяц:</td>
-                          <td class="grey"><b>600</b></td>
-                          <td class="grey"><b>6000</b></td>
-                          <td class="grey"><b>Unlimited</b></td>
-                          <td class="grey">Стоимость минуты <br> сверх плана:</td>
+                          <td class="green"></td>
+                          <td class="grey"><b>Plan A</b></td>
+                          <td class="green"><b>Plan B</b></td>
                         </tr>
                       </thead>
 
-                      <tfoot>
+                      <tbody>
                         <tr>
-                          <td>Super (до 2,250,000 км2):</td>
-                          <td class="grey">—</td>
-                          <td class="grey">—</td>
-                          <td class="grey">$ 11 754.00</td>
-                          <td class="grey">—</td>
+                          <td class="green">Абонплата (за каждый аппарат):</td>
+                          <td class="grey">130$/месяц</td>
+                          <td class="green">90$/месяц</td>
                         </tr>
-                      </tfoot>
+
+                        <tr>
+                          <td class="green">Минимальный период контракта:</td>
+                          <td class="grey">3 месяца</td>
+                          <td class="green">12 месяцев</td>
+                        </tr>
+
+                        <tr>
+                          <td class="green">Включенных минут в режиме PTT:</td>
+                          <td class="grey"><b>Безлимит</b></td>
+                          <td class="green"><b>Безлимит</b></td>
+                        </tr>
+                      
+                      </tbody>
+                    </table>
+                    <br>
+                    <p><b>Стоимость зон покрытия PTT:</b></p>
+                    <table class="features-table">
+                      <thead>
+                        <tr>
+                          <td class="green"><b>Зона покрытия</b></td>
+                          <td class="grey"><b>Месячная абонплата</b></td>
+                          <td class="green"><b>Размер зоны покрытия <br> (квадратных километров)</b></td>
+                        </tr>
+                      </thead>
 
                       <tbody>
                         <tr>
-                          <td nowrap>Активация:</td>
-                          <td class="green">0</td>
-                          <td class="green">0</td>
-                          <td class="green">0</td>
-                          <td class="green">—</td>
+                          <td class="green">S</td>
+                          <td class="grey"><b>Бесплатно</b></td>
+                          <td class="green">100 000</td>
                         </tr>
 
                         <tr>
-                          <td nowrap>Small (до 100 000 км2):</td>
-                          <td class="grey">$ 255.00</td>
-                          <td class="grey">$ 556.25</td>
-                          <td class="grey">$ 655.00</td>
-                          <td class="grey">$ 0.52</td>
+                          <td class="green">M</td>
+                          <td class="grey"><b>Бесплатно</b></td>
+                          <td class="green">300 000 <br> (~50% территории Украины)</td>
                         </tr>
 
                         <tr>
-                          <td nowrap>Medium (до 300,000 км2):</td>
-                          <td class="green">—</td>
-                          <td class="green">$ 982.55</td>
-                          <td class="green">$ 1082.55</td>
-                          <td class="green">$ 0.69</td>
+                          <td class="green">L</td>
+                          <td class="grey">500$</td>
+                          <td class="green">750 000</td>
                         </tr>
-                        
+
                         <tr>
-                          <td nowrap>Large (до 750,000 км2):</td>
-                          <td class="grey">—</td>
-                          <td class="grey">$ 2322.42</td>
-                          <td class="grey">$ 2525.75</td>
-                          <td class="grey">$ 1.55</td>
+                          <td class="green">XL</td>
+                          <td class="grey">1500$</td>
+                          <td class="green">1 500 000</td>
                         </tr>
-                        
+
                         <tr>
-                          <td nowrap>Extra Large (до 1,500,000 км2):</td>
-                          <td class="green">—</td>
-                          <td class="green">—</td>
-                          <td class="green">$ 5 324.00</td>
-                          <td class="green">—</td>
+                          <td class="green">XXL</td>
+                          <td class="grey">2500$</td>
+                          <td class="green">2 250 000</td>
                         </tr>
-                      
+
                       </tbody>
                     </table>
                     <br>
@@ -251,6 +262,10 @@
                     <li>Диапазон рабочих температур: -10 C to + 55 C.</li>
                     <li>Вес: 268 гр.</li>
                     <li>Размеры: 140 mm x 60 mm x 32 mm</li>
+                    <br>
+                    <a href="../Iridium-9575-push-to-talk.php"><button class="btn btn-primary">Купить Iridium PTT</button></a>
+                    <br>
+                    <br>
               </div>
               <div class="text-center">
                 <br>

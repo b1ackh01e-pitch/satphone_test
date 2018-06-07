@@ -106,6 +106,16 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="Iridium-9575-push-to-talk.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/9575 Extreme/ptt-prev.jpeg" alt="iridium ptt">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон + рация</small> <br> Iridium 9575 PTT </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="Iridium-go.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="Иридиум">
@@ -156,21 +166,11 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="Thuraya-XT.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Thuraya XT/prev.png" alt="thuraya xt">
-                    <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT </h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
             <a href="GSP-1700.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/GSP-1700/prev.jpg" alt="globalstar gsp-1700">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> GSP-1700 Globalstar </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> GSP-1700 Globalstar </h3>
                     </div>
                 </div>
                 </a>
@@ -182,6 +182,16 @@
                 <div class="caption">
                     <h3><small><span class="label label-success">В наличии</span><br>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
                 </div>
+                </div>
+                </a>
+            </div>
+                        <div class="col-md-4 text-center">
+            <a href="Thuraya-XT.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Thuraya XT/prev.png" alt="thuraya xt">
+                    <div class="caption">
+                        <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковый телефон</small> <br> Thuraya XT </h3>
+                    </div>
                 </div>
                 </a>
             </div>
