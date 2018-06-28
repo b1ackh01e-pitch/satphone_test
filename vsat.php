@@ -44,6 +44,7 @@
             </div>	 
                 <div class="col-lg-12">
                 <hr>
+                <p class="lead">VSAT THOR 7</p>
                         <div class="col-md-4 text-center">
                             <a href="vsat-sailor-600.php">
                             <div class="thumbnail">
@@ -69,7 +70,41 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/vsat/rates-vsat-prew.jpg" alt="Тарифы VSAT">
                                 <div class="caption">
-                                    <h3><br><small>VSAT THOR 7</small> <br>Тарифы VSAT</h3>
+                                    <h3><br><small>VSAT THOR 7</small> <br>Тарифы</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+                </div>
+                <div class="col-lg-12">
+                <hr>
+                <p class="lead">Inmarsat Fleet Xpress (FX)</p>
+                        <div class="col-md-4 text-center">
+                            <a href="vsat-sailor-60gx.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/vsat/inmarsat/sailor-50-prew.jpg" alt="VSAT SAILOR 60">
+                                <div class="caption">
+                                    <h3><small><span class="label label-warning">Под заказ</span><br>Inmarsat GX</small> <br>SAILOR 60 GX</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <a href="vsat-sailor-100gx.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/vsat/inmarsat/sailor-100-prew.jpg" alt="Sailor 100 GX">
+                                <div class="caption">
+                                    <h3><small><span class="label label-warning">Под заказ</span><br>Inmarsat GX</small> <br>SAILOR 100 GX</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <a href="inmarsat-fx-rates.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/vsat/inmarsat/cover_prew.jpg" alt="Тарифы Inamrsat FX">
+                                <div class="caption">
+                                    <h3><br><small>Inmarsat FX</small> <br>Тарифы</h3>
                                 </div>
                             </div>
                             </a>
