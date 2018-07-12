@@ -240,15 +240,15 @@
 						<table class="bordered" align='center' width='80%'>
 						<tr>
 						<td> <b>Ежемесячная плата</b> </td>
-						<td> 60 $ </td>
+						<td> 70 $ </td>
 						</tr>
 						<tr>
 						<td> <b>Исходящие на любые стационарные и мобильные по всему миру</b> </td>
-						<td> 1,5 $ </td>
+						<td> 1,6 $ </td>
 						</tr>
 						<tr>
 						<td> <b>Исходящие внутри сети Iridium</b> </td>
-						<td> 0,7 $ </td>
+						<td> 0,8 $ </td>
 						</tr>
 						<tr>
 						<td> <b>Все входящие</b> </td>
@@ -256,7 +256,7 @@
 						</tr>
 						<tr>
 						<td> <b>SMS</b> </td>
-						<td> 0,7 $ </td>
+						<td> 0,8 $ </td>
 						</tr>
 						</table>
 						<br>
