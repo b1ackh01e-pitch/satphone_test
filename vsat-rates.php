@@ -77,7 +77,7 @@
                 <!-- Post Content -->
                 <p class="lead">Тарифные планы VSAT</p>
                 <p>Все тарифные планы имеют безлимитный трафик, оплата зависит только от необходимой скорости прием/передачи данных.</p>
-                <p>До 31.12.2018 действует скидка 50% на все тарифы VSAT THOR7</p>
+                <p><b>До 31.12.2018 действует скидка 50% на все тарифы VSAT THOR7</b></p>
                 <p style="margin-bottom: 150px;"><a class="btn btn-primary btn-md" href="#" role="button" data-toggle="modal" data-target="#Iridium">Запросить тарифы</a></p>
 
               <form action="https://formspree.io/a.bub@me.com" method="POST">
