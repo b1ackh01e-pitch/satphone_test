@@ -66,7 +66,7 @@
 									<img src="../img/support-man.jpg" alt="" class="pull-left">
 									<div class="cs-info">
 										<p>Будем рады проконсультировать и помочь подобрать варианты оборудования под Ваши задачи.</p>
-										<p>+38 (044) 232 20 55 <br> +38 (093) 409-09-64 <br> +38 (050) 239-94-97 <br> <a href="mailto:info@satphone.com.ua">info@satphone.com.ua</a></p>
+										<p onclick="return gtag_report_conversion('http://satphone.com.ua/contact.php');">+38 (044) 232 20 55 <br> +38 (093) 409-09-64 <br> +38 (050) 239-94-97 <br> <a href="mailto:info@satphone.com.ua">info@satphone.com.ua</a></p>
 									</div>
 								</div>
 							</div>
@@ -118,6 +118,25 @@
 
 				  ga('create', 'UA-60741010-1', 'auto');
 				  ga('send', 'pageview');
+
+				  gtag('config', 'AW-870449636');
+				</script>
+
+				<!-- Event snippet for Клик на телефон моб conversion page
+				In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+				<script>
+				function gtag_report_conversion(url) {
+				  var callback = function () {
+				    if (typeof(url) != 'undefined') {
+				      window.location = url;
+				    }
+				  };
+				  gtag('event', 'conversion', {
+				      'send_to': 'AW-870449636/_OplCOWu94gBEOSDiJ8D',
+				      'event_callback': callback
+				  });
+				  return false;
+				}
 				</script>
 				
                 </div>

@@ -72,7 +72,7 @@
             	<br>
                 <br>
                 <h3>Контакты</h3>
-                <p>
+                <p onclick="return gtag_report_conversion('http://satphone.com.ua/contact.php');">
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: +38 (044) 232-20-55 <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: +38 (093) 409-09-64 <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: +38 (050) 239-94-97 <br>
