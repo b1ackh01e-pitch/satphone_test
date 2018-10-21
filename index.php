@@ -221,7 +221,20 @@
                         </figcaption>
                     </figure>
                 </li>
+
                 <li>
+                    <figure>
+                        <div><img src="img/BGAN Explorer 500/bgan510.jpg" alt="Explorer 510"></div>
+                        <figcaption>
+                            <h3>Explorer 510</h3>
+                            <span>Inmarsat</span>
+                            <p>Новый терминал Explorer 510 — голосовая связь и интернет до 464 Кб/сек в компактном размере.</p>
+                            <a href="BGAN-Explorer-510.php">Подробнее</a>
+                        </figcaption>
+                    </figure>
+                </li>
+
+              <!--  <li>
                     <figure>
                         <div><img src="img/Isathub/Isathub.png" alt="Isavi"></div>
                         <figcaption>
@@ -231,7 +244,7 @@
                             <a href="iSatHub.php">Подробнее</a>
                         </figcaption>
                     </figure>
-                </li>
+                </li> -->
             </ul>
         </div>
     </div>
@@ -240,6 +253,25 @@
         <!-- Features Section -->
     <div class="container">
         <div class="row">
+
+            <div class="col-lg-12">
+                <h2 class="page-header"><span style="margin-left:0px"><small>Интернет + голос:</small> BGAN Explorer 510</span></h2>
+            </div>
+            <div class="col-md-4" style="margin-left:25px">
+                <img class="img-responsive" src="img/BGAN Explorer 500/bgan510.jpg" alt="Iridium 9575">
+            </div>
+            <div class="col-md-6" style="margin-left:15px">
+                <p>Идеальное решение для доступа к сети интернет в отдалённых районах Земли</p>
+                <ul>
+                    <li>Защищенный, IP-66</li>
+                    <li>Компактные размеры</li>
+                    <li>Глобальное покрытие земного шара</li>
+                    <li>Голосовая связь + интернет до 464 кбит/сек</li>
+                    <li>Простое подключение и использование</li>
+                </ul>
+                <br>
+                <p style="text-align:center"><a href="BGAN-Explorer-510.php" class="btn btn-primary btn-md">Подробнее</a></p>
+            </div>
 	
 
             <div class="col-lg-12">

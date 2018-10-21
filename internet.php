@@ -96,7 +96,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-510-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
                         <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>

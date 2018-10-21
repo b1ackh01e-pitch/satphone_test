@@ -67,10 +67,10 @@
 				<select class="form-control operators-time" name="voucher" id="Inmarsat" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
 					<option value="50">50 unit (65$)</option>
-					<option value="100">100 unit (110$)</option>
-					<option value="250">250 unit (250$)</option>
-					<option value="500">500 unit (500$)</option>
-					<option value="1000">1000 unit (1000$)</option>
+					<option value="100">100 unit (120$)</option>
+					<option value="250">250 unit (280$)</option>
+					<option value="500">500 unit (550$)</option>
+					<option value="1000">1000 unit (1050$)</option>
 				</select>
 
 				<select class="form-control operators-time" name="voucher" id="Thuraya" style="width: 355px;display:none;">
