@@ -61,6 +61,8 @@
                         <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="1"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="2"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="3"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="4"></li>
                     </ol>
 
                     <!-- Wrapper for slides -->
@@ -72,7 +74,13 @@
                             <img class="img-responsive" src="img/earth/explorer-510-2.jpg" alt="BGAN 510">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/earth/explorer-510-3.jpg" alt="BGAN 510">
+                            <img class="img-responsive" src="img/earth/explorer-510-3.jpg" alt="BGAN Explorer 510">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/earth/explorer-510-4.jpg" alt="Cobham BGAN 510">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/earth/explorer-510-5.jpg" alt="Cobham Explorer 510">
                         </div>
                     </div>
                     
