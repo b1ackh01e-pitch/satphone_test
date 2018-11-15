@@ -215,6 +215,37 @@
                             </a>        
                           </div>
                         </div>
+                        <hr>
+                        <div class="media">
+                          <div class="pull-left">
+                            <a href="#" data-toggle="modal" data-target="#zakaz">
+                              <img class="media-object" src="img/parts/thuraya-ac-charger.jpg" alt="Thuraya AC DC charger">
+                            </a>
+                          </div>
+                          <div class="media-body">
+                          <a href="#" class="list-group-item" data-toggle="modal" data-target="#zakaz">
+                            <h4 class="media-heading">Thuraya AC зарядное</h4>
+                            <p>Зарядное устройство 220 AC DC для всех моделей Thuraya<br>
+                            С набором переходников под все типы розеток <br>
+                            <br><b>Стоимость: 100$</b></p>
+                            </a>        
+                          </div>
+                        </div>
+                        <hr>
+                        <div class="media">
+                          <div class="pull-left">
+                            <a href="#" data-toggle="modal" data-target="#zakaz">
+                              <img class="media-object" src="img/parts/thuraya-usb-cable.jpg" alt="Thuraya DATA cabel">
+                            </a>
+                          </div>
+                          <div class="media-body">
+                          <a href="#" class="list-group-item" data-toggle="modal" data-target="#zakaz">
+                            <h4 class="media-heading">Thuraya usb data cabel</h4>
+                            <p>Дата кабель для всех моделей телефонов Thuraya<br>
+                            <br><b>Стоимость: 50$</b></p>
+                            </a>        
+                          </div>
+                        </div>
 
                     </div>
                 </div>
