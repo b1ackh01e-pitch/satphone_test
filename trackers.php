@@ -45,21 +45,33 @@
                 <div class="col-lg-12">
                 <hr>
                         <div class="col-md-4 text-center">
-                            <a href="rockstar.php">
+                            <a href="garmin-inreach.php">
                             <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/rockstar-1.jpg" alt="Iridium RockSTAR">
+                                <img class="img-responsive" src="img/trackers/garmin-inreach-prew.jpg" alt="Garmin Inreach">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 3 дня</span><br>Iridium</small> <br>RockSTAR</h3>
+                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach</h3>
                                 </div>
                             </div>
                             </a>
                         </div>
+
                         <div class="col-md-4 text-center">
-                            <a href="delorme.php">
+                            <a href="garmin-inreach-mini.php">
                             <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/delmore-1.jpg" alt="DeLorme inReach">
+                                <img class="img-responsive" src="img/trackers/inreach-mini-prew.jpg" alt="Garmin inreach mini">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 3 дня</span><br>Iridium</small> <br>DeLorme inReach</h3>
+                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach mini</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-4 text-center">
+                            <a href="rockstar.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/trackers/rockstar-1.jpg" alt="Iridium RockSTAR">
+                                <div class="caption">
+                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>RockSTAR</h3>
                                 </div>
                             </div>
                             </a>
@@ -69,7 +81,17 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/shautnano-1.jpg" alt="Shaut Nano">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 3 дня</span><br>Iridium</small> <br>Shaut Nano TS</h3>
+                                    <h3><small><span class="label label-default">Снят с производства</span><br>Iridium</small> <br>Shaut Nano TS</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <a href="delorme.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/trackers/delmore-1.jpg" alt="DeLorme inReach">
+                                <div class="caption">
+                                    <h3><small><span class="label label-default">Снять с производства</span><br>Iridium</small> <br>DeLorme inReach</h3>
                                 </div>
                             </div>
                             </a>

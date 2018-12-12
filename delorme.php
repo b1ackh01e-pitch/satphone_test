@@ -97,7 +97,7 @@
                             <h3 class="panel-title"><b>Цена</b></h3>
                         </div>
                         <div class="panel-body">
-                            <span class="price"><sup>inReach <span class="label label-success">SE</span></sup><br>550<sup>$</sup> <hr> <sup>inReach <span class="label label-warning">Exlorer</span></sup> <br> 650<sup>$</sup></span>
+                            <span class="price"><sup>inReach <span class="label label-success">SE</span></sup><br>--<sup>--</sup> <hr> <sup>inReach <span class="label label-warning">Exlorer</span></sup> <br> --<sup>--</sup></span>
                             <span class="period"><strong></strong></span>
                         </div>
                         <ul class="list-group text-left">
@@ -105,7 +105,7 @@
                        		<li class="list-group-item">Зарядное устройство</li>
                             <li class="list-group-item">USB кабель 30 см</li>
                             <li class="list-group-item">Инструкция</li>
-                            <li class="list-group-item text-center"><button class="btn btn-primary" data-toggle="modal" data-target="#Iridium">Заказать</button>
+                            <li class="list-group-item text-center"><button class="btn btn-primary disabled" data-toggle="modal" data-target="#Iridium">Заказать</button>
                             </li>
                         </ul>
                     </div>
@@ -176,6 +176,7 @@
 
             <div class="col-md-4">
                 <h3>Описание модели</h3>
+                <p class="lead">Модель снята с производства. <a href="trackers.php">Актуальные спутниковые трэкеры</a></p>
                 <p>Спутниковый трекер-коммуникатор DeLorme inReach отличная альтернатива спутниковому телефону в путешествиях и поездках. Трекер, помимо основной своей задачи может отправлять и принимать SMS сообщения, работать с электронной почтой, и все это в одном маленьком устройстве, которое может работать по всей планете. Кнопка SOS делает незаменимым данное устройство в любых экстримальных и не очень поездках в дикие места. Класс защиты IP67 позволяет трекеру работать в любых, самых сложных условиях.</p>
                 <p>DeLorme inReach подключется через Bluetooth с любым смартфоном/планшетом на базе iOS или Android что позволяет загружать необходимые карты и удобно прокладывать маршруты, путевые точки и полноценно использовать трекер с телефона. Приложение так же позволяет проследить всю историю отправки точек трекинга, сообщения и естественной управление настроками самого трекера.</p>
                 <p>Отличие модели Explorer заключается в расширенной возможности навигации, возможность прокладывать маршрутов и путевых точек, сбор статистики для дальнейшего анализа, цифровой компас, альтиметр и акселерометр.</p>
