@@ -196,15 +196,15 @@
 
                     <tr>
                       <td nowrap>Стоимость звонков</td>
-                      <td class="grey">1.5$ / минута</td>
-                      <td class="grey">1$ / минута</td>
+                      <td class="grey">1.7$ / минута</td>
+                      <td class="grey">1.2$ / минута</td>
                       <td class="grey">1.3$ / минута</td>
                       <td class="grey">0.9$ / минута</td>
                     </tr>
                     
                     <tr>
                       <td nowrap>Стоимость звонков внутри сети</td>
-                      <td class="green">0.7$ / минута</td>
+                      <td class="green">0.8$ / минута</td>
                       <td class="green">0.6$ / минута</td>
                       <td class="green">1.3$ / минута</td>
                       <td class="green">0.9$ / минута</td>
@@ -212,24 +212,24 @@
                     
                     <tr>
                       <td nowrap>SMS</td>
-                      <td class="grey">0.5$</td>
-                      <td class="grey">0.5$</td>
+                      <td class="grey">0.8$</td>
+                      <td class="grey">0.6$</td>
                       <td class="grey">0.5$</td>
                       <td class="grey">0.5$</td>
                     </tr>
                     
                     <tr>
                       <td nowrap>Минимальный ваучер: номинал-цена-срок действия</td>
-                      <td class="green">75 минут - 30 дней - 180$</td>
+                      <td class="green">75 минут - 30 дней - 200$</td>
                       <td class="green">50 минут - 90 дней - 65$</td>
-                      <td class="green">20 минут — 2 года — 29$</td>
+                      <td class="green">50 минут — 2 года — 70$</td>
                       <td class="green">50 минут — 60 дней — 50$</td>
                     </tr>
                     
                     <tr>
                       <td nowrap>Оптимальный ваучер: номинал-цена-срок действия</td>
-                      <td class="grey">500 минут — 1 год — 745$</td>
-                      <td class="grey">250 минут — 180 дней — 250$</td>
+                      <td class="grey">500 минут — 1 год — 850$</td>
+                      <td class="grey">250 минут — 180 дней — 280$</td>
                       <td class="grey">160 минут — 2 года — 220$</td>
                       <td class="grey">250 минут — 180 дней — 220$</td>
                     </tr>

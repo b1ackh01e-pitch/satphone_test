@@ -126,11 +126,11 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="thuraya-xt-pro-dual.php">
+            <a href="x5-touch.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/xt-pro-dual/prew.png" alt="thuraya xt pro dual">
+                    <img class="img-responsive" src="img/x5/prew.png" alt="thuraya x5">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
+                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый смартфон</small> <br> Thuraya X5 Touch</h3>
                     </div>
                 </div>
                 </a>
@@ -151,6 +151,16 @@
                     <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="thuraya xt lite">
                     <div class="caption">
                         <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="thuraya-xt-pro-dual.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/xt-pro-dual/prew.png" alt="thuraya xt pro dual">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
                     </div>
                 </div>
                 </a>

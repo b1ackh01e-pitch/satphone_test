@@ -201,12 +201,12 @@
                 </li>
                 <li>
                     <figure>
-                        <div><img src="img/xt-pro-dual-index.jpg" alt="XT PRO DUAL"></div>
+                        <div><img src="img/x5-touch-index.png" alt="X-5 Touch"></div>
                         <figcaption>
-                            <h3>XT PRO DUAL</h3>
+                            <h3>X5 Touch</h3>
                             <span>Thuraya</span>
-                            <p>Первый спутниковый телефон с двумя сим-картами и поддержкой двух форматов связи: GSM и SAT.</p>
-                            <a href="thuraya-xt-pro-dual.php">Подробнее</a>
+                            <p>Спутниковый смартфон на Android с поддержкой двух сим-карт: GSM и SAT.</p>
+                            <a href="x5-touch.php">Подробнее</a>
                         </figcaption>
                     </figure>
                 </li>
