@@ -57,12 +57,78 @@
         <div class="row">
             <p class="lead">Работаем по индивидуальным заказам морских спутниковых терминалов и оборудования всех производителей и моделей. Возможность доставки прямо на судно по всему миру.</p>
             <div class="col-md-4 text-center">
+            <a href="sailor-4300.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/water/sailor_4300/prew.png" alt="">
+                    <div class="caption">
+                        <h3><small>Морской терминал Iridium Certus</small><br>Cobham Sailor 4300</h3>
+                        <span><small>Скорость до 700 кбит/сек + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="Iridium-Pilot.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Pilot/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small> <br> Iridium Pilot </h3>
+                        <h3><small>Спутниковый терминал Iridium</small> <br> Iridium Pilot </h3>
                         <span><small>Скорость до 134 кбит/сек + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="sailor-150.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/water/sailor250-prev.png" alt="">
+                    <div class="caption">
+                        <h3><small>Морской терминал Inmarsat FBB</small><br> Cobham Sailor 150</h3>
+                        <span><small>Скорость до 150 кбит/сек + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="sailor-250.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/water/sailor150-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Морской терминал Inmarsat FBB</small><br> Cobham Sailor 250</h3>
+                        <span><small>Скорость до 284 кбит/сек + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="sailor-500.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/water/sailor500-prev.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Морской терминал Inmarsat FBB</small><br> Cobham Sailor 500</h3>
+                        <span><small>Скорость до 432 кбит/сек + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+                <a href="vsat-sailor-600.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/vsat/vsat600prew.jpg" alt="VSAT SAILOR 600">
+                    <div class="caption">
+                        <h3><small>VSAT THOR 7</small> <br>Sailor 600 Ka</h3>
+                        <span><small>Скорость до 20 мбит/сек, безлимитные тарифы</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+                <a href="vsat-sailor-900.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/vsat/vsat900prew.jpg" alt="VSAT THOR 7 SAILOR 900">
+                    <div class="caption">
+                        <h3><small>VSAT THOR 7</small> <br>Sailor 900 Ka</h3>
+                        <span><small>Скорость до 24 мбит/сек, безлимитные тарифы</small></span>
                     </div>
                 </div>
                 </a>
@@ -89,61 +155,7 @@
                 </div>
                 </a>
             </div>
-            <div class="col-md-4 text-center">
-            <a href="sailor-150.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/water/sailor250-prev.png" alt="">
-                    <div class="caption">
-                        <h3><small>Морской терминал</small><br> Cobham Sailor 150</h3>
-                        <span><small>Скорость до 150 кбит/сек + голосовая связь</small></span>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="sailor-250.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/water/sailor150-prev.jpg" alt="">
-                    <div class="caption">
-                        <h3><small>Морской терминал</small><br> Cobham Sailor 250</h3>
-                        <span><small>Скорость до 284 кбит/сек + голосовая связь</small></span>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-            <a href="sailor-500.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/water/sailor500-prev.jpg" alt="">
-                    <div class="caption">
-                        <h3><small>Морской терминал</small><br> Cobham Sailor 500</h3>
-                        <span><small>Скорость до 432 кбит/сек + голосовая связь</small></span>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
-                            <a href="vsat-sailor-600.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/vsat/vsat600prew.jpg" alt="VSAT SAILOR 600">
-                                <div class="caption">
-                                    <h3><small>VSAT THOR 7</small> <br>Sailor 600 Ka</h3>
-                                    <span><small>Скорость до 20 мбит/сек, безлимитные тарифы</small></span>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
-                        <div class="col-md-4 text-center">
-                            <a href="vsat-sailor-900.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/vsat/vsat900prew.jpg" alt="VSAT THOR 7 SAILOR 900">
-                                <div class="caption">
-                                    <h3><small>VSAT THOR 7</small> <br>Sailor 900 Ka</h3>
-                                    <span><small>Скорость до 24 мбит/сек, безлимитные тарифы</small></span>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
+
            </div> 
 
     </div>
