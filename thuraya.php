@@ -92,13 +92,13 @@
                     <div class="tab-pane fade" id="service-sim">
                     <br>
                     <div class="col-lg-12" align="center">
-                    <p> <b>Стоимость Sim-карты — 90$, на счету 20 юнитов = 20 минут, срок действия 2 года.</b> </p>
+                    <p> <b>Стоимость Sim-карты — 90$, на счету 10 юнитов, срок действия 1 год.</b> </p>
 						<button type="button" class="btn btn-primary navbar-btn" data-toggle="modal" data-target="#ThurayaSim">Купить sim-карту Thuraya</button>
 					</div>
                     </div>
                     <div class="tab-pane fade" id="service-two">
                         <h4>Тарифы по предоплате</h4>
-                        <p> Стоимость Sim-карты — 90$, срок действия 2 года, на счету 20 юнитов = 20 минут. <br />
+                        <p> Стоимость Sim-карты — 90$, срок действия 1 год, на счету 10 юнитов. <br />
 						Продление срока ваучера на 1 год — 39 юнитов, списываются автоматически при наличии на счету.<br>
 						Цены на ваучеры для пополнения карты приведены ниже: <br>	
 						<br>					
@@ -113,34 +113,24 @@
 						<tr>
 							<td>50</td>         
 							<td>70 $</td>
-							<td>—</td>
+							<td>1 год</td>
 						</tr>
 						<tr>
 							<td>160</td>         
 							<td>220 $</td>
-							<td>—</td>
+							<td>1 год</td>
 						</tr>    
 						<tr>
 							<td>500</td> 
 							<td>640 $</td>
-							<td>—</td>
-						</tr>
-						<tr>
-							<td>1000</td> 
-							<td>1235 $</td>
-							<td>—</td>
-						</tr>
-						<tr>
-							<td>2500</td> 
-							<td>3010 $</td>
-							<td>—</td>
+							<td>1 год</td>
 						</tr>
 	
 					</table>
 					
 					<hr>
 						
-						<p class="lead" align='center'>Таблица стоимости разговора в юнитах <br> 1 юнит = 1 минута</p>
+						<p class="lead" align='center'>Таблица стоимости разговора в юнитах</p>
 						<table class="bordered" align='center' width='80%'>
                         <thead>
 						<tr>
