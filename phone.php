@@ -27,6 +27,14 @@
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
 
+    <style type="text/css">
+        @media(max-width:767px) {
+    .sat-info {
+      display: none;
+    }
+}
+    </style>
+
 </head>
 
 <body>
@@ -51,7 +59,7 @@
         <!-- /.row -->
 
         <!-- Intro Content -->
-        <div class="row">
+        <div class="row sat-info">
             <div class="col-md-6">
             <br>
             <br>
@@ -71,9 +79,6 @@
 
         <!-- Team Members -->
         <div class="row">
-            <div class="col-lg-12">
-                <h2 class="page-header">Спутниковые телефоны</h2>
-            </div>
             <div class="col-md-4 text-center">
             <a href="IsatPhone2.php">
                 <div class="thumbnail">
