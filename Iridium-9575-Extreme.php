@@ -296,6 +296,19 @@
             	$("input[name=tovar_url]").val(document.URL);
             });
             </script>
+
+<div>
+    <div itemtype="http://schema.org/Product" itemscope>
+      <meta itemprop="name" content="Iridium 9575 Extreme" />
+      <meta itemprop="brand" content="Iridium" />
+      <meta itemprop="productID" content="isbn:IR-00-CPKT1101" />
+      <link itemprop="image" href="http://satphone.com.ua/9575%20Extreme/1.jpg" />
+      <link itemprop="image" href="http://satphone.com.ua/9575%20Extreme/2.jpg" />
+      <link itemprop="image" href="http://satphone.com.ua/9575%20Extreme/3.jpg" />
+      <meta itemprop="description" content="Спутниковый телефон Iridium 9575 Extreme – новая модель от оператора спутниковой связи Иридиум. Это самая прочная и устойчивая к любым условиям модель спутникового телефона, присвоен рейтинг защиты IP-65" />
+      <link itemprop="url" href="http://satphone.com.ua/Iridium-9575-Extreme.php" />
+    </div>
+</div>
             
 </body>
 

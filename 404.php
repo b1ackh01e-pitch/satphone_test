@@ -45,11 +45,11 @@
 
         <!-- Content Row -->
         <div class="row text-center">
-            <img src="img/404.png">
+            <img src="img/404.png" class="img-responsive" style="margin:0 auto;">
             <br>
             <br>
             <h3>Что-то явно пошло не так. Страница не найдена :(</h3>
-           <input class="btn btn-primary btn-md" type="button" value="Вернуться назад" onclick="history.back()">
+           <a href="/"><input class="btn btn-primary btn-md" type="button" value="На главную"></a>
         </div>
         <!-- /.row -->
  </div>

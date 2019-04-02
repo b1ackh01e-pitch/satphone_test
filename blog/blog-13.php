@@ -32,81 +32,92 @@
     <![endif]-->
 
     <style>
-        .features-table
-      {
-        width: 100%;
-        margin: 0 auto;
-        border-collapse: separate;
-        border-spacing: 0;
-        border: 0;
-        text-shadow: 0 1px 0 #fff;
-        color: #2a2a2a;
-        background: #fafafa;
-        background-image: -moz-linear-gradient(top, #fff, #eaeaea, #fff); /* Firefox 3.6 */
-        background-image: -webkit-gradient(linear,center bottom,center top,from(#fff),color-stop(0.5, #eaeaea),to(#fff));
-        margin-top:20px;
-        margin-bottom:20px;
+    table { 
+      width: 100%; 
+      border-collapse: collapse; 
+    }
+    /* Zebra striping */
+    tr:nth-of-type(odd) { 
+      background: #eee; 
+    }
+    th { 
+      background: #333; 
+      color: white; 
+      font-weight: bold; 
+    }
+    td, th { 
+      padding: 6px; 
+      border: 1px solid #ccc; 
+      text-align: center; 
+    }
+
+    thead tr { 
+      background: #fff !important;
+    }
+    @media 
+    only screen and (max-width: 760px),
+    (min-device-width: 768px) and (max-device-width: 1024px)  {
+    
+      /* Force table to not be like tables anymore */
+      table, thead, tbody, th, td, tr { 
+        display: block; 
       }
- 
-      .features-table td
-      {
-        height: 50px;
-        padding: 0 20px;
-        border-bottom: 1px solid #cdcdcd;
-        box-shadow: 0 1px 0 white;
-        -moz-box-shadow: 0 1px 0 white;
-        -webkit-box-shadow: 0 1px 0 white;
-        text-align: center;
-        vertical-align: middle;
-        display: table-cell;
-      }
- 
-      .features-table tbody td
-      {
-        text-align: center;
-        width: 150px;
-      }
- 
- 
-      .features-table td.grey
-      {
-        background: #efefef;
-        background: rgba(144,144,144,0.15);
-        border-right: 1px solid white;
-      }
- 
-      .features-table td.green
-      {
-        background: #dfdfdf;
-        background: rgba(223,223,223,0.3);
-      }
- 
-      .features-table td:nowrap
-      {
-        white-space: nowrap;
-      }
- 
-      .features-table thead td
-      {
-        font-size: 120%; 
-        font-weight: bold;
-        -moz-border-radius-topright: 10px;
-        -moz-border-radius-topleft: 10px;
-        border-top-right-radius: 10px;
-        border-top-left-radius: 10px;
-        border-top: 1px solid #eaeaea;
-      }
- 
-      .features-table tfoot td
-      {
-        font-size: 120%; 
-        font-weight: bold;
-        -moz-border-radius-bottomright: 10px;
-        -moz-border-radius-bottomleft: 10px;
-        border-bottom-right-radius: 10px;
-        border-bottom-left-radius: 10px;
-        border-bottom: 1px solid #dadada;
-      }
+    
+    /* Hide table headers (but not display: none;, for accessibility) */
+    thead tr { 
+      position: absolute;
+      top: -9999px;
+      left: -9999px;
+    }
+    
+    tr { border: 1px solid #eee; }
+    
+    td { 
+      /* Behave  like a "row" */
+      border: none;
+      border-bottom: 1px solid #eee; 
+      position: relative;
+      padding-left: 50%; 
+    }
+    
+    td:before { 
+      /* Now like a table header */
+      position: absolute;
+      /* Top/left values mimic padding */
+      top: 6px;
+      left: 6px;
+      width: 45%; 
+      padding-right: 10px; 
+      white-space: nowrap;
+      font-weight: bold;
+    }
+    
+    /*
+    Label the data
+    */
+    td:nth-of-type(2):before { content: "Iridium"; }
+    td:nth-of-type(3):before { content: "Inmarsat"; }
+    td:nth-of-type(4):before { content: "Thuraya"; }
+    td:nth-of-type(5):before { content: "Globalstar"; }
+  }
+  
+  /* Smartphones (portrait and landscape) ----------- */
+  @media only screen
+  and (min-device-width : 320px)
+  and (max-device-width : 480px) {
+    body { 
+      padding: 0; 
+      margin: 0; 
+      width: 320px; }
+    }
+  
+  /* iPads (portrait and landscape) ----------- */
+  @media only screen and (min-device-width: 768px) and (max-device-width: 1024px) {
+    body { 
+      width: 495px; 
+    }
+  }
+  
         </style>
 
 </head>
@@ -148,98 +159,96 @@
                 <li><a href="../globalstar.php"><b>Globalstar</b></a> — стационарное использование в автомобилях, домах, самолетах и суднах.</li>
                 <br>
                 <p class="lead text-center">Спутниковая связь. Тарифы. Сравнение.</p>
-                <table class="features-table">
+                <table>
                   <thead>
                     <tr>
                       <td></td>
-                      <td class="grey">Iridium</td>
-                      <td class="grey" nowrap>Inmarsat</td>
-                      <td class="grey">Thuraya</td>
-                      <td class="grey">Globalstar</td>
+                      <td><b>Iridium</b></td>
+                      <td><b>Inmarsat</b></td>
+                      <td><b>Thuraya</b></td>
+                      <td><b>Globalstar</b></td>
                     </tr>
                   </thead>
 
-                  <tfoot>
-                    <tr>
-                      <td>Входящие</td>
-                      <td class="grey">Бесплатно</td>
-                      <td class="grey">Бесплатно</td>
-                      <td class="grey">Бесплатно</td>
-                      <td class="grey">Бесплатно</td>
-                    </tr>
-                  </tfoot>
-
                   <tbody>
                     <tr>
-                      <td nowrap>Спутниковая система</td>
-                      <td class="green">Глобальное покрытие. <br> 66 <b>низкоорбитальных</b> спутников. <br> 100% покрытие земли.</td>
-                      <td class="green">Глобальное покрытие. <br> 4 <b>геостационарных</b> спутников. <br> Не покрыты шапки полюсов. </td>
-                      <td class="green">Региональное покрытие. <br> 3 <b>геостационарных</b> спутника. <br> Не покрыты окены и Северная, Южная Америки.</td>
-                      <td class="green">Региональное покрытие. <br> 48 <b>низкоорбитальных</b> спутников. <br> Роуминг в разных зонах. Не покрыта Африка, океаны и полюса.</td>
+                      <td><b>Спутниковая система</b></td>
+                      <td>Глобальное покрытие. <br> 66 <b>низкоорбитальных</b> спутников. <br> 100% покрытие земли.</td>
+                      <td>Глобальное покрытие. <br> 4 <b>геостационарных</b> спутников. <br> Не покрыты шапки полюсов. </td>
+                      <td>Региональное покрытие. <br> 3 <b>геостационарных</b> спутника. <br> Не покрыты окены и Северная, Южная Америки.</td>
+                      <td>Региональное покрытие. <br> 48 <b>низкоорбитальных</b> спутников. <br> Роуминг в разных зонах. Не покрыта Африка, океаны и полюса.</td>
                     </tr>
 
                     <tr>
-                      <td nowrap>Оптимальные области применения</td>
-                      <td class="grey">Военный и государственный сектор; <br> Безопасный канал связи; <br> Горная местность; </td>
-                      <td class="grey">Морской сектор; <br> Условия поля или пустыни; <br> Необходимость полноценного доступа в интернет; </td>
-                      <td class="grey">Путешествия; <br> Резервный канал связи; </td>
-                      <td class="grey">Стационарное использование; </td>
+                      <td><b>Оптимальные области применения</b></td>
+                      <td>Военный и государственный сектор; <br> Безопасный канал связи; <br> Горная местность; </td>
+                      <td>Морской сектор; <br> Условия поля или пустыни; <br> Необходимость полноценного доступа в интернет; </td>
+                      <td>Путешествия; <br> Резервный канал связи; </td>
+                      <td>Стационарное использование; </td>
                     </tr>
 
                     <tr>
-                      <td nowrap>Стоимость сим-карты</td>
-                      <td class="green">Бесплатно</td>
-                      <td class="green">Бесплатно</td>
-                      <td class="green">90$, 20 минут на счету</td>
-                      <td class="green">50 евро</td>
+                      <td><b>Стоимость сим-карты</b></td>
+                      <td>Бесплатно</td>
+                      <td>Бесплатно</td>
+                      <td>90$, 20 минут на счету</td>
+                      <td>50 евро</td>
                     </tr>
 
                     <tr>
-                      <td nowrap>Стоимость звонков</td>
-                      <td class="grey">1.7$ / минута</td>
-                      <td class="grey">1.2$ / минута</td>
-                      <td class="grey">1.3$ / минута</td>
-                      <td class="grey">0.9$ / минута</td>
+                      <td><b>Стоимость звонков</b></td>
+                      <td>1.7$ / минута</td>
+                      <td>1.2$ / минута</td>
+                      <td>1.3$ / минута</td>
+                      <td>0.9$ / минута</td>
                     </tr>
                     
                     <tr>
-                      <td nowrap>Стоимость звонков внутри сети</td>
-                      <td class="green">0.8$ / минута</td>
-                      <td class="green">0.6$ / минута</td>
-                      <td class="green">1.3$ / минута</td>
-                      <td class="green">0.9$ / минута</td>
+                      <td><b>Стоимость звонков внутри сети</b></td>
+                      <td>0.8$ / минута</td>
+                      <td>0.6$ / минута</td>
+                      <td>1.3$ / минута</td>
+                      <td>0.9$ / минута</td>
                     </tr>
                     
                     <tr>
-                      <td nowrap>SMS</td>
-                      <td class="grey">0.8$</td>
-                      <td class="grey">0.6$</td>
-                      <td class="grey">0.5$</td>
-                      <td class="grey">0.5$</td>
+                      <td><b>SMS</b></td>
+                      <td>0.8$</td>
+                      <td>0.6$</td>
+                      <td>0.5$</td>
+                      <td>0.5$</td>
                     </tr>
                     
                     <tr>
-                      <td nowrap>Минимальный ваучер: номинал-цена-срок действия</td>
-                      <td class="green">75 минут - 30 дней - 200$</td>
-                      <td class="green">50 минут - 90 дней - 65$</td>
-                      <td class="green">50 минут — 2 года — 70$</td>
-                      <td class="green">50 минут — 60 дней — 50$</td>
+                      <td><b>Минимальный ваучер: номинал-цена-срок действия</b></td>
+                      <td>75 минут - 30 дней - 200$</td>
+                      <td>50 минут - 90 дней - 65$</td>
+                      <td>50 минут — 2 года — 70$</td>
+                      <td>50 минут — 60 дней — 50$</td>
                     </tr>
                     
                     <tr>
-                      <td nowrap>Оптимальный ваучер: номинал-цена-срок действия</td>
-                      <td class="grey">500 минут — 1 год — 850$</td>
-                      <td class="grey">250 минут — 180 дней — 280$</td>
-                      <td class="grey">160 минут — 2 года — 220$</td>
-                      <td class="grey">250 минут — 180 дней — 220$</td>
+                      <td><b>Оптимальный ваучер: номинал-цена-срок действия</b></td>
+                      <td>500 минут — 1 год — 850$</td>
+                      <td>250 минут — 180 дней — 280$</td>
+                      <td>160 минут — 2 года — 220$</td>
+                      <td>250 минут — 180 дней — 220$</td>
+                    </tr>
+
+                    <tr>
+                      <td><b>Входящие</b></td>
+                      <td>Бесплатно</td>
+                      <td>Бесплатно</td>
+                      <td>Бесплатно</td>
+                      <td>Бесплатно</td>
                     </tr>
                     
                     <tr>
-                      <td nowrap>Возможность контрактного обслуживания</td>
-                      <td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-                      <td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-                      <td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-                      <td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+                      <td><b>Возможность контрактного обслуживания</b></td>
+                      <td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+                      <td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+                      <td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+                      <td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
                     </tr>
                   </tbody>
                 </table>

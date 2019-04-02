@@ -266,6 +266,18 @@
             	$("input[name=tovar_url]").val(document.URL);
             });
             </script>
+<div>
+    <div itemtype="http://schema.org/Product" itemscope>
+      <meta itemprop="name" content="Iridium 9555" />
+      <meta itemprop="brand" content="Iridium" />
+      <meta itemprop="productID" content="isbn:IR-00-BPKT0801" />
+      <link itemprop="image" href="http://satphone.com.ua/img/Iridium%209555/1.png" />
+      <link itemprop="image" href="http://satphone.com.ua/img/Iridium%209555/2.png" />
+      <link itemprop="image" href="http://satphone.com.ua/img/Iridium%209555/3.jpg" />
+      <meta itemprop="description" content="Спутниковый телефон Iridium 9555 - улучшенная и доработанная версия предыдущей модели спутникового телефона Iridium Motorola 9505A. Новая модель отличается меньшим весом, размером и высокой степенью защищенности." />
+      <link itemprop="url" href="http://satphone.com.ua/Iridium-9555.php" />
+    </div>
+</div>
 
 </body>
 

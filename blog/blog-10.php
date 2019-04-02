@@ -37,218 +37,219 @@
   <?php include ("../include/header-blog.htm"); ?> 
 
         <!-- Content Row -->
-        <style>
-        .features-table
-			{
-			  width: 100%;
-			  max-width: 100%;
-			  margin: 0 auto;
-			  border-collapse: separate;
-			  border-spacing: 0;
-			  border: 0;
-			  text-shadow: 0 1px 0 #fff;
-			  color: #2a2a2a;
-			  background: #fafafa;
-			  background-image: -moz-linear-gradient(top, #fff, #eaeaea, #fff); /* Firefox 3.6 */
-			  background-image: -webkit-gradient(linear,center bottom,center top,from(#fff),color-stop(0.5, #eaeaea),to(#fff));
-			  margin-top:20px;
-			  margin-bottom:20px;
-			}
- 
-			.features-table td
-			{
-			  height: 50px;
-			  padding: 0 20px;
-			  border-bottom: 1px solid #cdcdcd;
-			  box-shadow: 0 1px 0 white;
-			  -moz-box-shadow: 0 1px 0 white;
-			  -webkit-box-shadow: 0 1px 0 white;
-			  text-align: center;
-			  vertical-align: middle;
-			  display: table-cell;
-			  max-width: 100%;
-			}
- 
-			.features-table tbody td
-			{
-			  text-align: center;
-			  width: 150px;
-			  max-width: 100%;
-			}
- 
- 
-			.features-table td.grey
-			{
-			  background: #efefef;
-			  background: rgba(144,144,144,0.15);
-			  border-right: 1px solid white;
-			  max-width: 100%;
-			}
- 
-			.features-table td.green
-			{
-			  background: #dfdfdf;
-			  background: rgba(223,223,223,0.3);
-			  max-width: 100%;
-			}
- 
-			.features-table td:nowrap
-			{
-			  white-space: nowrap;
-			}
- 
-			.features-table thead td
-			{
-			  font-size: 120%; 
-			  font-weight: bold;
-			  -moz-border-radius-topright: 10px;
-			  -moz-border-radius-topleft: 10px;
-			  border-top-right-radius: 10px;
-			  border-top-left-radius: 10px;
-			  border-top: 1px solid #eaeaea;
-			  max-width: 100%;
-			}
- 
-			.features-table tfoot td
-			{
-			  font-size: 120%; 
-			  font-weight: bold;
-			  -moz-border-radius-bottomright: 10px;
-			  -moz-border-radius-bottomleft: 10px;
-			  border-bottom-right-radius: 10px;
-			  border-bottom-left-radius: 10px;
-			  border-bottom: 1px solid #dadada;
-			  max-width: 100%;
-			}
+            <style>
+    table { 
+      width: 100%; 
+      border-collapse: collapse; 
+    }
+    /* Zebra striping */
+    tr:nth-of-type(odd) { 
+      background: #eee; 
+    }
+    th { 
+      background: #333; 
+      color: white; 
+      font-weight: bold; 
+    }
+    td, th { 
+      padding: 6px; 
+      border: 1px solid #ccc; 
+      text-align: center; 
+    }
+
+    thead tr { 
+      background: #fff !important;
+    }
+    @media 
+    only screen and (max-width: 760px),
+    (min-device-width: 768px) and (max-device-width: 1024px)  {
+    
+      /* Force table to not be like tables anymore */
+      table, thead, tbody, th, td, tr { 
+        display: block; 
+      }
+    
+    /* Hide table headers (but not display: none;, for accessibility) */
+    thead tr { 
+      position: absolute;
+      top: -9999px;
+      left: -9999px;
+    }
+    
+    tr { border: 1px solid #eee; }
+    
+    td { 
+      /* Behave  like a "row" */
+      border: none;
+      border-bottom: 1px solid #eee; 
+      position: relative;
+      padding-left: 50%; 
+    }
+    
+    td:before { 
+      /* Now like a table header */
+      position: absolute;
+      /* Top/left values mimic padding */
+      top: 6px;
+      left: 6px;
+      width: 45%; 
+      padding-right: 10px; 
+      white-space: nowrap;
+      font-weight: bold;
+    }
+    
+    /*
+    Label the data
+    */
+    td:nth-of-type(2):before { content: "Isatphone 2"; }
+    td:nth-of-type(3):before { content: "Iridium Extreme"; }
+    td:nth-of-type(4):before { content: "Iridium 9555"; }
+    td:nth-of-type(5):before { content: "Thuraya XT"; }
+  }
+  
+  /* Smartphones (portrait and landscape) ----------- */
+  @media only screen
+  and (min-device-width : 320px)
+  and (max-device-width : 480px) {
+    body { 
+      padding: 0; 
+      margin: 0; 
+      width: 320px; }
+    }
+  
+  /* iPads (portrait and landscape) ----------- */
+  @media only screen and (min-device-width: 768px) and (max-device-width: 1024px) {
+    body { 
+      width: 495px; 
+    }
+  }
+  
         </style>
         
        <div class="row">
             <div class="col-lg-12">
 				<p class="lead">Сравнение спутниковых телефонов IsatPhone 2, Iridium 9555, Iridium 9575, Thuraya XT</p>
-				<table class="features-table">
+				<table>
 					<thead>
 						<tr>
 							<td></td>
-							<td class="grey">IsatPhone 2</td>
-							<td class="grey" nowrap>Iridium Extreme</td>
-							<td class="grey">Iridium 9555</td>
-							<td class="grey">Thuraya XT</td>
+							<td><b>IsatPhone 2</b></td>
+							<td><b>Iridium Extreme</b></td>
+							<td><b>Iridium 9555</b></td>
+							<td><b>Thuraya XT</b></td>
 						</tr>
 					</thead>
 
-					<tfoot>
-						<tr>
-							<td nowrap>Цена*</td>
-							<td class="grey">1100 $</td>
-							<td class="grey">1350 $</td>
-							<td class="grey">1250 $</td>
-							<td class="grey">1050 $</td>
-						</tr>
-					</tfoot>
-
 					<tbody>
 						<tr>
-							<td nowrap>Размер</td>
-							<td class="green">169 x 75 x 29mm</td>
-							<td class="green">140 x 60 x 27mm</td>
-							<td class="green">143 x 55 x 30mm</td>
-							<td class="green">128 x 53 x 26.5mm</td>
+							<td><b>Размер</b></td>
+							<td>169 x 75 x 29mm</td>
+							<td>140 x 60 x 27mm</td>
+							<td>143 x 55 x 30mm</td>
+							<td>128 x 53 x 26.5mm</td>
 						</tr>
 
 						<tr>
-							<td nowrap>Вес</td>
-							<td class="grey">316 гр</td>
-							<td class="grey">247 гр</td>
-							<td class="grey">266 гр</td>
-							<td class="grey">193 гр</td>
+							<td><b>Вес</b></td>
+							<td>316 гр</td>
+							<td>247 гр</td>
+							<td>266 гр</td>
+							<td>193 гр</td>
 						</tr>
 
 						<tr>
-							<td nowrap>Работа от аккумулятора</td>
-							<td class="green">8 ч. врежиме разговора / 160 ч. в режиме ожидания</td>
-							<td class="green">4 ч. врежиме разговора / 30 ч. в режиме ожидания</td>
-							<td class="green">3 ч. врежиме разговора / 30 ч. в режиме ожидания</td>
-							<td class="green">6 ч. врежиме разговора / 60 ч. в режиме ожидания</td>
+							<td><b>Работа от аккумулятора</b></td>
+							<td>8 ч. врежиме разговора / 160 ч. в режиме ожидания</td>
+							<td>4 ч. врежиме разговора / 30 ч. в режиме ожидания</td>
+							<td>3 ч. врежиме разговора / 30 ч. в режиме ожидания</td>
+							<td>6 ч. врежиме разговора / 60 ч. в режиме ожидания</td>
 						</tr>
 						
 						<tr>
-							<td nowrap>Тип антенны</td>
-							<td class="grey">Раскладная</td>
-							<td class="grey">Выдвижная</td>
-							<td class="grey">Выдвижная</td>
-							<td class="grey">Выдвижная</td>
+							<td><b>Тип антенны</b></td>
+							<td>Раскладная</td>
+							<td>Выдвижная</td>
+							<td>Выдвижная</td>
+							<td>Выдвижная</td>
 						</tr>
 						
 						<tr>
-							<td nowrap>IK-код</td>
-							<td class="green">IK04</td>
-							<td class="green">MIL-STD 810F</td>
-							<td class="green">N/A</td>
-							<td class="green">IK03</td>
+							<td><b>IK-код</b></td>
+							<td>IK04</td>
+							<td>MIL-STD 810F</td>
+							<td>N/A</td>
+							<td>IK03</td>
 						</tr>
 						
 						<tr>
-							<td nowrap>Степень защиты</td>
-							<td class="grey">IP65</td>
-							<td class="grey">IP65</td>
-							<td class="grey">N/A</td>
-							<td class="grey">IP54</td>
+							<td><b>Степень защиты</b></td>
+							<td>IP65</td>
+							<td>IP65</td>
+							<td>N/A</td>
+							<td>IP54</td>
 						</tr>
 						
 						<tr>
-							<td nowrap>Система сети</td>
-							<td class="green">3 геостационарных спутника</td>
-							<td class="green">66 низкоорбитальных спутника</td>
-							<td class="green">66 низкоорбитальных спутника</td>
-							<td class="green">2 геостационарных спутника</td>
+							<td><b>Система сети</b></td>
+							<td>3 геостационарных спутника</td>
+							<td>66 низкоорбитальных спутника</td>
+							<td>66 низкоорбитальных спутника</td>
+							<td>2 геостационарных спутника</td>
 						</tr>
 						
 						<tr>
-							<td nowrap>Покрытие</td>
-							<td class="grey">Глобальное</td>
-							<td class="grey">Глобальное</td>
-							<td class="grey">Глобальное</td>
-							<td class="grey">Региональное</td>
+							<td><b>Покрытие</b></td>
+							<td>Глобальное</td>
+							<td>Глобальное</td>
+							<td>Глобальное</td>
+							<td>Региональное</td>
 						</tr>
 						
 						<tr>
-							<td nowrap>Сигнал вызова, если антенна сложена</td>
-							<td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-							<td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-							<td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-							<td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><b>Сигнал вызова, если антенна сложена</b></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
 						</tr>
 						
 						<tr>
-							<td nowrap>SMS</td>
-							<td class="grey"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-							<td class="grey"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-							<td class="grey"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-							<td class="grey"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><b>SMS</b></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
 						</tr>
 						
 						<tr>
-							<td nowrap>Службы определения местоположения</td>
-							<td class="green">Программируемая кнопка SOS<br>Передача координат с SMS<br>Кнопка трэкинга</td>
-							<td class="green">Программируемая кнопка SOS<br>Передача координат с SMS<br>Онлайн трэкинг через SBD</td>
-							<td class="green">N/A</td>
-							<td class="green">Thuraya SOS <br> Вспомогательная функция GPS</td>
+							<td><b>Службы определения местоположения</b></td>
+							<td>Программируемая кнопка SOS<br>Передача координат с SMS<br>Кнопка трэкинга</td>
+							<td>Программируемая кнопка SOS<br>Передача координат с SMS<br>Онлайн трэкинг через SBD</td>
+							<td>N/A</td>
+							<td>Thuraya SOS <br> Вспомогательная функция GPS</td>
 						</tr>
 						
 						<tr>
-							<td nowrap>Кнопка SOS</td>
-							<td class="grey"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-							<td class="grey"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-							<td class="grey"><img alt="check" src="../img/blog/no.png" height="16" width="16"></td>
-							<td class="grey"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><b>Кнопка SOS</b></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/no.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
 						</tr>
 						
 						<tr>
-							<td nowrap>Bluetooth</td>
-							<td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
-							<td class="green"><img alt="check" src="../img/blog/no.png" height="16" width="16"></td>
-							<td class="green"><img alt="check" src="../img/blog/no.png" height="16" width="16"></td>
-							<td class="green"><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><b>Bluetooth</b></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/no.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/no.png" height="16" width="16"></td>
+							<td><img alt="check" src="../img/blog/yes.png" height="16" width="16"></td>
+						</tr>
+						<tr>
+							<td><b>Цена*</b></td>
+							<td>1100 $</td>
+							<td>1350 $</td>
+							<td>1250 $</td>
+							<td>1050 $</td>
 						</tr>
 					</tbody>
 				</table>

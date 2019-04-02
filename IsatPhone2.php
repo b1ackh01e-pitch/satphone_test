@@ -271,7 +271,18 @@
             	$("input[name=tovar_url]").val(document.URL);
             });
             </script>
-
+<div>
+    <div itemtype="http://schema.org/Product" itemscope>
+      <meta itemprop="name" content="Inmarsat IsatPhone 2" />
+      <meta itemprop="brand" content="Inmarsat" />
+      <meta itemprop="productID" content="IR-00-BPKT0801" />
+      <link itemprop="image" href="http://satphone.com.ua/img/IsatPhone2/1.jpg" />
+      <link itemprop="image" href="http://satphone.com.ua/img/IsatPhone2/2.jpg" />
+      <link itemprop="image" href="http://satphone.com.ua/img/IsatPhone2/3.jpg" />
+      <meta itemprop="description" content="Inmarsat всегда держит марку качества и надежности, постоянно улучшая и совершенствуя свои продукты, и услуги. Спутниковый телефон Inmarsat iSatPhone 2 стал еще одним подтверждением этого. Новинка от Инмарсат это продолжение хорошо себя зарекомендовавшего IsatPhone PRO." />
+      <link itemprop="url" href="http://satphone.com.ua/IsatPhone2.php" />
+    </div>
+</div>
 </body>
 
 </html>

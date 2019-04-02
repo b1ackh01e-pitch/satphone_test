@@ -247,6 +247,17 @@
             	$("input[name=tovar_url]").val(document.URL);
             });
             </script>
+<div>
+    <div itemtype="http://schema.org/Product" itemscope>
+      <meta itemprop="name" content="Thuraya X5 Touch" />
+      <meta itemprop="brand" content="Thuraya" />
+      <link itemprop="image" href="http://satphone.com.ua/img/x5/1.png" />
+      <link itemprop="image" href="http://satphone.com.ua/img/img/x5/2.png" />
+      <link itemprop="image" href="http://satphone.com.ua/img/x5/3.jpg" />
+      <meta itemprop="description" content="Компания Thuraya выпустила первый в мире спутниковый смартфон на базе Android. Помимо стандартных функций люього Adroid-смартфона модель поддерижвает естетсвенно формат спутниковой связи Thuraya и имеет слот для обычной любой GSM сим-карты." />
+      <link itemprop="url" href="http://satphone.com.ua/x5-touch.php" />
+    </div>
+</div>
 
 </body>
 
