@@ -105,7 +105,7 @@
 					<table class="bordered" align='center' width='80%'>
 						<thead>
 							<tr>
-								<th>Минуты</th>        
+								<th>Юниты</th>        
 								<th>Стоимость</th>
 								<th>Срок действия</th>
 							</tr>

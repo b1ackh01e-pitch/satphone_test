@@ -157,63 +157,83 @@
 						<tr>
 						<th> <b>Направление вызова</b> </th>
 						<th> <b>Стоимость в юнитах за минуту</b> </th>
+						<th> <b>Повышение стоимости в юнитах за минуту <br> (c 01.08.2019)</b> </th>
 						</tr>
 						</thead>
 						<tr>
 						<td> Стационарные телефоны по всему миру</td>
 						<td> 1.3 </td>
+						<td style="color:red;"> 1.5 </td>
 						</tr>
 						<tr>
 						<td> Мобильные телефоны по всему миру</td>
 						<td> 1.3 </td>
+						<td style="color:red;"> 1.5 </td>
+						</tr>
+						<tr>
+						<td> Звонок на Inmarsat </td>
+						<td> 1.3 </td>
+						<td style="color:red;"> 1.5 </td>
 						</tr>
 						<tr>
 						<td> SMS </td>
 						<td> 0.5 </td>
+						<td style="color:red;"> 0.6 </td>
 						</tr>
 						<tr>
 						<td> Прослушивание голосовой почты </td>
-						<td>  1.3 </td>
+						<td> 1.3 </td>
+						<td style="color:red;"> 1.5 </td>
 						</tr>
 						<tr>
 						<td> Inmarsat BGAN / FBB / SBB </td>
+						<td> 2.5 </td>
 						<td> 2.5 </td>
 						</tr>
 						<tr>
 						<td> Inmarsat B </td>
 						<td> 3.4 </td>
+						<td> 3.4 </td>
 						</tr>
 						<tr>
 						<td> Inmarsat M </td>
+						<td> 2.9 </td>
 						<td> 2.9 </td>
 						</tr>
 						<tr>
 						<td> Inmarsat Mini-M </td>
 						<td> 2.5 </td>
+						<td> 2.5 </td>
 						</tr>
 						<tr>
 						<td> Inmarsat Gan / Fleet / Swift </td>
+						<td> 2.5 </td>
 						<td> 2.5 </td>
 						</tr>
 						<tr>
 						<td> Inmarsat Aero </td>
 						<td> 4.9 </td>
+						<td> 4.9 </td>
 						</tr>
 						<tr>
 						<td> Iridium (Иридиум) </td>
 						<td> 11.0 </td>
+						<td style="color:red;"> 12.7 </td>
 						</tr>
 						<tr>
 						<td> Thuraya (Турайя) </td>
-						<td> 6.0 </td>
+						<td> 5.0 </td>
+						<td style="color:red;"> 5.8 </td>
 						</tr>
 						<tr>
 						<td> GlobalStar (ГлобалСтар) </td>
+						<td> 8.0 </td>
 						<td> 8.0 </td>
 						</tr>
 						<tr>
 						<td> Другие спутниковые системы </td>
 						<td> 6.9 </td>
+						<td style="color:red;"> 8.0 </td>
 						</tr>
 						</table>
                     </div>
