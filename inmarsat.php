@@ -249,7 +249,7 @@
         </div>
 
         
-        <form action="https://formspree.io/a.bub@me.com" method="POST">
+        <form action="https://formspree.io/info@satphone.com.ua" method="POST">
             <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
             <input type="hidden" name="_subject" value="Заказ Satphone" />
            <input type="hidden" name="zakaz_type" value="InmarsatSim">
