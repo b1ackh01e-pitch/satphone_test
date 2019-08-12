@@ -93,7 +93,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1050<sup>$</sup></span>
+                        <span class="price"><sup></sup>1000<sup>$</sup></span>
                         <br>
                         <span class="period""><strong>Анонимное подключение в Англии</strong></span>
                     </div>
