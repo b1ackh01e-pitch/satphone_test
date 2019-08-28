@@ -10,10 +10,10 @@
     <meta name='yandex-verification' content='6c559dcbc7d05e4b' />
     <meta name='wmail-verification' content='3b4fb0a224d7c27a' />
     <meta name='wmail-verification' content='ffd6386bef6b85d72e7c991594008a6b' />
-    <meta name="description" content="Купить спутниковый телефон Iridium, Inmarsat, Thuraya, Globalstar. Лучшие цены в Украине. Официально, доставка, гарантия, сервис.">
-    <meta name="keywords" content="спутниковый телефон, оборудование, Iridium, Inmarsat, Thuraya, Globalstar">
+    <meta name="description" content="Купить спутниковый телефон Iridium, Inmarsat, Thuraya. Лучшие цены в Украине. Официально, доставка, гарантия, сервис.">
+    <meta name="keywords" content="спутниковый телефон, оборудование, Iridium, Inmarsat, Thuraya">
 
-    <title>Спутниковый телефон и оборудование Iridium, Inmarsat, Thuraya, Globalstar</title>
+    <title>Спутниковый телефон и оборудование Iridium, Inmarsat, Thuraya</title>
     <link rel="shortcut icon" href="favicon.ico">
 
     <!-- Bootstrap Core CSS -->
@@ -258,7 +258,7 @@
                 <h2 class="page-header"><span style="margin-left:0px"><small>Интернет + голос:</small> BGAN Explorer 510</span></h2>
             </div>
             <div class="col-md-4" style="margin-left:25px">
-                <img class="img-responsive" src="img/BGAN Explorer 500/bgan510.jpg" alt="Iridium 9575">
+                <img class="img-responsive" src="img/BGAN Explorer 500/bgan510.jpg" alt="BGAN 510">
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <p>Идеальное решение для доступа к сети интернет в отдалённых районах Земли</p>
@@ -275,17 +275,17 @@
 	
 
             <div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Полный набор:</small> Iridium 9575 + 500 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>
+                <h2 class="page-header"><span style="margin-left:0px"><small>Полный набор:</small> Iridium 9575 + 300 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>
             </div>
             <div class="col-md-4" style="margin-left:25px">
                 <img class="img-responsive" src="img/iridium9575mini.jpg" alt="Iridium 9575">
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <p class="lead">Cпецпредложение от Iridium:</p>
-                <p>Iridium 9575 с сим-картой + 500 минут эфирного времени <br> <h4>Цена: <b>2150 $</b></h4> </p>
+                <p>Iridium 9575 с сим-картой + 300 минут эфирного времени <br> <h4>Цена: <b>1990 $</b></h4> </p>
                 <ul>
                     <li>Защищенный</li>
-                    <li>500 минут эфирного времени</li>
+                    <li>300 минут эфирного времени</li>
                     <li>100% покрытие Земли</li>
                     <li>Надежность и качество Иридиум</li>
                     <li>Бесплатная сим-карта и активация</li>

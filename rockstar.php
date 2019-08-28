@@ -105,7 +105,7 @@
                    		<li class="list-group-item">Зарядное устройство USB с международным комплектом вилок</li>
                         <li class="list-group-item">USB кабель 30 см</li>
                         <li class="list-group-item">Инструкция</li>
-                        <li class="list-group-item text-center"><button class="btn btn-primary" data-toggle="modal" data-target="#Iridium">Заказать</button>
+                        <li class="list-group-item text-center"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>
                 </div>
@@ -134,44 +134,6 @@
             </div>
         
             </div>
-            
-           <form action="https://formspree.io/a.bub@me.com" method="POST">
-            <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
-            <input type="hidden" name="_subject" value="Заказ Satphone" />
-           <input type="hidden" name="zakaz_type" value="Трекеры">
-           <input type="hidden" name="tovar" value="">
-           <input type="hidden" name="tovar_url" value="">
-            <div class="modal fade" id="Iridium" tabindex="-1" role="dialog" aria-labelledby="IridiumLabel" aria-hidden="true">
-			  <div class="modal-dialog">
-				<div class="modal-content">
-				  <div class="modal-header">
-					<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Закрыть</span></button>
-					<h4 class="modal-title" id="IridiumLabel">Форма заказа</h4>
-				  </div>
-				  <div class="modal-body">
-				  	<h4 style="padding-top:0;margin-top:0;">Вы заказываете – Iridium RockSTAR PRO</h4>
-					<div class="input-group">
-					  <span class="input-group-addon">&#9997</span>
-					  <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
-					</div>
-					<br />
-					<div class="input-group">
-					  <span class="input-group-addon">&#8481</span>
-					  <input type="text" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
-					</div>
-					<br />
-					<div class="input-group">
-					  <span class="input-group-addon">&#9993</span>
-					  <input type="text" class="form-control" placeholder="E-mail" name='u_mail'>
-					</div>
-				  </div>
-				  <div class="modal-footer">
-					<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
-				  </div>
-				</div>
-			  </div>
-			</div>
-			</form>
 
             <div class="col-md-4">
                 <h3>Описание модели</h3>
@@ -304,6 +266,7 @@
         <!-- Footer -->
 
         <?php include ("include/footer.htm"); ?>
+        <?php include ("include/form_order.php"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

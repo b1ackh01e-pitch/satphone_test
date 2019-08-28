@@ -40,16 +40,15 @@
             	<div class="well well-sm">
 					<div class="row">
 			           	<div class="col-lg-12">
-			                <p>Активация сим-карты происходит до 12 часов. После активации оператор присваивает номер телефона, который мы сообщим Вам любым удобным образом.</p>
+			                <p>Запросы на активацию сим-карты происходят в течении 12 часов. После активации оператор присваивает номер телефона, который мы сообщим Вам любым удобным образом.</p>
 			            </div>
 			        </div>
 				</div>     
             </div>
 
-			 <form action="https://formspree.io/a.bub@me.com" method="POST" name="balans">      
-			 <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
-		     <input type="hidden" name="_subject" value="Активация Satphone" />
-		     <input type="hidden" name="zakaz_type" value="Активация сим-карты">
+			 <form action="mailer/balance.php" method="post" name="balans">      
+		     <input type="hidden" name="subject" value="Активация Satphone" />
+		     <input type="hidden" name="tovar" value="">
 			 <input type="hidden" name="tovar_url" value="">
 				<div class="col-lg-act" style="background-image:url(img/activation-background.jpg); border-radius: 4px;">      
 					<div class="col-md-4-me text-center">
@@ -59,69 +58,51 @@
 							<option value="Iridium">Iridium</option>
 							<option value="Inmarsat">Inmarsat</option>
 							<option value="Thuraya">Thuraya</option>
-							<option value="Globalstar">Globalstar</option>
 						</select>
 
 							<br>
 						
-						<select class="form-control operators-time" name="voucher" id="Iridium" style="width: 355px;display:none;">
+						<select class="form-control operators-time" name="iridium" id="Iridium" style="width: 355px;display:none;">
 							<option value="0">Выберите ваучер</option>
-							<option value="75">75 мин (199$)</option>
-							<option value="200">200 мин (540$)</option>
-							<option value="MENA">500 MENA (485$)</option>
-							<option value="500">500 мин (745$)</option>
-							<option value="1000">1000 мин (1400$)</option>
-							<option value="3000">3000 мин (4000$)</option>
-							<option value="5000">5000 мин (5000$)</option>
+							<option value="75">75 мин (200$)</option>
+							<option value="200">200 мин (600$)</option>
+							<option value="300">300 мин (700$)</option>
+							<option value="500">600 мин (850$)</option>
 						</select>
 
-						<select class="form-control operators-time" name="voucher" id="Inmarsat" style="width: 355px;display:none;">
+						<select class="form-control operators-time" name="inmarsat" id="Inmarsat" style="width: 355px;display:none;">
 							<option value="0">Выберите ваучер</option>
-							<option value="25">25 unit (32$)</option>
-							<option value="50">50 unit (62$)</option>
-							<option value="100">100 unit (122$)</option>
-							<option value="250">250 unit (305$)</option>
-							<option value="500">500 unit (612$)</option>
-							<option value="1000">1000 unit (1224$)</option>
-							<option value="2500">2500 unit (3058$)</option>
+							<option value="50">50 unit (65$)</option>
+							<option value="100">100 unit (120$)</option>
+							<option value="250">250 unit (280$)</option>
+							<option value="500">500 unit (550$)</option>
+							<option value="1000">1000 unit (1050$)</option>
 						</select>
 
-						<select class="form-control operators-time" name="voucher" id="Thuraya" style="width: 355px;display:none;">
+						<select class="form-control operators-time" name="thuraya" id="Thuraya" style="width: 355px;display:none;">
 							<option value="0">Выберите ваучер</option>
-							<option value="20">20 unit (29$)</option>
-							<option value="50">50 unit (73$)</option>
-							<option value="160">160 unit (226$)</option>
-							<option value="500">500 unit (639$)</option>
-							<option value="1000">1000 unit (1235$)</option>
-							<option value="2500">2500 unit (3011$)</option>
-						</select>
-
-						<select class="form-control operators-time" name="voucher" id="Globalstar" style="width: 355px;display:none;">
-							<option value="0">Выберите ваучер</option>
-							<option value="50">50 мин (56$)</option>
-							<option value="100">100 мин (103$)</option>
-							<option value="250">250 мин (242$)</option>
-							<option value="500">500 мин (465$)</option>
-							<option value="1000">1000 мин (839$)</option>
+							<option value="50">50 unit (70$)</option>
+							<option value="160">160 unit (220$)</option>
+							<option value="500">500 unit (640$)</option>
 						</select>
 
 							<br>
 
 						<div class="form-group">
-							<input type="text" class="form-control" name="sim number" placeholder="Номер сим-карты (указан под штрих-кодом)">
+							<input required type="text" class="form-control" name="sim_number" placeholder="Номер сим-карты (указан под штрих-кодом)">
 						</div>
 						<div class="form-group">
-							<input type="text" class="form-control" name="name" placeholder="Ваше имя">
+							<input required type="text" class="form-control" name="u_name" placeholder="Ваше имя">
 						</div>
 						<div class="form-group">
-							<input type="text" class="form-control" name="contact" placeholder="Контактный номер телефона">
+							<input required type="text" class="form-control" name="u_tel" placeholder="Контактный номер телефона">
 						</div>
 						<div class="form-group">
-							<input type="text" class="form-control" name="email" placeholder="Контактный e-mail">
+							<input type="email" class="form-control" name="u_mail" placeholder="Контактный e-mail">
 						</div>
 						<div class="checkbox text-left">
 						  <label>
-						    <input type="checkbox" name="Oplacheno" value="Оплачено">
+						    <input type="checkbox" name="paid" value="Да">
 						    Я оплачивал ваучер и активацию
 						  </label>
 						</div>

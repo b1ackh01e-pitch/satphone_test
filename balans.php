@@ -39,10 +39,11 @@
             <div class="col-lg-12">
                 <h2 class="page-header">Пополнение счета <small>Thuraya, Inmarsat, Iridium, Globalstar</small></h2>
             </div>
-	 <form action="https://formspree.io/a.bub@me.com" method="POST" name="balans">      
-	 <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
-     <input type="hidden" name="_subject" value="Заказ баланс Satphone" />  
-		<div class="col-lg-me" style="background-image:url(img/sim-fon.jpg); border-radius: 4px;">      
+	 <form action="mailer/balance.php" method="post" name="balans">      
+	     <input type="hidden" name="subject" value="Заказ баланса Satphone" />
+	     <input type="hidden" name="tovar" value="">
+		 <input type="hidden" name="tovar_url" value="">
+		<div class="col-lg-me" style="background-image:url(img/balane_background_1.jpg);">      
 			<div class="col-md-4-me text-center">
  
 				<select class="form-control" id="first" name="operator" style="width: 355px;" onChange="$('.operators-time').hide(); $('#' + this.value).show();">
@@ -50,57 +51,47 @@
 					<option value="Iridium">Iridium</option>
 					<option value="Inmarsat">Inmarsat</option>
 					<option value="Thuraya">Thuraya</option>
-					<option value="Globalstar">Globalstar</option>
 				</select>
 
 					<br>
 				
-				<select class="form-control operators-time" name="voucher" id="Iridium" style="width: 355px;display:none;">
+				<select class="form-control operators-time" name="iridium" id="Iridium" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
 					<option value="75">75 мин (200$)</option>
-					<option value="200">200 мин (560$)</option>
+					<option value="200">200 мин (600$)</option>
 					<option value="300">300 мин (700$)</option>
-					<option value="500">500 мин (850$)</option>
-					<option value="1000">1000 мин (1480$)</option>
+					<option value="500">600 мин (850$)</option>
 				</select>
 
-				<select class="form-control operators-time" name="voucher" id="Inmarsat" style="width: 355px;display:none;">
+				<select class="form-control operators-time" name="inmarsat" id="Inmarsat" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
 					<option value="50">50 unit (65$)</option>
 					<option value="100">100 unit (120$)</option>
 					<option value="250">250 unit (280$)</option>
 					<option value="500">500 unit (550$)</option>
-					<option value="1000">1000 unit (1050$)</option>
 				</select>
 
-				<select class="form-control operators-time" name="voucher" id="Thuraya" style="width: 355px;display:none;">
+				<select class="form-control operators-time" name="thuraya" id="Thuraya" style="width: 355px;display:none;">
 					<option value="0">Выберите ваучер</option>
 					<option value="50">50 unit (70$)</option>
 					<option value="160">160 unit (220$)</option>
 					<option value="500">500 unit (640$)</option>
-					<option value="1000">1000 unit (1235$)</option>
-				</select>
-
-				<select class="form-control operators-time" name="voucher" id="Globalstar" style="width: 355px;display:none;">
-					<option value="0">Выберите ваучер</option>
-					<option value="100">100 мин (95$)</option>
-					<option value="250">250 мин (220$)</option>
-					<option value="500">500 мин (420$)</option>
-					<option value="1000">1000 мин (800$)</option>
 				</select>
 
 					<br>
 
 				<div class="form-group">
-					<input type="text" class="form-control" name="sat_tel" placeholder="Ваш спутниковый номер">
+					<input type="text" class="form-control" name="sim_number" placeholder="Ваш спутниковый номер или номер сим карты*">
 				</div>
 				<div class="form-group">
-					<input type="text" class="form-control" name="u_tel" placeholder="Ваш контактный номер">
-					<input type="hidden" name="zakaz_type" value="Пополнение">
-				    <input type="hidden" name="tovar" value="">
-				    <input type="hidden" name="tovar_url" value="">
+					<input type="text" class="form-control" name="u_name" placeholder="Ваше имя*">
 				</div>
-				<div id="success"></div>
+				<div class="form-group">
+					<input type="text" class="form-control" name="u_tel" placeholder="Ваш контактный номер*">
+				</div>
+				<div class="form-group">
+					<input type="email" class="form-control" name="u_mail" placeholder="Ваш email">
+				</div>
 					<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Заказать</button>
 				</div>
 			</div>

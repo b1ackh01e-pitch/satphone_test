@@ -89,49 +89,6 @@
                     </div>
                 </div>
 
-                <!-- Comment -->
-                
-                <form action="https://formspree.io/a.bub@me.com" method="POST">
-                    <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
-                    <input type="hidden" name="_subject" value="Заказ Satphone" />
-                   <input type="hidden" name="zakaz_type" value="Аренда">
-                    <div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="modalLabel" aria-hidden="true">
-                      <div class="modal-dialog">
-                        <div class="modal-content">
-                          <div class="modal-header">
-                            <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Закрыть</span></button>
-                            <h4 class="modal-title" id="BGANExplorerLabel">Форма заказа</h4>
-                          </div>
-                          <div class="modal-body">
-                            <h4 style="padding-top:0;margin-top:0;">Аренда спутникового телефона</h4>
-                            <div class="input-group">
-                              <span class="input-group-addon"><i class="fa fa-user"></i></span>
-                              <input type="text" class="form-control" placeholder="Ваше имя" name='name'>
-                            </div>
-                            <br />
-                            <div class="input-group">
-                              <span class="input-group-addon"><i class="fa fa-phone"></i></span>
-                              <input type="text" class="form-control" placeholder="Контактный номер телефона" name='tel'>
-                            </div>
-                            <br>
-                            <div class="input-group">
-                              <span class="input-group-addon"><i class="fa fa-gear"></i></span>
-                              <input type="text" class="form-control" placeholder="Наименование оборудования" name='equipment'>
-                            </div>
-                            <br>
-                            <div class="input-group">
-                              <span class="input-group-addon"><i class="fa fa-calendar"></i></span>
-                              <input type="text" class="form-control" placeholder="Дата начала и дата окончания аренды" name='date'>
-                            </div>
-                          </div>
-                          <div class="modal-footer">
-                            <button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                </form>
-
             </div>
 
             <!-- Blog Sidebar Widgets Column -->
@@ -192,6 +149,7 @@
 
         <!-- Footer -->
         <?php include ("include/footer.htm"); ?>
+        <?php include ("include/form_order.php"); ?>
 
 
     <!-- jQuery Version 1.11.0 -->

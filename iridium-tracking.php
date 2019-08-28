@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+    <meta name="description" content="Отслеживание спутниковых телефонов и трекинг оборудования спутниковой связи Iridium">
+    <meta name="keywords" content="трекинг iridium, спутниковый трекинг">
 
    <title>Услуга Iridium Tracking</title>
 
@@ -38,7 +38,7 @@
     </div>
     <div class="container">
         <div class="row">
-                <h2 class="page-header">Iridium Tracking</h2>
+                <h1 class="page-header">Iridium Tracking</h1>
                 <div class="col-lg-6">
                 <p>Услуга Iridium Tracking позволяет отслеживать геопозицию и перемещение устройства он-лайн. Сервис позволяет получать информацию о перемещении, текущем местонахождении и балансе с таких устройств:</p>
                 <li><a href="Iridium-9575-Extreme.php">Iridium 9575 Extreme</a> (50$/месяц)</li>

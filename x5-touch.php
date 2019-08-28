@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Первый в мире спутниковый смартфон на базе ОС Android с поддержкой двух сим-карт: GSM связь и спутниковая связь в одном девайсе!">
-    <meta name="keywords" content="">
+    <meta name="description" content="Спутниковый смартфон Thuraya x5 touch открывает новые возможности использования спутниковой связи">
+    <meta name="keywords" content="Thuraya x5, Спутниковый телефон Thuraya, смартфон Thuraya">
 
 
     <title>Спутниковый смартфон Thuraya X5 Touch</title>
@@ -39,9 +39,9 @@
         <!-- Page Heading/Breadcrumbs -->
         <div class="row">
             <div class="col-lg-12">
-                <h3 class="page-header">
+                <h1 class="page-header">
 				Спутниковый смартфон Thuraya X5 Touch
-                </h3>
+                </h1>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
@@ -107,7 +107,7 @@
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#SatSleeve">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>
                 </div>
@@ -128,7 +128,7 @@
                         <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
                         <li class="list-group-item">Возможность открытия кредитной линии</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#SatSleeve">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>
                 </div>
@@ -152,51 +152,14 @@
                         <li class="list-group-item">Возможность открытия кредитной линии</li>
                         <li class="list-group-item">"Дружба" с менеджером</li>
                         <li class="list-group-item">Гибкие подходы к решению проблем</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#SatSleeve">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>
                 </div>
             </div>
         
             </div>
-            
-           <form action="https://formspree.io/a.bub@me.com" method="POST">
-            <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
-            <input type="hidden" name="_subject" value="Заказ Satphone" />
-           <input type="hidden" name="zakaz_type" value="SatSleeve">
-           <input type="hidden" name="tovar" value="">
-           <input type="hidden" name="tovar_url" value="">
-            <div class="modal fade" id="SatSleeve" tabindex="-1" role="dialog" aria-labelledby="SatSleeveLabel" aria-hidden="true">
-			  <div class="modal-dialog">
-				<div class="modal-content">
-				  <div class="modal-header">
-					<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Закрыть</span></button>
-					<h4 class="modal-title" id="SatSleeveLabel">Форма заказа</h4>
-				  </div>
-				  <div class="modal-body">
-				  	<h4 style="padding-top:0;margin-top:0;">Вы заказываете – Thuraya X5 Touch </h4>
-					<div class="input-group">
-					  <span class="input-group-addon">&#9997</span>
-					  <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
-					</div>
-					<br />
-					<div class="input-group">
-					  <span class="input-group-addon">&#8481</span>
-					  <input type="text" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
-					</div>
-					<br />
-					<div class="input-group">
-					  <span class="input-group-addon">&#9993</span>
-					  <input type="text" class="form-control" placeholder="E-mail" name='u_mail'>
-					</div>
-				  </div>
-				  <div class="modal-footer">
-					<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
-				  </div>
-				</div>
-			  </div>
-			</div>
-			</form>
+  
 			
 			
             <div class="col-md-4">
@@ -235,6 +198,7 @@
         <!-- Footer -->
 
         <?php include ("include/footer.htm"); ?>
+        <?php include ("include/form_order.php"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

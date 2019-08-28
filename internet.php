@@ -63,7 +63,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Инмарсат">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
                        <span><small>Скорость до 384 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -96,7 +96,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-510-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
                         <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -118,7 +118,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-710-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
                         <span><small>Скорость до 650 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -129,7 +129,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya IP/prev.jpg" alt="Турая">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый модем </small> <br> Thuraya IP </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый модем </small> <br> Thuraya IP </h3>
                         <span><small>Скорость до 444 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>

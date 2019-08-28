@@ -100,59 +100,21 @@
                    		<li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#BGANExplorer">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>
                 </div>
             </div>
         
             </div>
-            
-           <form action="https://formspree.io/a.bub@me.com" method="POST">
-            <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
-            <input type="hidden" name="_subject" value="Заказ Satphone" />
-           <input type="hidden" name="zakaz_type" value="Sailor4300">
-           <input type="hidden" name="tovar" value="">
-           <input type="hidden" name="tovar_url" value="">
-            <div class="modal fade" id="BGANExplorer" tabindex="-1" role="dialog" aria-labelledby="BGANExplorerLabel" aria-hidden="true">
-			  <div class="modal-dialog">
-				<div class="modal-content">
-				  <div class="modal-header">
-					<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Закрыть</span></button>
-					<h4 class="modal-title" id="BGANExplorerLabel">Форма заказа</h4>
-				  </div>
-				  <div class="modal-body">
-				  	<h4 style="padding-top:0;margin-top:0;">Вы заказываете – Cobham Sailor 4300</h4>
-					<div class="input-group">
-					  <span class="input-group-addon">&#9997</span>
-					  <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
-					</div>
-					<br />
-					<div class="input-group">
-					  <span class="input-group-addon">&#8481</span>
-					  <input type="text" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
-					</div>
-					<br />
-					<div class="input-group">
-					  <span class="input-group-addon">&#9993</span>
-					  <input type="text" class="form-control" placeholder="E-mail" name='u_mail'>
-					</div>
-				  </div>
-				  <div class="modal-footer">
-					<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
-				  </div>
-				</div>
-			  </div>
-			</div>
-			</form>
-
+          
             <div class="col-md-4">
                 <h3>Описание модели</h3>
                 <p>Морской терминал Cobham Sailor 4300 — новейшее оборудование для обеспечения спутниковой связью и интернетом морских судов. Терминал работает на обновленной системе Iridium NEXT что позволяет получить отличную скорость интернета (до 700 кбит/сек) что ранее было доступно только на терминалах VSAT. 100% покрытие планеты Iridium и меньшие тарифы относительно конкуретов делают данный вариант отличным выбором для установки на морском судне любого типа.</p>
                 <p>Терминал имеет достаточно компактные размеры (вес антенны 7кг, диаметр 38см), не требует никаких специальных навыков при установке и настройке и яляется максимально user-friendly прямо из коробки (терминал и антенна соединяются всего одним кабелем), подбалубный блок может быть просто прикреплен к поверхности или вмонтирован в 19" серверную стойку. Важным элементом надежности является отсутсвие подвижных деталей и гироплатформ в антенне и терминале — это позволяет утверждать об отсутсвии необходимости в каком-либо сервисном обслуживании на протяжении как минимум 10 лет. Sailor 4300 является вершиной производительности и надежности спутникового оборудования L-диапазона.</p>
                 <p>Помимо доступа в интернет, терминал позволяет использовать до трех высококачественных голосовых линии для связи в любой точке планеты, в любых условиях. Доступные скорости и сниженная стоимость трафика (от >1$/mb) позволяет использовать данное решение как для классических запоросов в море: email и погода, так и для более затратных по трафику нужд: коммуникация в мессенджерах, видеосвязь, VPN, IoT и естетсвенно просто веб-серфинг в том числе мультипользовательный. При этом простая и гибкая панель управления позволяет легко ограничить трафик и следить за его расходом.</p>
                 <p></p>
-                <h3 style="text-align: center;"><a href="#" data-toggle="modal" data-target="#rates">Запросить тарифы Certus</a></h3>
+                <h3 style="text-align: center;"><a href="#" data-toggle="modal" data-target="#modal">Запросить тарифы Certus</a></h3>
             </div>
             <div class="col-md-12"><h3>Технические характеристики</h3></div>
             <div class="col-md-6">
@@ -181,49 +143,12 @@
         </div>
         <!-- /.row -->
 
-          <form action="https://formspree.io/a.bub@me.com" method="POST">
-            <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
-            <input type="hidden" name="_subject" value="Заказ Satphone" />
-           <input type="hidden" name="zakaz_type" value="Тарифы Certus">
-           <input type="hidden" name="tovar" value="">
-           <input type="hidden" name="tovar_url" value="">
-            <div class="modal fade" id="rates" tabindex="-1" role="dialog" aria-labelledby="ratesLabel" aria-hidden="true">
-        <div class="modal-dialog">
-        <div class="modal-content">
-          <div class="modal-header">
-          <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Закрыть</span></button>
-          <h4 class="modal-title" id="BGANExplorerLabel">Тарифы</h4>
-          </div>
-          <div class="modal-body">
-            <h4 style="padding-top:0;margin-top:0;">Запрос тарифов Iridium Certus</h4>
-          <div class="input-group">
-            <span class="input-group-addon">&#9997</span>
-            <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
-          </div>
-          <br />
-          <div class="input-group">
-            <span class="input-group-addon">&#8481</span>
-            <input type="text" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
-          </div>
-          <br />
-          <div class="input-group">
-            <span class="input-group-addon">&#9993</span>
-            <input type="text" class="form-control" placeholder="E-mail" name='u_mail'>
-          </div>
-          </div>
-          <div class="modal-footer">
-          <button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
-          </div>
-        </div>
-        </div>
-      </div>
-      </form>
-
     </div>
     <!-- /.container -->
         <!-- Footer -->
 
         <?php include ("include/footer.htm"); ?>
+        <?php include ("include/form_order.php"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

@@ -153,7 +153,7 @@
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#Explorer325">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>
                 </div>
@@ -171,6 +171,7 @@
         <!-- Footer -->
 
         <?php include ("include/footer.htm"); ?>
+        <?php include ("include/form_order.php"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>

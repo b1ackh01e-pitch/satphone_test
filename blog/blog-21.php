@@ -6,8 +6,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="">
-    <meta name="keywords" content="">
+    <meta name="description" content="Iridium Certus - новейшая система спутниковой связи предсотавляет возможность широкополосного доступа к спутниковому интернету в море, на земле и в воздухе">
+    <meta name="keywords" content="iridium certus, оборудование certus, iridium next">
 
     <title>Iridium Certus</title>
 
@@ -84,7 +84,7 @@
         <!-- Content Row -->
        <div class="row">
             <div class="col-lg-12">
-                  <p class="lead"><b>Iridium Certus</b></p>
+                  <h1><b>Iridium Certus</b></h1>
                   <p>Iridium анонсировал обновленную платформу Certus разработанную на основе сети спутников нового поколения Iridium NEXT. Работа по обновлению спутниковой сети длится более 5 лет и обошлась в болеечем 3 млрд $. Такие инвестиции позволят Иридиум полностью обновить спутниковую группировку, включая запасные спутники. А это в свою очередь повиляет на: <br>
                     - Улучшение качества и стабильности сервисов; <br>
                     - Улучшение пропускной способности основных шлюзов; <br>

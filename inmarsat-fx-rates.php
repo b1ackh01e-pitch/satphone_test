@@ -77,42 +77,7 @@
                 <!-- Post Content -->
                 <p class="lead">Тарифные планы Inmarsat FX</p>
                 <p>Все тарифные планы имеют безлимитный трафик, оплата зависит только от необходимой скорости прием/передачи данных.</p>
-                <p style="margin-bottom: 150px;"><a class="btn btn-primary btn-md" href="#" role="button" data-toggle="modal" data-target="#Iridium">Запросить тарифы</a></p>
-
-              <form action="https://formspree.io/a.bub@me.com" method="POST">
-               <input type="hidden" name="_next" value="http://satphone.com.ua/done.php" />
-               <input type="hidden" name="_subject" value="Заказ Satphone" />
-               <input type="hidden" name="zakaz_type" value="Тарифы Inmarsat FX">
-                <div class="modal fade" id="Iridium" tabindex="-1" role="dialog" aria-labelledby="IridiumLabel" aria-hidden="true">
-                  <div class="modal-dialog">
-                    <div class="modal-content">
-                      <div class="modal-header">
-                        <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Закрыть</span></button>
-                        <h4 class="modal-title" id="IridiumLabel">Запрос тарифов VSAT Inmarsat FX</h4>
-                      </div>
-                      <div class="modal-body">
-                          <div class="input-group">
-                            <span class="input-group-addon">&#9997</span>
-                            <input type="text" class="form-control" placeholder="Ваше имя" name='u_name'>
-                          </div>
-                          <br />
-                          <div class="input-group">
-                            <span class="input-group-addon">&#8481</span>
-                            <input type="text" class="form-control" placeholder="Контактный номер телефона" name='u_tel'>
-                          </div>
-                          <br />
-                          <div class="input-group">
-                            <span class="input-group-addon">&#9993</span>
-                            <input type="text" class="form-control" placeholder="E-mail" name='u_mail'>
-                          </div>
-                      </div>
-                      <div class="modal-footer">
-                        <button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </form>
+                <p style="margin-bottom: 150px;"><a class="btn btn-primary btn-md" href="#" role="button" data-toggle="modal" data-target="#modal">Запросить тарифы</a></p>
 <!--
 <table class="tg">
   <tr>
@@ -601,6 +566,7 @@
 
         <!-- Footer -->
         <?php include ("include/footer.htm"); ?>
+        <?php include ("include/form_order.php"); ?>
 
 
     <!-- jQuery Version 1.11.0 -->
