@@ -255,7 +255,13 @@
             	$("input[name=tovar]").val(document.title);
             	$("input[name=tovar_url]").val(document.URL);
             });
-            </script>
+    </script>
+
+    <script type="text/javascript">
+    $(document).ready(function() {
+        $("#order_name").append($(".page-header").html());
+    });
+    </script>
 
 <div>
     <div itemtype="http://schema.org/Product" itemscope>
@@ -269,7 +275,6 @@
       <link itemprop="url" href="http://satphone.com.ua/Iridium-9575-Extreme.php" />
     </div>
 </div>
-            
 </body>
 
 </html>

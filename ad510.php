@@ -112,12 +112,6 @@
 
     <!-- Bootstrap Core JavaScript -->
     <script src="js/bootstrap.min.js"></script>
-
-    <script>$(function() {
-            	$("input[name=tovar]").val(document.title);
-            	$("input[name=tovar_url]").val(document.URL);
-            });
-            </script>
             
 </body>
 

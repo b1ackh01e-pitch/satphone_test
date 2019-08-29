@@ -233,6 +233,11 @@
             	$("input[name=tovar_url]").val(document.URL);
             });
             </script>
+    <script type="text/javascript">
+$(document).ready(function() {
+    $("#order_name").append($(".page-header").html());
+});
+</script> 
 <div>
     <div itemtype="http://schema.org/Product" itemscope>
       <meta itemprop="name" content="Inmarsat IsatPhone 2" />

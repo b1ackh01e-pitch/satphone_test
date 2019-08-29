@@ -35,6 +35,10 @@
         .tg .tg-n8t7{background-color:#f9f9f9;font-family:Verdana, Geneva, sans-serif !important;;text-align:center}
         .tg .tg-jzjz{font-family:Verdana, Geneva, sans-serif !important;;text-align:center;vertical-align:top}
         .tg .tg-zemy{font-family:Verdana, Geneva, sans-serif !important;;text-align:center}
+
+        .quntity {
+      display: none;
+    }
     </style>
 
 </head>

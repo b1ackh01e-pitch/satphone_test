@@ -8,6 +8,7 @@ $pass = 'y90b0104'; // place SG password here
 $subject = $_POST['subject'];
 $tovar = $_POST['tovar'];
 $tovar_url = $_POST['tovar_url'];
+$quantity = $_POST['quantity'];
 $u_name = $_POST['u_name'];
 $u_tel = $_POST['u_tel'];
 $u_mail = $_POST['u_mail'];
@@ -22,11 +23,12 @@ $params = array(
     'html'      => "<html><head><title> Новый заказ:</title><body>
     <b>Товар:</b> $tovar\n<br>
     <b>Ссылка:</b> $tovar_url\n<br>
+    <b>Количество:</b> $quantity\n<br>
     <hr>
     <b>Имя:</b> $u_name\n<br>
     <b>Телефон:</b> $u_tel\n<br>
     <b>Email:</b> $u_mail\n<br><br>
-    <b>Сообщение:</b> $message </body></head></html>", // Set HTML here.  Will still need to make sure to reference post data names
+    </body></head></html>", // Set HTML here.  Will still need to make sure to reference post data names
     'from'      => "new@satphone.com.ua", // set from address here, it can really be anything
   );
 

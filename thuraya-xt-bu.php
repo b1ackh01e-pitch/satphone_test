@@ -185,6 +185,12 @@
             });
             </script>
 
+    <script type="text/javascript">
+$(document).ready(function() {
+    $("#order_name").append($(".page-header").html());
+});
+</script> 
+
 </body>
 
 </html>
