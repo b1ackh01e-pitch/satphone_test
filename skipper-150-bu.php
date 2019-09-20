@@ -117,7 +117,7 @@
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary disabled" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>
                 </div>

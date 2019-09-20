@@ -9,7 +9,7 @@
     <meta name="description" content="Продажа и выкуп б/у спутниковых телефонов марки Iridium Inmarsat Thuraya">
     <meta name="keywords" content="спутниковый телефон бу">
 
-   <title>Спутниковые телефоны б/у. Продажа и выкуп. Iridium, Inmarsat, Thuraya</title>
+   <title>Спутниковые телефоны и оборудование б/у. Продажа и выкуп. Iridium, Inmarsat, Thuraya</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -39,12 +39,12 @@
         <div class="row">
             <div class="col-lg-12">
                 <h1 class="page-header">
-                    <small>Спутниковые телефоны б/у</small>
+                    <small>Спутниковые телефоны и оборудование б/у</small>
                 </h1>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li class="active">Спутниковые телефоны б/у</li>
+                    <li class="active">Б/У оборудование</li>
                 </ol>
             </div>
         </div>
@@ -79,11 +79,11 @@
             </div>-->
 
             <div class="col-md-4 text-center">
-                <a href="thuraya-xt-bu.php">
+                <a href="skipper-250-bu.php">
                     <div class="thumbnail">
-                        <img class="img-responsive" src="img/bu/xt-bu-1.jpg" alt="Thuraya XT">
+                        <img class="img-responsive" src="img/bu/fbb250-1.jpg" alt="FBB 250">
                         <div class="caption">
-                            <h3><small>Спутниковый телефон</small> <br>Thuraya XT</h3>
+                            <h3><small>Морской терминал</small> <br>Inmarsat FBB 250</h3>
                         </div>
                     </div>
                 </a>
@@ -106,6 +106,17 @@
                         <img class="img-responsive" src="img/bu/9575-prew.JPG" alt="Iridium 9575">
                         <div class="caption">
                             <h3><small>Спутниковый телефон</small> <br>Iridium 9575</h3>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+             <div class="col-md-4 text-center">
+                <a href="thuraya-xt-bu.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/bu/xt-bu-1.jpg" alt="Thuraya XT">
+                        <div class="caption">
+                            <h3><small>Спутниковый телефон</small> <br>Thuraya XT</h3>
                         </div>
                     </div>
                 </a>

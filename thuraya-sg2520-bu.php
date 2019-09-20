@@ -112,11 +112,11 @@
                         <h3 class="panel-title">Купить</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>450<sup></sup></span>
+                        <span class="price"><sup>$</sup>--<sup></sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary disabled" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>
                 </div>
