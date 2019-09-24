@@ -32,6 +32,9 @@
         display: none;
     }
 }
+a{
+    color: inherit;
+}
 </style>
 </head>
 
@@ -73,10 +76,9 @@
                 <br>
                 <h3>Контакты</h3>
                 <p onclick="return gtag_report_conversion('http://satphone.com.ua/contact.php');">
-                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: +38 (044) 232-20-55 <br>
-                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: +38 (093) 409-09-64 <br>
-                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: +38 (050) 239-94-97 <br>
-                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: +38 (097) 392-26-19 (<span style="color:#7b519d">Viber</span>, <span style="color:#55cc61">WhatsApp</span>, <span style="color:#37aee2">Telegram</span>)
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: <a href="tel:+380442322055">+38 (044) 232-20-55</a> <br>
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: <a href="tel:+380502399497">+38 (050) 239-94-97</a> <br>
+                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: <a href="tel:+380934090964">+38 (093) 409-09-64</a> (<span style="color:#7b519d">Viber</span>, <span style="color:#55cc61">WhatsApp</span>, <span style="color:#37aee2">Telegram</span>)
                 </p>
                 <p><i class="fa fa-clock-o"></i> 
                     <abbr title="Hours"></abbr>: 10:00 — 20:00 без выходных</p>
