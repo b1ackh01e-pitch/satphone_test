@@ -255,27 +255,28 @@
         <div class="row">
 
             <div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Интернет + голос:</small> BGAN Explorer 510</span></h2>
+                <h2 class="page-header"><span style="margin-left:0px"><small>Интернет + голос:</small> iSatHub iSavi</span></h2>
             </div>
             <div class="col-md-4" style="margin-left:25px">
-                <img class="img-responsive" src="img/BGAN Explorer 500/bgan510.jpg" alt="BGAN 510">
+                <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Isavi">
             </div>
             <div class="col-md-6" style="margin-left:15px">
                 <p>Идеальное решение для доступа к сети интернет в отдалённых районах Земли</p>
                 <ul>
-                    <li>Защищенный, IP-66</li>
-                    <li>Компактные размеры</li>
+                    <li>Защищенный, IP-65</li>
+                    <li>Компактные размеры, вес 0.9 кг</li>
                     <li>Глобальное покрытие земного шара</li>
-                    <li>Голосовая связь + интернет до 464 кбит/сек</li>
+                    <li>Голосовая связь + интернет до 384 кбит/сек</li>
                     <li>Простое подключение и использование</li>
+                    <li><b>Акционный тариф: безлимитный интернет за 900$/месяц</b></li>
                 </ul>
                 <br>
-                <p style="text-align:center"><a href="BGAN-Explorer-510.php" class="btn btn-primary btn-md">Подробнее</a></p>
+                <p style="text-align:center"><a href="iSatHub.php" class="btn btn-primary btn-md">Подробнее</a></p>
             </div>
 	
 
             <div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Полный набор:</small> Iridium 9575 + 300 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>
+                <h2 class="page-header"><span style="margin-left:0px"><small>Голосовая связь в любых условиях:</small> Iridium 9575 + 300 минут</span>  <small><span class="label label-danger">Акция</span></small></h2>
             </div>
             <div class="col-md-4" style="margin-left:25px">
                 <img class="img-responsive" src="img/iridium9575mini.jpg" alt="Iridium 9575">
@@ -339,7 +340,7 @@
             </div>-->
 
        		<div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Надёжный:</small> Inmarsat IsatPhone 2</span></h2>
+                <h2 class="page-header"><span style="margin-left:0px"><small>Идеально для морского использования:</small> Inmarsat IsatPhone 2</span></h2>
             </div>
             <div class="col-md-4" style="margin-left:25px">
                 <img class="img-responsive" src="img/isatphone2.jpg" alt="IsatPhone 2">
