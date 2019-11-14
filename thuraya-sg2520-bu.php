@@ -68,7 +68,7 @@
                     <div class="carousel-inner">
                     
                         <div class="item active">
-                            <img class="img-responsive" src="img/bu/sg2520-1.jpg" alt="Thuraya SG 2520">
+                            <img class="img-responsive" src="img/bu/sg2520-1_1.jpg" alt="Thuraya SG 2520">
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/bu/sg2520-2.jpg" alt="Thuraya 2520">
@@ -112,11 +112,11 @@
                         <h3 class="panel-title">Купить</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup></sup></span>
+                        <span class="price"><sup>$</sup>450<sup></sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item"><button class="btn btn-primary disabled" data-toggle="modal" data-target="#modal">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>
                 </div>
