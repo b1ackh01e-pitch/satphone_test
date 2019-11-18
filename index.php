@@ -418,6 +418,20 @@
         <h2 class="page-header"><small>Последние новости и статьи</small></h2>
         <br>
             <div class="list-group">
+
+            <div class="media">
+              <div class="pull-left">
+                <a href="blog/blog-14.php">
+                  <img class="media-object" src="img/blog/thrane_n.jpg" style="border-radius: 15px;" alt="Inmarsat BGAN">
+                </a>
+              </div>
+              <div class="media-body">
+              <a href="blog/blog-22.php" class="list-group-item">
+                <h4 class="media-heading">Inmarsat BGAN</h4>
+                <p>Варианты использования мобильного спутникового интернета с помощью сети Inmarsat BGAN</p>
+                </a>        
+              </div>
+            </div> 
             
             <div class="media">
               <div class="pull-left">
@@ -459,21 +473,7 @@
                 <p>Каждый любитель дальних путешествий на автомобиле, особенно путешествий в отдаленные от цивилизации районы, задумывался о возможности использовать интернет и связь в автомобиле...</p>
                 </a>        
               </div>
-            </div>   
-
-             <div class="media">
-              <div class="pull-left">
-                <a href="blog/blog-14.php">
-                  <img class="media-object" src="img/blog/unnamed.png" style="border-radius: 15px;" alt="cпутниковая рация">
-                </a>
-              </div>
-              <div class="media-body">
-              <a href="blog/blog-14.php" class="list-group-item">
-                <h4 class="media-heading">Новинка от Iridium — спутниковая рация</h4>
-                <p>В этом году компания Iridium расширила свой спектр услуг новой — спутниковая рация Iridium Push to Talk. Сервис дает возможность использовать модифицированный Iridium 9575 Extreme в качестве спутниковой рации...</p>
-                </a>        
-              </div>
-            </div>    
+            </div>      
 
             <div class="media">
               <div class="pull-left">
