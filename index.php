@@ -54,14 +54,14 @@
                 <div class="fill" style="background-image:url('img/slidex.jpeg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковый телефон</h2>
-                    <h4>У нас можно купить спутниковый телефон по лучшим ценам в Украине. <br> Подбор, сервис, поддержка. В Киеве, Одессе. Доставка по Украине.</h4>
+                    <h4>У нас можно купить <a href="phone.php" style="color: white;">спутниковый телефон</a> по лучшим ценам в Украине. <br> Подбор, сервис, поддержка. Доставка по всему миру.</h4>
                 </div>
             </div>
             <div class="item">
                 <div class="fill" style="background-image:url('img/slideint2.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковый интернет</h2>
-                    <h4>Оборудование спутниковой связи, спутниковые модемы, спутниковый интернет. Будьте on-line в любом месте</h4>
+                    <h4>Оборудование спутниковой связи, спутниковые модемы, спутниковый интернет. Будьте online в любом месте на планете.</h4>
                     
                 </div>
             </div>
@@ -69,7 +69,7 @@
                 <div class="fill" style="background-image:url('img/slide3.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Специальные решения</h2> 
-            		<h4>Индивидуальные заказы спутникового оборудования с доставкой по всему миру, с возможностью отгрузки прямо на судно.</h4>
+            		<h4>Индивидуальные заказы специализированного спутникового оборудования с доставкой по всему миру. Возможность отгрузки прямо на судно.</h4>
                 </div>
             </div>
         </div>
@@ -92,8 +92,8 @@
             <hr>
                 <h1>
                 Спутниковые телефоны и оборудование спутниковой связи <br> 
-                <small>Iridium, Inmarsat, Thuraya, Globalstar. Бесплатная доставка по всей Украине.</small> <br>
-                <small>Официальный дилер в Украине. Доставка по всему миру.</small>   
+                <small>Официальный дилер в Украине. Доставка по всему миру.</small> <br>   
+                <small>Iridium, Inmarsat, Thuraya.</small>
             	</h1>
             <hr> 
             </div>
@@ -103,7 +103,7 @@
                         <h4><i class="glyphicon glyphicon-signal"></i> Купить спутниковый телефон</h4>
                     </div>
                     <div class="panel-body">
-                        <p>Мы поможем Вам подобрать наиболее подходящий вариант оборудования под Ваши нужды и бюджет. Расскажем о нюансах каждого аппарата, предоставим поддержку и доставим по всей Украине.</p>
+                        <p>Мы поможем подобрать наиболее подходящий вариант оборудования под ваши нужды и бюджет. Расскажем о нюансах каждого аппарата, предоставим поддержку и доставим по всему миру.</p>
                         <div style="text-align:center"><a href="phone.php" class="btn btn-primary">Подробнее</a></div>
                     </div>
                 </div>
@@ -125,7 +125,7 @@
                         <h4><i class="glyphicon glyphicon-globe"></i> Купить или пополнить sim-карту</h4>
                     </div>
                     <div class="panel-body">
-                        <p>У нас Вы можете подключиться или пополнить счет таких операторов: Iridium, Thuarya, Inmarsat, Globalstar. <br />Для постоянных клиентов возможность кредита и скидки.</p>
+                        <p>У нас вы можете подключиться или пополнить счет операторов Iridium, Thuarya, Inmarsat, Globalstar. <br />Для постоянных клиентов возможность открытия кредитной линии.</p>
                          <div style="text-align:center"><a href="simandbalans.php" class="btn btn-primary">Подробнее</a></div>
                     </div>
                 </div>
@@ -172,7 +172,7 @@
                         <figcaption>
                             <h3>SatSleeve+</h3>
                             <span>Thuraya</span>
-                            <p>Thuraya SatSleeve превращает Ваш смартфон в полноценный спутниковый смартфон.</p>
+                            <p>Thuraya SatSleeve превращает ваш смартфон в полноценный спутниковый смартфон.</p>
                             <a href="satsleeve-hotspot.php">Подробнее</a>
                         </figcaption>
                     </figure>
@@ -253,26 +253,6 @@
         <!-- Features Section -->
     <div class="container">
         <div class="row">
-
-            <div class="col-lg-12">
-                <h2 class="page-header"><span style="margin-left:0px"><small>Интернет + голос:</small> iSatHub iSavi</span></h2>
-            </div>
-            <div class="col-md-4" style="margin-left:25px">
-                <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Isavi">
-            </div>
-            <div class="col-md-6" style="margin-left:15px">
-                <p>Идеальное решение для доступа к сети интернет в отдалённых районах Земли</p>
-                <ul>
-                    <li>Защищенный, IP-65</li>
-                    <li>Компактные размеры, вес 0.9 кг</li>
-                    <li>Глобальное покрытие земного шара</li>
-                    <li>Голосовая связь + интернет до 384 кбит/сек</li>
-                    <li>Простое подключение и использование</li>
-                    <li><b>Акционный тариф: безлимитный интернет за 900$/месяц</b></li>
-                </ul>
-                <br>
-                <p style="text-align:center"><a href="iSatHub.php" class="btn btn-primary btn-md">Подробнее</a></p>
-            </div>
 	
 
             <div class="col-lg-12">
@@ -500,7 +480,7 @@
         <div class="well">
             <div class="row">
                 <div class="col-lg-8">
-                    <p> Если Вы не нашли то, что искали, но всё еще хотите <b>купить спутниковый телефон</b> или спутниковое оборудование — оставьте заявку, мы свяжемся с Вами и найдем решение именно для Вас. </p>
+                    <p> Если вы не нашли то, что искали, но всё еще хотите <b>купить спутниковый телефон</b> или спутниковое оборудование — оставьте заявку, мы свяжемся с Вами и найдем решение именно для Вас. </p>
                 </div>
                 <div class="col-md-4">
                     <a class="btn btn-lg btn-default btn-block" href="contact.php#sos">Оставить заявку</a>
