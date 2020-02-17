@@ -134,45 +134,6 @@
         <div class="head-line"><button type="button" class="btn btn-primary btn-sm" data-toggle="modal" data-target="#zvonok"><i class="fa fa-comments-o"></i> Бесплатная консультация</button></div>
     </nav>
 
-    <div class="warning" id="MyPopup">
-    	Уважаемые клиенты! В связи с выездом большей части нашей команды на монтаж за границу <b><u>с 10.02 по 16.02</u></b> новые заявки и заказы могут обрабатываться с задержкой. <br> 
-    	Для связи с нами рекомендуем использовать мессенджеры Viber/Whatsapp/Telegram. Извините за возможные неудобства. 
-    	<a href="#" onclick="document.getElementById('MyPopup').style.display='none';" class="close1">✖</a>
-    </div>
-	
-	<style type="text/css">
-
-		.warning {
-		  background-color: #428bca;
-		  padding: 30px;
-		  position: fixed;
-		  bottom: 0;
-		  z-index: 999999;
-		  color: #fff;
-		  width: 100%;
-		  text-align: center;
-		  font-size: 17px;
-		}
-
-		.close1 {
-			color: white;
-			opacity: 1;
-			position: absolute;
-			right: 15px;
-			top: 10px;
-			cursor: pointer;
-			font-size: 25px;
-		}
-
-		.close1:hover {
-			color: #26659b;
-			text-decoration: none;
-		}
-
-
-	</style>
-
-
     <form action="mailer/product.php" method="post">
       <input type="hidden" name="subject" value="Обратный звонок Satphone" />
       <input type="hidden" name="tovar" value="">
