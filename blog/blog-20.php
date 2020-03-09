@@ -93,9 +93,9 @@
                   </tr>
                   <tr>
                     <td>Голосовая связь:</td>
-                    <td>По RJ-11 или Bluetooth handset / headset</td>
-                    <td>По RJ-11 или Bluetooth handset or 3.1kHz audio</td>
-                    <td>По RJ-11 </td>
+                    <td>По RJ-11</td>
+                    <td>По RJ-11</td>
+                    <td>Bluetooth</td>
                     <td>По RJ-11 или Bluetooth</td>
                     <td>По RJ-11 (x2), Bluetooth handset or 3.1kHz audio</td>
                   </tr>
@@ -103,7 +103,7 @@
                     <td>Интерфейсы:</td>
                     <td>Стандартные интерфейсы LAN (Ethernet), mini-USB, Bluetooth, RJ11 (телефон, факс), подключение внешней антенны, вход зарядного устройства</td>
                     <td>Стандартные интерфейсы LAN RJ-45 (Ethernet), mini-USB, Bluetooth, RJ11 (телефон, факс), подключение внешней антенны, вход зарядного устройства</td>
-                    <td>Ethernet (RJ45) 2 порта, Встроенная точка WLAN 802.11 b/g до 54 Mbps, Телефон (RJ11) 2 порта, ISDN (RJ45 64Kbps) 2 порта, USB порт, встроенный SIP-сервер</td>
+                    <td>1. USB (Used for Ethernet with included USB to Ethernet adapter cable) <br> 2. Power & charge port (10-32 VDC) - Connector is 2.5 mm EIAJ RC-5320-IV</td>
                     <td>Ethernet (RJ45) 2 порта, Встроенная точка WLAN 802.11 b/g до 54 Mbps, Телефон (RJ11) 2 порта, ISDN (RJ45 64Kbps) 2 порта, USB порт</td>
                     <td>Ethernet (RJ45) 2 порта, Встроенная точка WLAN 802.11 b/g до 54 Mbps, Телефон (RJ11) 2 порта, ISDN (RJ45 64Kbps) 2 порта, USB порт, встроенный SIP-сервер</td>
                   </tr>
