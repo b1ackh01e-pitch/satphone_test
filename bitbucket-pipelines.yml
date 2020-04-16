@@ -1,7 +1,0 @@
-image: kroniak/ssh-client:latest
-
-pipelines:
-  default:
-    - step:
-        script:
-          - ssh root@mysimple.name "cd /bad/satphone && git pull origin master && chown -R root:root ../satphone"
