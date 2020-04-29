@@ -54,7 +54,7 @@ a{
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li class="active">Контакты</li>
+                    <li class="active">Контакты </li>
                 </ol>
             </div>
         </div>
