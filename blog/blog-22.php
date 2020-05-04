@@ -30,6 +30,21 @@
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
 
+    <style type="text/css">
+      td {
+        height: 100%;
+        padding: 10px;
+        text-align: center;
+      }
+
+      td:first-child {
+        font-weight: bold;
+        text-align: left;
+      }
+
+
+    </style>
+
 </head>
 
 <body>
@@ -56,9 +71,12 @@
                   <b>Для стационарной установки на подвижном транспорте:</b>
                   <li><a href="../bgan-explorer-325.php">Cobham Exolorer 325</a>. Может работать в движении на скорости до 200 км/ч, голосовая связь и интернет со скоростью до 384 кбит/сек.</li>
                   </p>
+                  <br>
+                  <p class="lead"><a href="blog-20.php">Сравнительная таблица всех интернет терминалов Inmarsat BGAN</a></p>
+                  <br>
                   <p>Если вы ищете варианты использования спутникового интернета или оборудования — свяжитесь с нами любым удобным образом и мы поможем подобрать оборудования и тарифы под ваши цели.</p>
-
             </div>
+          
            
        </div>
         <!-- /.row -->

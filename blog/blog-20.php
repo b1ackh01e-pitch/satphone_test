@@ -31,7 +31,23 @@
     <![endif]-->
 
     <style type="text/css">
-    .datagrid table { border-collapse: collapse; text-align: center; width: 100%; } .datagrid {font: normal 12px/150% Verdana, Arial, Helvetica, sans-serif; background: #fff; overflow: hidden; border: 3px solid #151A99; -webkit-border-radius: 2px; -moz-border-radius: 2px; border-radius: 2px; }.datagrid table td, .datagrid table th { padding: 10px 6px; }.datagrid table thead th {background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #006699), color-stop(1, #00557F) );background:-moz-linear-gradient( center top, #006699 5%, #00557F 100% );filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#006699', endColorstr='#00557F');background-color:#006699; text-align: center; color:#FFFFFF; font-size: 12px; font-weight: bold; border-left: 2px solid #0070A8; } .datagrid table thead th:first-child { border: none; }.datagrid table tbody td { color: #00496B; border-left: 1px solid #E1EEF4;font-size: 12px;font-weight: normal; }.datagrid table tbody .alt td { background: #E1EEF4; color: #00496B; }.datagrid table tbody td:first-child { border-left: none; }.datagrid table tbody tr:last-child td { border-bottom: none; }.datagrid table tfoot td div { border-top: 1px solid #151A99;background: #E1EEF4;} .datagrid table tfoot td { padding: 0; font-size: 12px } .datagrid table tfoot td div{ padding: 1px; }
+
+
+      .table2 td {
+        height: 100%;
+        padding: 10px;
+        text-align: center;
+      }
+
+      .table2 th {
+        text-align: center;
+      }
+
+      .table2 td:first-child {
+        font-weight: bold;
+        text-align: left;
+      }
+
     </style>
 
 </head>
@@ -47,10 +63,12 @@
                   <p class="lead">Сравнительная таблица терминалов BGAN Explorer</p>
                   <p>Терминалы спутниковой связи с возможностью доступа к интернет серии BGAN Explorer достаточно популярны в различных сферах применения: от частных целей в поездках, до профессионального использования в корпоративных целях на локациях где нет возможности использовать сотовую связь или проводной интернет.</p>
                   <p>Линейка Explorer состоит из моделей 300,500,510 и 700. Основные их отличителичия вы можете посмотреть в таблице ниже.</p>
-                  <div class="datagrid"><table>
+                  <h3>Сравнительная таблица носимых терминалов BGAN</h3>
+
+                  <table width="1322" cellspacing="0" cellpadding="10" border="0" class="table2">
                   <thead>
                     <tr>
-                      <th>Модель</th>
+                      <th></th>
                       <th><img src="../img/blog/minibgan/300.png"> <br> BGAN Explorer 300 </th>
                       <th><img src="../img/blog/minibgan/500.jpg"> <br> BGAN Explorer 500</th>
                       <th><img src="../img/blog/minibgan/510.jpg"> <br> BGAN Explorer 510</th>
@@ -60,89 +78,328 @@
                   </thead>
                   <tbody>
                     <tr>
-                      <td>Габариты и вес:</td>
-                      <td>217 x 168mm (1.4kg)</td>
-                      <td>217 x 217mm (1.5kg)</td>
-                      <td>202 x 202 x 51,8 mm (1.4kg)</td>
-                      <td>297 х 399 х 51 mm (3.2 kg)</td>
-                      <td>332 x 279 x 54 mm  (3.2 kg)</td>
+                      <td bgcolor="#F2F2F2">Габариты и вес:</td>
+                      <td bgcolor="#F2F2F2">217 x 168mm (1.4kg)</td>
+                      <td bgcolor="#F2F2F2">217 x 217mm (1.5kg)</td>
+                      <td bgcolor="#F2F2F2">202 x 202 x 51,8 mm (1.4kg)</td>
+                      <td bgcolor="#F2F2F2">297 х 399 х 51 mm (3.2 kg)</td>
+                      <td bgcolor="#F2F2F2">332 x 279 x 54 mm  (3.2 kg)</td>
                     </tr>
                   <tr class="alt">
-                    <td>Передача данных стандартный режим:</td>
-                    <td>До 240 / 384kbps <br> (передача/приём)</td>
-                    <td>До 448 / 464kbps <br> (передача/приём)</td>
-                    <td>До 448 / 464kbps <br> (передача/приём)</td>
-                    <td>До 492kbps <br> (передача/приём)</td>
-                    <td>До 492kbps <br> (передача/приём)</td>
+                    <td bgcolor="#E9E9E9">Передача данных стандартный режим:</td>
+                    <td bgcolor="#E9E9E9">До 240 / 384kbps <br> (передача/приём)</td>
+                    <td bgcolor="#E9E9E9">До 448 / 464kbps <br> (передача/приём)</td>
+                    <td bgcolor="#E9E9E9">До 448 / 464kbps <br> (передача/приём)</td>
+                    <td bgcolor="#E9E9E9">До 492kbps <br> (передача/приём)</td>
+                    <td bgcolor="#E9E9E9">До 492kbps <br> (передача/приём)</td>
                   </tr>
                   <tr>
-                    <td>Варианты скорости Streaming:</td>
-                    <td>32, 64kbps</td>
-                    <td>32, 64, 128kbps</td>
-                    <td>32, 64, 128kbps, HDR (650 kbps)</td>
-                    <td>32, 64, 128, 256, 450kbps</td>
-                    <td>32, 64, 128, 256, 450, 650 kbps</td>
+                    <td bgcolor="#F2F2F2">Варианты скорости Streaming:</td>
+                    <td bgcolor="#F2F2F2">32, 64kbps</td>
+                    <td bgcolor="#F2F2F2">32, 64, 128kbps</td>
+                    <td bgcolor="#F2F2F2">32, 64, 128kbps, HDR (650 kbps)</td>
+                    <td bgcolor="#F2F2F2">32, 64, 128, 256, 450kbps</td>
+                    <td bgcolor="#F2F2F2">32, 64, 128, 256, 450, 650 kbps</td>
                   </tr>
                   <tr class="alt">
-                    <td>ISDN:</td>
-                    <td>Не доступен</td>
-                    <td>64kbps via USB</td>
-                    <td>64kbps via ISDN RJ-45</td>
-                    <td>64kbps via ISDN RJ-45</td>
-                    <td>64kbps via ISDN RJ-45</td>
+                    <td bgcolor="#E9E9E9">ISDN:</td>
+                    <td bgcolor="#E9E9E9">Не доступен</td>
+                    <td bgcolor="#E9E9E9">64kbps via USB</td>
+                    <td bgcolor="#E9E9E9">64kbps via ISDN RJ-45</td>
+                    <td bgcolor="#E9E9E9">64kbps via ISDN RJ-45</td>
+                    <td bgcolor="#E9E9E9">64kbps via ISDN RJ-45</td>
                   </tr>
                   <tr>
-                    <td>Голосовая связь:</td>
-                    <td>По RJ-11</td>
-                    <td>По RJ-11</td>
-                    <td>Bluetooth</td>
-                    <td>По RJ-11 или Bluetooth</td>
-                    <td>По RJ-11 (x2), Bluetooth handset or 3.1kHz audio</td>
+                    <td bgcolor="#F2F2F2">Голосовая связь:</td>
+                    <td bgcolor="#F2F2F2">По RJ-11</td>
+                    <td bgcolor="#F2F2F2">По RJ-11</td>
+                    <td bgcolor="#F2F2F2">Bluetooth</td>
+                    <td bgcolor="#F2F2F2">По RJ-11 или Bluetooth</td>
+                    <td bgcolor="#F2F2F2">По RJ-11 (x2), Bluetooth handset or 3.1kHz audio</td>
                   </tr>
                   <tr class="alt">
-                    <td>Интерфейсы:</td>
-                    <td>Стандартные интерфейсы LAN (Ethernet), mini-USB, Bluetooth, RJ11 (телефон, факс), подключение внешней антенны, вход зарядного устройства</td>
-                    <td>Стандартные интерфейсы LAN RJ-45 (Ethernet), mini-USB, Bluetooth, RJ11 (телефон, факс), подключение внешней антенны, вход зарядного устройства</td>
-                    <td>1. USB (Used for Ethernet with included USB to Ethernet adapter cable) <br> 2. Power & charge port (10-32 VDC) - Connector is 2.5 mm EIAJ RC-5320-IV</td>
-                    <td>Ethernet (RJ45) 2 порта, Встроенная точка WLAN 802.11 b/g до 54 Mbps, Телефон (RJ11) 2 порта, ISDN (RJ45 64Kbps) 2 порта, USB порт</td>
-                    <td>Ethernet (RJ45) 2 порта, Встроенная точка WLAN 802.11 b/g до 54 Mbps, Телефон (RJ11) 2 порта, ISDN (RJ45 64Kbps) 2 порта, USB порт, встроенный SIP-сервер</td>
+                    <td bgcolor="#E9E9E9">Интерфейсы:</td>
+                    <td bgcolor="#E9E9E9">Стандартные интерфейсы LAN (Ethernet), mini-USB, Bluetooth, RJ11 (телефон, факс), подключение внешней антенны, вход зарядного устройства</td>
+                    <td bgcolor="#E9E9E9">Стандартные интерфейсы LAN RJ-45 (Ethernet), mini-USB, Bluetooth, RJ11 (телефон, факс), подключение внешней антенны, вход зарядного устройства</td>
+                    <td bgcolor="#E9E9E9">1. USB (Used for Ethernet with included USB to Ethernet adapter cable) <br> 2. Power & charge port (10-32 VDC) - Connector is 2.5 mm EIAJ RC-5320-IV</td>
+                    <td bgcolor="#E9E9E9">Ethernet (RJ45) 2 порта, Встроенная точка WLAN 802.11 b/g до 54 Mbps, Телефон (RJ11) 2 порта, ISDN (RJ45 64Kbps) 2 порта, USB порт</td>
+                    <td bgcolor="#E9E9E9">Ethernet (RJ45) 2 порта, Встроенная точка WLAN 802.11 b/g до 54 Mbps, Телефон (RJ11) 2 порта, ISDN (RJ45 64Kbps) 2 порта, USB порт, встроенный SIP-сервер</td>
                   </tr>
                   <tr>
-                    <td>Защищенность от внешней среды:</td>
-                    <td>IP 54</td>
-                    <td>IP 54</td>
-                    <td>IP66</td>
-                    <td>IP 52 (терминал), IP 66 (антенна)</td>
-                    <td>IP 52 (терминал), IP 66 (антенна)</td>
+                    <td bgcolor="#F2F2F2">Защищенность от внешней среды:</td>
+                    <td bgcolor="#F2F2F2">IP 54</td>
+                    <td bgcolor="#F2F2F2">IP 54</td>
+                    <td bgcolor="#F2F2F2">IP66</td>
+                    <td bgcolor="#F2F2F2">IP 52 (терминал), IP 66 (антенна)</td>
+                    <td bgcolor="#F2F2F2">IP 52 (терминал), IP 66 (антенна)</td>
                   </tr>
                   <tr class="alt">
-                    <td>Время работы от аккумуляторной батареи:</td>
-                    <td>(Stand-by): 36 часов. В режиме передачи данных: max.: до 1.2 часов – на скорости 96 kbps, до 3.5 часов- на скорости 64 kbps</td>
-                    <td>(Stand-by): 36 часов. В режиме передачи данных: max.: до 1.2 часов – на скорости 96 kbps, до 3.5 часов- на скорости 64 kbps</td>
-                    <td>(Stand-by): 36 часов. В режиме передачи данных, max. (128 кбит.c) : в режиме передачи 2 часа 15 мин., в режиме приема 3 часа 30 мин. В режиме телефонии 4 kbps – до 3-х часов</td>
-                    <td>(Stand-by): 36 часов. В режиме передачи данных: max.: до 2.5 часов – на скорости 144 kbps, до 1.5 часов- на скорости 492 kbps. В режиме приема данных: до 3.5 часов – на скорости 492 kbps</td>
-                    <td>(Stand-by): 36 часов. В режиме передачи данных: max.: до 2.5 часов – на скорости 144 kbps, до 1.5 часов- на скорости 492 kbps. В режиме приема данных: до 3.5 часов – на скорости 492 kbps</td>
+                    <td bgcolor="#E9E9E9">Время работы от аккумуляторной батареи:</td>
+                    <td bgcolor="#E9E9E9">(Stand-by): 36 часов. В режиме передачи данных: max.: до 1.2 часов – на скорости 96 kbps, до 3.5 часов- на скорости 64 kbps</td>
+                    <td bgcolor="#E9E9E9">(Stand-by): 36 часов. В режиме передачи данных: max.: до 1.2 часов – на скорости 96 kbps, до 3.5 часов- на скорости 64 kbps</td>
+                    <td bgcolor="#E9E9E9">(Stand-by): 36 часов. В режиме передачи данных, max. (128 кбит.c) : в режиме передачи 2 часа 15 мин., в режиме приема 3 часа 30 мин. В режиме телефонии 4 kbps – до 3-х часов</td>
+                    <td bgcolor="#E9E9E9">(Stand-by): 36 часов. В режиме передачи данных: max.: до 2.5 часов – на скорости 144 kbps, до 1.5 часов- на скорости 492 kbps. В режиме приема данных: до 3.5 часов – на скорости 492 kbps</td>
+                    <td bgcolor="#E9E9E9">(Stand-by): 36 часов. В режиме передачи данных: max.: до 2.5 часов – на скорости 144 kbps, до 1.5 часов- на скорости 492 kbps. В режиме приема данных: до 3.5 часов – на скорости 492 kbps</td>
                   </tr>
                   <tr>
-                    <td>Ориентировочная стоимость: <br> (уточняйте актуальную)</td>
-                    <td>3000 $</td>
-                    <td>2800 $</td>
-                    <td>3100 $</td>
-                    <td>5000 $</td>
-                    <td>6100 $</td>
+                    <td bgcolor="#F2F2F2">Ориентировочная стоимость: <br> (уточняйте актуальную)</td>
+                    <td bgcolor="#F2F2F2">3000 $</td>
+                    <td bgcolor="#F2F2F2">2800 $</td>
+                    <td bgcolor="#F2F2F2">3100 $</td>
+                    <td bgcolor="#F2F2F2">5000 $</td>
+                    <td bgcolor="#F2F2F2">6100 $</td>
                   </tr>
                   <tr class="alt">
-                    <td>Ссылка на подробное описание:</td>
-                    <td><a href="../BGAN-Explorer-300.php" target="_blank">BGAN Explorer 300</a></td>
-                    <td><a href="../BGAN-Explorer-500.php" target="_blank">BGAN Explorer 500</a></td>
-                    <td><a href="../BGAN-Explorer-510.php" target="_blank">BGAN Explorer 510</a></td>
-                    <td><a href="../BGAN-Explorer-700.php" target="_blank">BGAN Explorer 700</a></td>
-                    <td><a href="../BGAN-Explorer-710.php" target="_blank">BGAN Explorer 710</a></td>
+                    <td bgcolor="#E9E9E9">Ссылка на подробное описание:</td>
+                    <td bgcolor="#E9E9E9"><a href="../BGAN-Explorer-300.php" target="_blank">BGAN Explorer 300</a></td>
+                    <td bgcolor="#E9E9E9"><a href="../BGAN-Explorer-500.php" target="_blank">BGAN Explorer 500</a></td>
+                    <td bgcolor="#E9E9E9"><a href="../BGAN-Explorer-510.php" target="_blank">BGAN Explorer 510</a></td>
+                    <td bgcolor="#E9E9E9"><a href="../BGAN-Explorer-700.php" target="_blank">BGAN Explorer 700</a></td>
+                    <td bgcolor="#E9E9E9"><a href="../BGAN-Explorer-710.php" target="_blank">BGAN Explorer 710</a></td>
                   </tr>
                   </tbody>
                   </table></div>
                   <br>
-                  <p>Если у вас есть какие-либо вопросы касательно спутниковой связи, или вам необходимо подобрать решение — <a href="../contact.php">свяжитесь с нами</a> любым удобным образом и мы обязательно вам поможем!</p>
+                  <br>
+            </div>
+
+            <div class="col-ld-12">
+              <h3>Сравнение терминалов BGAN In-Motion с возможностью работы в движении</h3>
+              <p>Данный вид терминалов используется для установки на подвижный транспорт с необходимостью использовать спутниковый интернет в автомобиле и может использоваться в движении на скорости до 150-200 км/ч. Также, данные терминалы используются как решение для мобильного офиса.</p>
+
+              <table width="1322" cellspacing="0" cellpadding="10" border="0" class="table2">
+              <tbody>
+              <tr>
+                <td width="151">&nbsp;</td>
+
+                <td width="156" bgcolor="#FFFFFF" align="center" class="z-short">
+                  <a href="/bgan-explorer-325.php"><img width="108" height="108" border="0" alt="Explorer 325" src="/img/blog/bgan/Explorer_325_Icon94.png" /></a><br />
+                  <a href="/bgan-explorer-325.php">Explorer 325</a>
+                </td>
+
+                <td width="165" bgcolor="#FFFFFF" align="center" class="z-short">
+                  <a href="#"><img width="108" height="108" border="0" alt="Explorer 727" src="/img/blog/bgan/Explorer_727_Icon84.png" /></a><br />
+                  <a href="#">Explorer 727</a></td>
+
+                <td width="162" bgcolor="#FFFFFF" align="center" class="z-short">
+                  <a href="/hughes-9450.php"><img width="108" height="108" border="0" alt="Hughes 9450" src="/img/blog/bgan/Hughes_9450_Icon32.png" /></a><br />
+                  <a href="/hughes-9450.php">Hughes 9450</a>
+                </td>
+
+                <td width="188" bgcolor="#FFFFFF" align="center" class="z-short">
+                  <a href="#"></a><a href="#"><img src="/img/blog/bgan/MCD-4800_Icon22.png" alt="MCD-4800" width="108" height="108" /></a><br />
+                  <a href="#">MCD-4800 The "Football"</a>
+                </td>
+
+              </tr>
+
+              <tr>
+                <td bgcolor="#F2F2F2" align="left" class="z-short">Стоимость</td>
+                <td bgcolor="#F2F2F2" class="z-short">~ $8,900</td>
+                <td bgcolor="#F2F2F2" class="z-short">~ $18,300</td>
+                <td bgcolor="#F2F2F2" class="z-short">~ $9,900</td>
+                <td bgcolor="#F2F2F2" class="z-short">~ $15,300</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#E9E9E9" align="left" class="z-short">Скорость интернет</td>
+                <td bgcolor="#E9E9E9" class="z-short">До 448 Kbps</td>
+                <td bgcolor="#E9E9E9" class="z-short">До 492 Kbps</td>
+                <td bgcolor="#E9E9E9" class="z-short">До 464 Kbps</td>
+                <td bgcolor="#E9E9E9" class="z-short">До 464 Kbps</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#F2F2F2" align="left" class="z-short">Wi-Fi</td>
+                <td bgcolor="#F2F2F2" class="z-short">Нет</td>
+                <td bgcolor="#F2F2F2" class="z-short">Нет</td>
+                <td bgcolor="#F2F2F2" class="z-short">Wi-Fi B</td>
+                <td bgcolor="#F2F2F2" class="z-short">Wi-Fi B</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#E9E9E9" align="left" class="z-short">Handset  Phone</td>
+                <td bgcolor="#E9E9E9" class="z-short">Не в комплекте</td>
+                <td bgcolor="#E9E9E9" class="z-short">Не в комплекте</td>
+                <td bgcolor="#E9E9E9" class="z-short">Не в комплекте</td>
+                <td bgcolor="#E9E9E9" class="z-short">Не в комплекте</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#F2F2F2" align="left" class="z-short">Аналогвый телефон</td>
+                <td bgcolor="#F2F2F2" class="z-short">Совместим</td>
+                <td bgcolor="#F2F2F2" class="z-short">Совместим</td>
+                <td bgcolor="#F2F2F2" class="z-short">Совместим</td>
+                <td bgcolor="#F2F2F2" class="z-short">Совместим</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#E9E9E9" align="left" class="z-short">SMS</td>
+                <td bgcolor="#E9E9E9" class="z-short">+</td>
+                <td bgcolor="#E9E9E9" class="z-short">+</td>
+                <td bgcolor="#E9E9E9" class="z-short">+</td>
+                <td bgcolor="#E9E9E9" class="z-short">+</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#F2F2F2" align="left" class="z-short">Интерфейсы передачи данных</td>
+                <td bgcolor="#F2F2F2" class="z-short">Ethernet - 2 RJ45 порта</td>
+                <td bgcolor="#F2F2F2" class="z-short">Ethernet - 4 RJ45 порта</td>
+                <td bgcolor="#F2F2F2" class="z-short">Ethernet 4 порта w/POE</td>
+                <td bgcolor="#F2F2F2" class="z-short">Ethernet 1 порт w/POE</td>
+              </tr>
+
+              <tr>
+                <td height="24" bgcolor="#E9E9E9" align="left" class="z-short">Телефонный интрефейс</td>
+                <td bgcolor="#E9E9E9" class="z-short">1 RJ11</td>
+                <td bgcolor="#E9E9E9" class="z-short">1 RJ11</td>
+                <td bgcolor="#E9E9E9" class="z-short">1 RJ11</td>
+                <td bgcolor="#E9E9E9" class="z-short">1 RJ11</td>
+              </tr>
+
+              <tr>
+                <td height="24" bgcolor="#F2F2F2" align="left" class="z-short">ISDN порт</td>
+                <td bgcolor="#F2F2F2" class="z-short">Нет</td>
+                <td bgcolor="#F2F2F2" class="z-short">1 RJ45</td>
+                <td bgcolor="#F2F2F2" class="z-short">1 RJ45</td>
+                <td bgcolor="#F2F2F2" class="z-short">Доступен</td>
+              </tr>
+
+              <tr>
+                <td height="24" bgcolor="#E9E9E9" align="left" class="z-short">Fax порт</td>
+                <td bgcolor="#E9E9E9" class="z-short">Нет</td>
+                <td bgcolor="#E9E9E9" class="z-short">1 RJ11</td>
+                <td bgcolor="#E9E9E9" class="z-short">1 RJ11</td>
+                <td bgcolor="#E9E9E9" class="z-short">Доступен</td>
+              </tr>
+
+              <tr>
+                <td height="24" bgcolor="#F2F2F2" align="left" class="z-short">Отдельный GPS порт</td>
+                <td bgcolor="#F2F2F2" class="z-short">-</td>
+                <td bgcolor="#F2F2F2" class="z-short">-</td>
+                <td bgcolor="#F2F2F2" class="z-short">-</td>
+                <td bgcolor="#F2F2F2" class="z-short">-</td>
+              </tr>
+
+              <tr>
+                <td height="24" bgcolor="#E9E9E9" align="left" class="z-short">Питание</td>
+                <td bgcolor="#E9E9E9" class="z-short">12 Volt <br />
+                (10.5 to 32 Volt DC)</td>
+                <td bgcolor="#E9E9E9" class="z-short">12 Volt <br />
+                (10.5 to 32 Volt DC)</td>
+                <td bgcolor="#E9E9E9" class="z-short">12 Volt<br />
+                (10.5 to 24 Volt DC)</td>
+                <td bgcolor="#E9E9E9" class="z-short">Аккумулятор + <br />
+                12 Volt</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#F2F2F2" align="left" class="z-short">Размер антенны</td>
+                <td bgcolor="#F2F2F2" class="z-short">350 x 120 мм</td>
+                <td bgcolor="#F2F2F2" class="z-short"> 152 x 477 мм</td>
+                <td bgcolor="#F2F2F2" class="z-short">252 x 119 мм</td>
+                <td bgcolor="#F2F2F2" class="z-short"> 432 x 349 x 171 мм </td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#E9E9E9" align="left" class="z-short">Размер модема</td>
+                <td bgcolor="#E9E9E9" class="z-short">231 x 278 x 41 мм</td>
+                <td bgcolor="#E9E9E9" class="z-short"> 42.5 x 246 x 270 мм</td>
+                <td bgcolor="#E9E9E9" class="z-short">46 x 281 x 234 мм<br /></td>
+                <td bgcolor="#E9E9E9" class="z-short">Включен в кейс</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#F2F2F2" align="left" class="z-short">Вес</td>
+                <td bgcolor="#F2F2F2" class="z-short">4.4 кг Антенна<br />
+                2.4 кг Модем</td>
+                <td bgcolor="#F2F2F2" class="z-short">6 кг Антенна<br />
+                2.5 кг Модем</td>
+                <td bgcolor="#F2F2F2" class="z-short">2.3 кг Антенна<br />
+                2.0 кг Модем</td>
+                <td bgcolor="#F2F2F2" class="z-short">11.46 кг </td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#E9E9E9" align="left" class="z-short">Диапазон рабочих <br> температур</td>
+                <td bgcolor="#E9E9E9" class="z-short"> -25° до +55°C</td>
+                <td bgcolor="#E9E9E9" class="z-short"> -25° до +55°C</td>
+                <td bgcolor="#E9E9E9" class="z-short"> -25° C до +55°</td>
+                <td bgcolor="#E9E9E9" class="z-short"> -25° C до +55° </td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#F2F2F2" align="left" class="z-short">Класс защиты</td>
+                <td bgcolor="#F2F2F2" class="z-short">IP 56 Антенна<br />
+                IP 31 Модем</td>
+                <td bgcolor="#F2F2F2" class="z-short">IP 56 Антенна<br />
+                IP 31 Модем</td>
+                <td bgcolor="#F2F2F2" class="z-short">IP 56 Антенна<br />
+                IP 54 Модем</td>
+                <td bgcolor="#F2F2F2" class="z-short">IP 66 в закрытом состоянии</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#E9E9E9" align="left" class="z-short">Влажность</td>
+                <td bgcolor="#E9E9E9" class="z-short">95% RH при 40° C</td>
+                <td bgcolor="#E9E9E9" class="z-short">95% NC при +40°C</td>
+                <td bgcolor="#E9E9E9" class="z-short">95% RH при 40° C</td>
+                <td bgcolor="#E9E9E9" class="z-short">95% RH при 40° C</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#F2F2F2" align="left" class="z-short">Скорости стриминга</td>
+                <td bgcolor="#F2F2F2" class="z-short">32, 64, 128 Kbps</td>
+                <td bgcolor="#F2F2F2" class="z-short">32, 64, 128, 256 Kbps<br />
+                450 Kbps X-Stream</td>
+                <td bgcolor="#F2F2F2" class="z-short">32, 64, 128 Kbps</td>
+                <td bgcolor="#F2F2F2" class="z-short">32, 64, 128 Kbps</td>
+              </tr>
+
+              <tr>
+                <td bgcolor="#E9E9E9" align="left" class="z-short">Голосовая почта</td>
+                <td bgcolor="#E9E9E9" class="z-short">+</td>
+                <td bgcolor="#E9E9E9" class="z-short">+</td>
+                <td bgcolor="#E9E9E9" class="z-short">+</td>
+                <td bgcolor="#E9E9E9" class="z-short">+</td>
+              </tr>
+
+              </tbody>
+              <tfoot> 
+                <tr>
+                <td bgcolor="#F2F2F2" align="left"><span class="BoldHeadWhite">Брошюра</span></td>
+
+                <td bgcolor="#F2F2F2" class="BoldHeadWhite">  
+                  <a href="/files/Explorer_325_Brochure_Specifications.pdf" target="_blank" class="Button_1 BtnBlock ">
+                  <img src="/img/blog/bgan/pdf-small3icon.jpg" alt="pdf" width="11" height="11" border="0" />
+                  Explorer 325
+                  </a>
+                </td>
+
+                <td bgcolor="#F2F2F2" class="BoldHeadWhite">  
+                  <a href="/files/BGAN_Explorer_727_Specifications.pdf" target="_blank" class="Button_1 BtnBlock ">
+                  <img src="/img/blog/bgan/pdf-small3icon.jpg" alt="pdf" width="11" height="11" border="0" />
+                  Explorer 727</a>
+                </td>
+
+                <td bgcolor="#F2F2F2" class="BoldHeadWhite">  
+                  <a href="/files/Hughes_9450_BGAN_Brochure.pdf" target="_blank" class="Button_1 BtnBlock ">
+                  <img src="/img/blog/bgan/pdf-small3icon.jpg" alt="pdf" width="11" height="11" border="0" />
+                  Hughes 9450</a>
+                </td>
+
+                <td bgcolor="#F2F2F2" class="BoldHeadWhite">  
+                  <a href="/files/MCD-4800_BGAN_Terminal_Brochure.pdf" target="_blank" class="Button_1 BtnBlock ">
+                  <img src="/img/blog/bgan/pdf-small3icon.jpg" alt="pdf" width="11" height="11" border="0" />
+                  MCD-4800
+                  </a>
+                </td>
+                </tr>
+              </tfoot>
+              </table>
+              <br>
+              <br>
+              <p>Если у вас есть какие-либо вопросы касательно спутниковой связи, или вам необходимо подобрать решение — <a href="../contact.php">свяжитесь с нами</a> любым удобным образом и мы обязательно вам поможем!</p>
             </div>
            
        </div>

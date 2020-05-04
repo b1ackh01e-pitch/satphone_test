@@ -94,7 +94,7 @@
                         <h3 class="panel-title">Купить</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup> 9300<sup></sup></span>
+                        <span class="price"><sup>$</sup> 8900<sup></sup></span>
                         <span class="period"><b>Уточняйте актуальную цену.</b> Из-за сезонности спроса на подобное оборудование и различных поставщиков, иногда цена может ощутимо меняться в меньшую сторону.</span>
                     </div>
                     <ul class="list-group">
