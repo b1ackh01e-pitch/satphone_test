@@ -184,48 +184,55 @@
                     </div>
                     <div class="tab-pane fade" id="service-three">
                         <h4>Контрактные тарифы</h4>
-                        <p>Минимальный срок контракта — 6 месяцев
                         </p>
                         <br>
 						<table class="bordered" align='center' width='80%'>
 						<tr>
-							<td>Активация контракта</td>        
-							<td>50 $ </td>
+							<td>Активация контракта + сим-карта</td>        
+							<td>60$ </td>
 						</tr>       
 						<tr>
 							<td>Ежемесячная абонплата</td>        
-							<td>19 $ </td>
+							<td>65 $ </td>
+						</tr>
+						<tr>
+							<td>Доступно на счету из абонплаты</td>        
+							<td>22.20 $ </td>
 						</tr>   
 						<tr>
-							<td>Звонки внутри сети Thuraya</td>        
-							<td>1,05 $ </td>
+							<td>Звонки внутри сети Thuraya, за мин</td>        
+							<td>1,13 $ </td>
 						</tr>   
 						<tr>
-							<td>Исходящие в зону Nova</td>        
-							<td>1,7 $ </td>
+							<td>Исходящие из Зоны 1, за мин</td>        
+							<td>1.71 $ </td>
+						</tr>
+						<tr>
+							<td>Исходящие из Зоны 2, за мин</td>        
+							<td>5.81 $ </td>
 						</tr>   
 						<tr>
-							<td>Исходящие вне зоны Nova</td>        
-							<td>5,98 $ </td>
+							<td>Исходящие из Зоны 3, за мин</td>        
+							<td>9.33 $ </td>
 						</tr>   
 						<tr>
 							<td>SMS</td>        
-							<td>0,6 $ </td>
-						</tr>   
+							<td>0,57 $ </td>
+						</tr> 
+						<tr>
+							<td>GmPRs, за МБ</td>        
+							<td>3.60 $ </td>
+						</tr>
 						<tr>
 							<td>Все входящие</td>        
 							<td>Бесплатно </td>
 						</tr>   
 						</table>
-						<br>
-						<ul>
-						<b>При заключении контракта необходимо предоставить: </b>
-						<li>паспортные данные</li>
-						<li>номер банковской карты с которой ежемесячно будет сниматься абонплата </li>
-						<li>заполнить контрактную форму</li>
 						</ul>
 						<br>
-						<p class="lead">Страны NOVA Thuraya:</p><p> Albania, Andorra, Armenia, Austria, Azerbaijan, Bangladesh,  Belarus, Belgium, Bhutan, Bosnia Herzegovina, Bulgaria, Burundi,  Cameroon, Croatia, Cyprus, Czech Republic, Denmark, Eritrea, Estonia, Finland, France, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Guinea, Guinea-Equatorial, Guinea-Bissau, Hungary, Iceland, Ireland, Italy, Jordan, Kazakhstan, Kyrgyzstan, Latvia, Liberia, Liechtenstein, Lithuania, Luxembourg, Macedonia, Malawi, Mali, Malta, Mauritania, Moldova, Monaco, Montenegro, Morocco, Mozambique, Nepal, Netherlands, Norway, Oman, Poland, Portugal, Romania, RwandaSenegal, Serbia, Sierra Leone, Slovakia, Slovenia, Somalia, Spain, Sweden, Switzerland, Syria, Tajikistan, Tunisia, Turkey, Turkmenistan,	Uganda, Ukraine, United Kingdom, Uzbekistan.</p>
+						<p class="lead">Направления Зоны 1:</p><p> Afghanistan, Alaska, Albania, Algeria, Andorra, Angola, Anguilla, Antigua, Argentina, Armenia, Aruba, Australia, Austria, Azerbaijan, Bahamas, Bahrain, Bangladesh, Barbados, Belarus, Belgium, Belize, Benin, Bermuda, Bhutan, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei, Bulgaria, Burkina Faso, Burundi, Cambodia, Cameroon, Canada, Canary Is., Cape Verde, Cayman, Central African Republic, Chad, Chile, China, Christmas Is., Colombia, Comoros, Congo B., Costa Rica, Cote d'Ivoire, Croatia, Cyprus, Czech Republic, Denmark, Djibouti, Dominica, Dominican Republic, Ecuador, Egypt, El Salvador, Equatorial Guinea, Eritrea, Estonia, Ethiopia, Faeroe Islands, Falkland Islands, Fiji, Finland, France, French Guyana, French Polynesia, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Grenada, Guadeloupe, Guam, Guatemala, Guinea, Guinea Bissau, Guyana, Haiti, Hawaii, Honduras, Hong Kong, Hungary, Iceland, India, Indonesia, Iran, Iraq, Ireland, Italy, Jamaica, Japan, Jordan, Kazakhstan, Kenya, Korea North, Korea South, Kosovo, Kuwait, Kyrgyzstan, Laos, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Macau, Macedonia, Madagascar, Malawi, Malaysia, Maldives, Mali, Malta, Marshall Is., Martinique, Mauritania, Mauritius, Mayotte, Mexico, Micronesia, Moldova, Monaco, Mongolia, Montenegro, Morocco, Mozambique, Myanmar, Namibia, Nepal, Netherlands, Netherlands Antilles, New Calendonia, New Zealand, Nicaragua, Niger, Nigeria, Norfolk Islands, Norway, Oman, Pakistan, Palau, Palestine, Panama, Papua New Guinea, Paraguay, Peru, Philippines, Poland, Portugal, Puerto Rico, Qatar, Reunion, Romania, Russia, Rwandese, Samoa US, San Marino, Saudi Arabia, Serbia, Senegal, Seychelles, Sierra Leone, Singapore, Slovakia, Slovenia, Somalia, South Africa, Spain, Sri Lanka, St Kitts and Nevis, St Lucia, St Pierre & Miquelon, St Vincent, Sudan, Suriname, South Sudan, Swaziland, Sweden, Switzerland, Syria, Taiwan, Tajikistan, Tanzania, Thailand, Togo, Tonga, Trinidad and Tobago, Tunisia, Turkey, Turkmenistan, Turks & Caicos, UAE, Uganda, UK, Ukraine, Uruguay, USA, Uzbekistan, Vatican, Venezuela, Vietnam, Virgin Is. UK, Virgin Is. USA, Yemen, Zaire - Congo K., Zambia, Zanzibar, Zimbabwe</p>
+						<p class="lead">Направления Зоны 2:</p><p> Cuba, East Timor, Globalstar</p>
+						<p class="lead">Направления Зоны 3:</p><p> Ascension, Australia Sat +61145, Australia Sat +61147, Cook Is., Diego Garcia, Inmarsat BGAN, Inmarsat BGAN HSD, Iridium, Kiribati, Montserrat, Nauru Is., Niue, Russia +7954, Samoa Western, Sao Tome, Solomon Is., St. Helena, Tuvalu, Vanuatu, Wallis and Futuna, Any Dialled Digits *</p>
                     </div>
                     
                     <div class="tab-pane fade" id="service-four">
