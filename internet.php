@@ -125,6 +125,17 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="mcd-4800.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/mcd-4800/mcd-prew.png" alt="">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small> <br> MCD-4800 The football </h3>
+                       <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="Thuraya-IP.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya IP/prev.jpg" alt="Турая">

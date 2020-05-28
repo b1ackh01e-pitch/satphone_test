@@ -65,6 +65,31 @@
                 </div>
                 </a>
             </div>
+
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-727.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/bgan-727/727-prew.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал для транспорта</small> <br> BGAN Explorer 727 </h3>
+                       
+                    </div>
+                </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-323.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/bgan-323/323-prew.jpg" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал для транспорта</small> <br> BGAN Explorer 323 </h3>
+                       
+                    </div>
+                </div>
+                </a>
+            </div>
+
             <div class="col-md-4 text-center">
             <a href="hughes-9450.php">
                 <div class="thumbnail">
@@ -76,16 +101,20 @@
                 </div>
                 </a>
             </div>
+
             <div class="col-md-4 text-center">
-            <a href="TranSAT-RST620.php">
+            <a href="mcd-4800.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/TranSAT RST620/prev.jpg" alt="">
+                    <img class="img-responsive" src="img/mcd-4800/mcd-prew.png" alt="">
                     <div class="caption">
-                        <h3>TranSAT RST620 Fixed Satellite Telephone</h3>
+                        <h3><small>Спутниковый терминал</small> <br> MCD-4800 The football </h3>
+                       
                     </div>
                 </div>
                 </a>
             </div>
+            
+
            </div> 
 
     </div>

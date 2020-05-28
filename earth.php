@@ -145,6 +145,17 @@
                 </a>
             </div>
            </div> 
+            <div class="col-md-4 text-center">
+            <a href="mcd-4800.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/mcd-4800/mcd-prew.png" alt="">
+                    <div class="caption">
+                        <h3><small>Спутниковый терминал</small> <br> MCD-4800 The football </h3>
+                       
+                    </div>
+                </div>
+                </a>
+            </div>
 
     </div>
     <!-- /.container -->

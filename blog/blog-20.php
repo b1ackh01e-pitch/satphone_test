@@ -178,8 +178,8 @@
                 </td>
 
                 <td width="165" bgcolor="#FFFFFF" align="center" class="z-short">
-                  <a href="#"><img width="108" height="108" border="0" alt="Explorer 727" src="/img/blog/bgan/Explorer_727_Icon84.png" /></a><br />
-                  <a href="#">Explorer 727</a></td>
+                  <a href="/BGAN-Explorer-727.php"><img width="108" height="108" border="0" alt="Explorer 727" src="/img/blog/bgan/Explorer_727_Icon84.png" /></a><br />
+                  <a href="/BGAN-Explorer-727.php">Explorer 727</a></td>
 
                 <td width="162" bgcolor="#FFFFFF" align="center" class="z-short">
                   <a href="/hughes-9450.php"><img width="108" height="108" border="0" alt="Hughes 9450" src="/img/blog/bgan/Hughes_9450_Icon32.png" /></a><br />
@@ -187,8 +187,8 @@
                 </td>
 
                 <td width="188" bgcolor="#FFFFFF" align="center" class="z-short">
-                  <a href="#"></a><a href="#"><img src="/img/blog/bgan/MCD-4800_Icon22.png" alt="MCD-4800" width="108" height="108" /></a><br />
-                  <a href="#">MCD-4800 The "Football"</a>
+                  <a href="/mcd-4800.php"><img src="/img/blog/bgan/MCD-4800_Icon22.png" alt="MCD-4800" width="108" height="108" /></a><br />
+                  <a href="/mcd-4800.php">MCD-4800 The "Football"</a>
                 </td>
 
               </tr>
