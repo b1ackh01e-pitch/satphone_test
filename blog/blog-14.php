@@ -158,8 +158,8 @@
                       <tbody>
                         <tr>
                           <td class="green">Абонплата (за каждый аппарат):</td>
-                          <td class="grey">130$/месяц</td>
-                          <td class="green">90$/месяц</td>
+                          <td class="grey">150$/месяц</td>
+                          <td class="green">100$/месяц</td>
                         </tr>
 
                         <tr>
@@ -202,7 +202,7 @@
 
                         <tr>
                           <td class="green">L</td>
-                          <td class="grey">500$</td>
+                          <td class="grey">600$</td>
                           <td class="green">750 000</td>
                         </tr>
 
@@ -214,7 +214,7 @@
 
                         <tr>
                           <td class="green">XXL</td>
-                          <td class="grey">2500$</td>
+                          <td class="grey">3000$</td>
                           <td class="green">2 250 000</td>
                         </tr>
 
