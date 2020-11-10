@@ -77,6 +77,17 @@
             </div>
 
             <div class="col-md-4 text-center">
+            <a href="rst520.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/acc/thuraya_ant_prew.jpg" alt="Thuraya antenna">
+                    <div class="caption">
+                        <h3><small>Пассивная магнитная</small> <br>антенна Thuraya</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+
+            <div class="col-md-4 text-center">
             <a href="pelican-case.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/acc/pelican-1.jpg" alt="pelican case">
