@@ -77,7 +77,7 @@
             </div>
 
             <div class="col-md-4 text-center">
-            <a href="rst520.php">
+            <a href="thuraya_antenna.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/acc/thuraya_ant_prew.jpg" alt="Thuraya antenna">
                     <div class="caption">
