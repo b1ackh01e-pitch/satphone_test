@@ -1,5 +1,4 @@
 <form action="mailer/product.php" method="post">
-	<input type="hidden" name="subject" value="Заказ Satphone" />
 	<input type="hidden" name="tovar" value="">
 	<input type="hidden" name="tovar_url" value="">
 	<div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="ModalLabel" aria-hidden="true">

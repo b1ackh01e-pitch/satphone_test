@@ -108,26 +108,24 @@ a{
         <div class="row">
             <div class="col-md-8">
                 <h3>Обратная связь</h3>
-                <form action="https://formspree.io/a.bub@me.com" method="POST">
-                <input type="hidden" name="_next" value="http://satphone.com.ua/done-zvonok.php" />
-                <input type="hidden" name="_subject" value="Обратная связь" />
+                <form action="mailer/contact.php" method="POST">
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Имя:</label>
-                            <input type="text" name="name" class="form-control" id="name" required data-validation-required-message="Ваше имя">
+                            <input type="text" name="u_name" class="form-control" id="name" required data-validation-required-message="Ваше имя">
                             <p class="help-block"></p>
                         </div>
                     </div>
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Номер телефона:</label>
-                            <input type="text" name="tel" class="form-control" id="phone" required data-validation-required-message="Ваш номер телефона">
+                            <input type="text" name="u_tel" class="form-control" id="phone" required data-validation-required-message="Ваш номер телефона">
                         </div>
                     </div>
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Email:</label>
-                            <input type="email" name="email" class="form-control" id="email" required data-validation-required-message="Ваш контактный Email">
+                            <input type="email" name="u_email" class="form-control" id="email" required data-validation-required-message="Ваш контактный Email">
                         </div>
                     </div>
                     <div class="control-group form-group">
