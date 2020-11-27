@@ -267,3 +267,12 @@ header.carousel .fill {
   font-size: 15px;
   color: #6d6d6d;
 }
+
+.navbar-brand {
+  padding: 5px 15px;
+}
+
+.navbar-inverse {
+  background-color: #122538;
+  border-color: #122538;
+}
