@@ -109,6 +109,7 @@ a{
             <div class="col-md-8">
                 <h3>Обратная связь</h3>
                 <form action="mailer/contact.php" method="POST">
+                	<input id="check" name="check" type="hidden" value="" />
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Имя:</label>
@@ -136,7 +137,7 @@ a{
                     </div>
                     <div id="success"></div>
                     <!-- For success/fail messages -->
-                    <button type="submit" value="Send" class="btn btn-primary">Отправить</button>
+                    <button type="submit" value="Send" class="btn btn-primary" onclick="document.getElementById('check').value ='antispamsat';">Отправить</button>
                 </form>
             </div>
 

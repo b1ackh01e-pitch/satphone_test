@@ -1,4 +1,5 @@
 <?php
+if ($_POST['check'] != 'antispamsat') exit('Spam decected');
 
 
 $u_name = $_POST['u_name'];
