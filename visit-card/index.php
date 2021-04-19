@@ -98,9 +98,9 @@
                <p><img src="/img/visit-card/phone.png" width="20px"> <a href="tel:+380934090964"> +38 093 409 09 64</a></p>
                <p><img src="/img/visit-card/phone.png" width="20px"> <a href="tel:+380502399497"> +38 050 239 94 97</a></p>
                <p><img src="/img/visit-card/email.png" width="20px"> <a href="mailto:ab@satphone.com.ua"> ab@satphone.com.ua</a></p>
-               <p class="viber"><img src="/img/visit-card/viber.png" width="20px" style="border-radius: 4px;"> <a class="button">Viber</a></p>
-               <p class="whatsapp"><img src="/img/visit-card/whatsapp.png" width="20px"> <a class="button">WhatsApp</a></p>
-               <p class="telegram"><img src="/img/visit-card/telegram.png" width="20px"> <a class="button">Telegram</a></p>
+               <p class="viber"><img src="/img/visit-card/viber.png" width="20px" style="border-radius: 4px;"> <a href="viber://chat?number=%2B380934090964">Viber</a></p>
+               <p class="whatsapp"><img src="/img/visit-card/whatsapp.png" width="20px"> <a href="https://wa.me/380934090964" >WhatsApp</a></p>
+               <p class="telegram"><img src="/img/visit-card/telegram.png" width="20px"> <a href="tg://resolve?domain=SatphoneUa">Telegram</a></p>
            </div>
         </div>
 
