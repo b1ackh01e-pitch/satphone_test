@@ -1,6 +1,7 @@
 <form action="mailer/product.php" method="post">
 	<input type="hidden" name="tovar" value="">
 	<input type="hidden" name="tovar_url" value="">
+	<input id="check" name="check" type="hidden" value="" />
 	<div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="ModalLabel" aria-hidden="true">
 		<div class="modal-dialog">
 			<div class="modal-content">
@@ -33,7 +34,7 @@
 					</div>
 				</div>
 				<div class="modal-footer">
-					<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
+					<button type="submit" onclick="document.getElementById('check').value ='antispamsat';" class="btn btn-primary" type="submit" value="Отправить">Отправить</button>
 				</div>
 			</div>
 		</div>

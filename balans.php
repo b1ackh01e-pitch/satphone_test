@@ -90,8 +90,9 @@
 				</div>
 				<div class="form-group">
 					<input type="email" class="form-control" name="u_mail" placeholder="Ваш email">
+					<input id="check" name="check" type="hidden" value="" />
 				</div>
-					<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Заказать</button>
+					<button onclick="document.getElementById('check').value ='antispamsat';" type="submit" class="btn btn-primary" type="submit" value="Отправить">Заказать</button>
 				</div>
 			</div>
 		</div>

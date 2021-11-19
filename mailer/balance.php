@@ -1,4 +1,5 @@
 <?php
+if ($_POST['check'] != 'antispamsat') exit('Spam decected');
 
 $subject = $_POST['subject'];
 $tovar = $_POST['tovar'];

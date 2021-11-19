@@ -50,6 +50,7 @@
 		     <input type="hidden" name="subject" value="Активация Satphone" />
 		     <input type="hidden" name="tovar" value="">
 			 <input type="hidden" name="tovar_url" value="">
+			 <input id="check" name="check" type="hidden" value="" />
 				<div class="col-lg-act" style="background-image:url(img/activation-background.jpg); border-radius: 4px;">      
 					<div class="col-md-4-me text-center">
 		 
@@ -106,7 +107,7 @@
 						    Я оплачивал ваучер и активацию
 						  </label>
 						</div>
-							<button type="submit" class="btn btn-primary" type="submit" value="Отправить">Заказать</button>
+							<button type="submit" onclick="document.getElementById('check').value ='antispamsat';" class="btn btn-primary" type="submit" value="Отправить">Заказать</button>
 						</div>
 					</div>
 				</div>
