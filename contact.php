@@ -108,8 +108,7 @@ a{
         <div class="row">
             <div class="col-md-8">
                 <h3>Обратная связь</h3>
-                <form action="mailer/contact.php" method="POST">
-                	<input id="check" name="check" type="hidden" value="" />
+                <form action="https://formspree.io/f/xjvjndap" method="POST">
                     <div class="control-group form-group">
                         <div class="controls">
                             <label>Имя:</label>
@@ -137,7 +136,7 @@ a{
                     </div>
                     <div id="success"></div>
                     <!-- For success/fail messages -->
-                    <button type="submit" value="Send" class="btn btn-primary" onclick="document.getElementById('check').value ='antispamsat';">Отправить</button>
+                    <button type="submit" value="Send" class="btn btn-primary">Отправить</button>
                 </form>
             </div>
 
