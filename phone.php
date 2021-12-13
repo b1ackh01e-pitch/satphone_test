@@ -115,7 +115,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/9575 Extreme/ptt-prev.jpeg" alt="спутниковый телефон iridium ptt">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон + рация</small> <br> Iridium 9575 PTT </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон + рация</small> <br> Iridium 9575 PTT </h3>
                     </div>
                 </div>
                 </a>
@@ -135,7 +135,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/x5/prew.png" alt="thuraya x5">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый смартфон</small> <br> Thuraya X5 Touch</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый смартфон</small> <br> Thuraya X5 Touch</h3>
                     </div>
                 </div>
                 </a>
@@ -175,7 +175,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/thuraya xt pro/prev.jpeg" alt="thuraya xt pro">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO </h3>
                     </div>
                 </div>
                 </a>
