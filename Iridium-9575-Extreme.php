@@ -124,7 +124,7 @@
                         <span class="period"></span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item"><b>Сим-ката в подарок</b></li>
+                        <li class="list-group-item"><b>Сим-карта в подарок</b></li>
                         <li class="list-group-item"><b>300 минут эфирного времени</b></li>
                         <li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
