@@ -99,7 +99,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body" itemprop="offers">
-                        <span class="price" itemprop="price" content="1700.00"><sup></sup>1700<sup itemprop="priceCurrency" content="USD">$</sup></span>
+                        <span class="price" itemprop="price" content="1700.00"><sup></sup>1800<sup itemprop="priceCurrency" content="USD">$</sup></span>
                         <span class="period"><strong>Анонимное подключение в АОЭ</strong></span>
                     </div>
                     <ul class="list-group">

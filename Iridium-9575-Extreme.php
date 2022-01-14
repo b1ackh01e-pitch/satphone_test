@@ -101,7 +101,7 @@
                         <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body" itemprop="offers">
-                        <span class="price" itemprop="price" content="1500.00"><sup></sup>1600<sup itemprop="priceCurrency" content="USD">$</sup></span>
+                        <span class="price" itemprop="price" content="1500.00"><sup></sup>1650<sup itemprop="priceCurrency" content="USD">$</sup></span>
                         <span class="period"><strong>Анонимное подключение в США</strong></span>
                     </div>
                     <ul class="list-group">
@@ -120,7 +120,7 @@
                         <h3 class="panel-title"><span class="label label-success">Полный набор</span> <br> <br> <b>Iridium 9575 + 300 min</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>2300<sup>$</sup></span>
+                        <span class="price"><sup></sup>2350<sup>$</sup></span>
                         <span class="period"></span>
                     </div>
                     <ul class="list-group">
