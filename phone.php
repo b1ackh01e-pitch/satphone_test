@@ -165,7 +165,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/xt-pro-dual/prew.png" alt="thuraya xt pro dual">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ 5 дней</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
                     </div>
                 </div>
                 </a>
@@ -195,7 +195,7 @@
                  <div class="thumbnail">
                 <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
                 <div class="caption">
-                    <h3><small><span class="label label-success">В наличии</span><br>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
+                    <h3><small><span class="label label-default">Снят с производства</span><br>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
                 </div>
                 </div>
                 </a>
