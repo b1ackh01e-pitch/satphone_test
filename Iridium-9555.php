@@ -94,7 +94,7 @@
                         <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body" itemprop="offers">
-                        <span class="price" itemprop="price" content="1200.00"><sup></sup>1300<sup itemprop="priceCurrency" content="USD">$</sup></span>
+                        <span class="price" itemprop="price" content="1350.00"><sup></sup>1350<sup itemprop="priceCurrency" content="USD">$</sup></span>
                         <span class="period"><b>Анонимное подключение в США</b></span>
                     </div>
                     <ul class="list-group">
