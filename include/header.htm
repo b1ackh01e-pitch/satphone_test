@@ -131,8 +131,23 @@
             <!-- /.navbar-collapse -->
         </div>
         <!-- /.container -->
-        <div class="head-line"><button type="button" class="btn btn-primary btn-sm" data-toggle="modal" data-target="#zvonok"><i class="fa fa-comments-o"></i> Бесплатная консультация</button></div>
+        <!-- <div class="head-line"><button type="button" class="btn btn-primary btn-sm" data-toggle="modal" data-target="#zvonok"><i class="fa fa-comments-o"></i> Бесплатная консультация</button></div> -->
+
     </nav>
+    <div class="nothingAtAll"><span>Оборудования нет в наличии. Предзаказы будут приниматься с 1 февраля. Срок поставки 2 недели.</span></div>
+
+    <style>
+        .nothingAtAll {
+            color: white;
+            position: relative;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .nothingAtAll span {
+            color: red;
+            font-size: 19px;
+        }
+    </style>
 
     <form action="mailer/product.php" method="post">
       <input type="hidden" name="subject" value="Обратный звонок Satphone" />

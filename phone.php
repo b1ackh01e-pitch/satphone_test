@@ -84,7 +84,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/IsatPhone2/prev.jpg" alt="спутниковый телефон inmarsat isatphone">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br>Inmarsat IsatPhone 2</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br>Inmarsat IsatPhone 2</h3>
                        
                     </div>
                 </div>
@@ -95,7 +95,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium 9555/prev-1.png" alt="спутниковый телефон iridium 9555">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Iridium 9555 </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Iridium 9555 </h3>
                     </div>
                 </div>
                 </a>
@@ -125,7 +125,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="спутниковый телефон Иридиум">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал </small> <br> Iridium Go </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small> <br> Iridium Go </h3>
                     </div>
                 </div>
                 </a>
