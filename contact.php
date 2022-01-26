@@ -77,7 +77,6 @@ a{
                 <br>
                 <h3>Контакты</h3>
                 <p onclick="return gtag_report_conversion('http://satphone.com.ua/contact.php');">
-                    <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: <a href="tel:+380442322055">+38 (044) 232-20-55</a> <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: <a href="tel:+380502399497">+38 (050) 239-94-97</a> <br>
                     <i class="fa fa-phone"></i> <abbr title="Phone"></abbr>: <a href="tel:+380934090964">+38 (093) 409-09-64</a> (<span style="color:#7b519d">Viber</span>, <span style="color:#55cc61">WhatsApp</span>, <span style="color:#37aee2">Telegram</span>)
                 </p>
