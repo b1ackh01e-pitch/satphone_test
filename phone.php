@@ -105,7 +105,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/9575 Extreme/prev.jpg" alt="спутниковый телефон iridium 9575">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
+                        <h3><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
                     </div>
                 </div>
                 </a>
@@ -145,7 +145,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Satsleeve/sshotspot-prev.jpg" alt="satsleeve hotspot">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал</small> <br> Thuraya SatSleeve+ / Hotspot </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small> <br> Thuraya SatSleeve+ / Hotspot </h3>
                     </div>
                 </div>
                 </a>
@@ -155,7 +155,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="thuraya xt lite">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
                     </div>
                 </div>
                 </a>
