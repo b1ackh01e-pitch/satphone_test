@@ -110,7 +110,7 @@
                         <h3 class="panel-title">Iridium 9575 PTT</h3> <span class="label label-success"></span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1800<sup>$</sup></span>
+                        <span class="price"><sup></sup>2100<sup>$</sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
