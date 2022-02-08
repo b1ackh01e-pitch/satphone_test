@@ -85,7 +85,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-success">В наличии</span><br>Спутниковый терминал </small><br>BGAN Explorer 500</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br>BGAN Explorer 500</h3>
                         <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -118,7 +118,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-710-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
                         <span><small>Скорость до 650 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -129,7 +129,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/mcd-4800/mcd-prew.png" alt="">
                     <div class="caption">
-                        <h3><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small> <br> MCD-4800 The football </h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small> <br> MCD-4800 The football </h3>
                        <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>

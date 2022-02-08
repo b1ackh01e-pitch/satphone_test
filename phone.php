@@ -180,7 +180,7 @@
                 </div>
                 </a>
             </div>
-            <div class="col-md-4 text-center">
+            <!-- <div class="col-md-4 text-center">
             <a href="GSP-1700.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/GSP-1700/prev.jpg" alt="globalstar gsp-1700">
@@ -189,7 +189,7 @@
                     </div>
                 </div>
                 </a>
-            </div>
+            </div> -->
             <div class="col-md-4 text-center">
                 <a href="gsp-2900.php">
                  <div class="thumbnail">
