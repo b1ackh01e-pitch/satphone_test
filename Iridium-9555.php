@@ -94,7 +94,7 @@
                         <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body" itemprop="offers">
-                        <span class="price" itemprop="price" content="1350.00"><sup></sup>1350<sup itemprop="priceCurrency" content="USD">$</sup></span>
+                        <span class="price" itemprop="price" content="1350.00"><sup></sup>1500<sup itemprop="priceCurrency" content="USD">$</sup></span>
                         <span class="period"><b>Анонимное подключение в США</b></span>
                     </div>
                     <ul class="list-group">
@@ -113,7 +113,7 @@
                         <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>Iridium 9555 + Pelican Case</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1450 $</del></h4><sup></sup>1400<sup>$</sup></span>
+                        <span class="price"><h4><del>1700 $</del></h4><sup></sup>1600<sup>$</sup></span>
                         <span class="period">Полный набор</span>
                     </div>
                     <ul class="list-group">
