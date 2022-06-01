@@ -28,7 +28,7 @@ curl_setopt_array($curl, [
   "{\"sender\":
   {\"name\":\"Satphone NEW\",
   \"email\":\"new@satphone.com.ua\"},
-  \"to\":[{\"email\":\"a.bub@me.com\"}],
+  \"to\":[{\"email\":\"zelenkov@spotme.com.ua\"}],
   \"subject\":\"Заказ Satphone\",
   \"htmlContent\":\"<head></head><body>     <h3>Эфирное время: </h3>     <b>Товар:</b> $tovar <br>     <b>Ссылка:</b> $tovar_url <br>     <hr>     <b>Оператор:</b> $operator <br>     <b>Ваучер:</b> $iridium / $inmarsat / $thuraya <br>     <b>Номер сим:</b> $sim_number <br>     <b>Оплачено:</b> $paid <br>     <hr>     <b>Имя:</b> $u_name <br>     <b>Телефон:</b> $u_tel <br>     <b>Email:</b> $u_mail </body></head></html>\"}",
   CURLOPT_HTTPHEADER => [

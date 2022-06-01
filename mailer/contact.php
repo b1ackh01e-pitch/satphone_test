@@ -22,7 +22,7 @@ curl_setopt_array($curl, [
   "{\"sender\":
   {\"name\":\"Satphone NEW\",
   \"email\":\"new@satphone.com.ua\"},
-  \"to\":[{\"email\":\"a.bub@me.com\"}],
+  \"to\":[{\"email\":\"zelenkov@spotme.com.ua\"}],
   \"subject\":\"Форма обратной связи\",
   \"htmlContent\":\"<html><head></head><body><h3> Обращение из формы:</h3>         <hr>     <b>Имя:</b> $u_name <br>     <b>Телефон:</b> $u_tel <br>     <b>Email:</b> $u_mail <br><br> <b>Сообщение:</b> <br> $messageMail     </body></html>\"}",
   CURLOPT_HTTPHEADER => [
