@@ -157,6 +157,17 @@
                 </div>
                 </a>
             </div>
+            <div class="col-md-4 text-center">
+            <a href="adaptis.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Adaptis/20.jpg" alt="">
+                    <div class="caption">
+                        <h3><small><span class="label label-default">Снять с производства</span><br>Спутниковый терминал Starlink</small><br>Adaptis</h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
 
            </div>
                 <div class="col-lg-12"><p class="lead">На сайте представлены только самые популярные модели спутниковых терминалов. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div> 
