@@ -200,7 +200,7 @@
                 </div>
                 </a>
             </div>
-                        <div class="col-md-4 text-center">
+            <div class="col-md-4 text-center">
             <a href="Thuraya-XT.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya XT/prev.png" alt="thuraya xt">
@@ -210,6 +210,18 @@
                 </div>
                 </a>
             </div>
+
+            <div class="col-md-4 text-center">
+            <a href="Thuraya-Skyphone.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductimage_1024x1024@2x.png" alt="Thuraya Skyphone">
+                    <div class="caption">
+                        <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковый телефон</small> <br> Thuraya Skyphone</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            
             <div class="col-md-4 text-center">
             <a href="Satsleeve.php">
                 <div class="thumbnail">
