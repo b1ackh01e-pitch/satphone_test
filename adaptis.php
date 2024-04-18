@@ -84,7 +84,7 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img/Adaptis/1.jpg" alt="Adaptis">
+                            <img class="img-responsive" src="img/Adaptis/20.jpg" alt="Adaptis">
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/Adaptis/2.jpg" alt="Adaptis">
@@ -98,25 +98,25 @@
                         <div class="item">
                             <img class="img-responsive" src="img/Adaptis/5.jpg" alt="Adaptis">
                         </div>
-                      <div class="item">
+                        <div class="item">
                             <img class="img-responsive" src="img/Adaptis/6.jpg" alt="Adaptis">
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/Adaptis/7.jpg" alt="Adaptis">
                         </div>
-                      <div class="item">
+                        <div class="item">
                             <img class="img-responsive" src="img/Adaptis/8.jpg" alt="Adaptis">
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/Adaptis/9.jpg" alt="Adaptis">
                         </div>
-                      <div class="item">
+                        <div class="item">
                             <img class="img-responsive" src="img/Adaptis/10.jpg" alt="Adaptis">
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/Adaptis/11.jpg" alt="Adaptis">
                         </div>
-                      <div class="item">
+                        <div class="item">
                             <img class="img-responsive" src="img/Adaptis/12.jpg" alt="Adaptis">
                         </div>
                         <div class="item">
@@ -128,17 +128,20 @@
                         <div class="item">
                             <img class="img-responsive" src="img/Adaptis/15.jpg" alt="Adaptis">
                         </div>
-                      <div class="item">
+                        <div class="item">
                             <img class="img-responsive" src="img/Adaptis/16.jpg" alt="Adaptis">
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/Adaptis/17.jpg" alt="Adaptis">
                         </div>
-                       <div class="item">
+                        <div class="item">
                             <img class="img-responsive" src="img/Adaptis/18.jpg" alt="Adaptis">
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/Adaptis/19.jpg" alt="Adaptis">
+                        </div>
+			<div class="item">
+                            <img class="img-responsive" src="img/Adaptis/1.jpg" alt="Adaptis">
                         </div>
                     </div>
                     
