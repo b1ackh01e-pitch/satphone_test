@@ -162,7 +162,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Adaptis/20.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-default">Снять с производства</span><br>Спутниковый терминал Starlink</small><br>Adaptis</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал Starlink</small><br>Adaptis</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
