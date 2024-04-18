@@ -212,7 +212,7 @@
             </div>
 
             <div class="col-md-4 text-center">
-            <a href="Thuraya-Skyphone.php">
+            <a href="Thuraya-skyphone.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductimage_1024x1024@2x.png" alt="Thuraya Skyphone">
                     <div class="caption">
