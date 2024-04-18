@@ -73,7 +73,7 @@
                             <img class="img-responsive" src="img/Thuraya-Skyphone/Skyphone-5.jpg" alt="Thuraya Skyphone">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/Thuraya-Skyphone/Skyphone-4.jpgg" alt="Thuraya Skyphone">
+                            <img class="img-responsive" src="img/Thuraya-Skyphone/Skyphone-4.jpg" alt="Thuraya Skyphone">
                         </div>
                     </div>
                     
