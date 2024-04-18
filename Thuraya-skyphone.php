@@ -69,12 +69,6 @@
                         <div class="item active">
                             <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductimage_1024x1024@2x.png" alt="Thuraya Skyphone">
                         </div>
-			<div class="item active">
-                            <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductimage_1024x1024@2x.png" alt="Thuraya Skyphone">
-                        </div>
-			<div class="item active">
-                            <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductimage_1024x1024@2x.png" alt="Thuraya Skyphone">
-                        </div>
                     </div>
                     
 
