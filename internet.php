@@ -191,6 +191,18 @@
                 </a>
             </div>
            </div>
+           <div class="col-md-4 text-center">
+            <a href="starlink_auto_ver.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/starlink_autoversion/1.png" alt="Starlink">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Автомобильная версия Starlink</small></h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+           </div>
                 <div class="col-lg-12"><p class="lead">На сайте представлены только самые популярные модели спутниковых терминалов. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div> 
      </div> 
 
