@@ -162,7 +162,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Adaptis/20.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал Starlink</small><br>Adaptis</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small><br>Starlink Adaptis</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
@@ -173,7 +173,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Roamsat: автономный мобильный Starlink</small></h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Автономный мобильный Starlink</small><br>Roamsat</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
