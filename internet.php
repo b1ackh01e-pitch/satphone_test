@@ -173,7 +173,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Автономный мобильный Starlink</small><br>Roamsat</h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small><br>Roamsat: автономный мобильный Starlink</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
@@ -184,7 +184,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="Starlink">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Автомобильная версия Starlink</small></h3>
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый модем</small><br>Автомобильная версия Starlink</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
