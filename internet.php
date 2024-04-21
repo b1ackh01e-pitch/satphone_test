@@ -80,6 +80,17 @@
                 </div>
                 </a>
             </div>
+            <div class="col-md-4 text-center">
+            <a href="Roamsat.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
+                    <div class="caption">
+                        <h3><small><span class="label label-warning">Под заказ</span><br>Roamsat: автономный мобильный Starlink</small></h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
            <div class="col-md-4 text-center">
             <a href="BGAN-Explorer-500.php">
                 <div class="thumbnail">

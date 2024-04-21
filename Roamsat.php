@@ -44,9 +44,9 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li><a href="phone.php">Спутниковые телефоны</a>
+                    <li><a href="internet.php">Спутниковый интернет</a>
 					</li>
-                    <li class="active">Спутниковый телефон Thuraya Skyphone (Турайя)</li>
+                    <li class="active">Roamsat: автономный мобильный Starlink</li>
                 </ol>
             </div>
         </div>
@@ -67,13 +67,13 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductimage_1024x1024@2x.png" alt="Thuraya Skyphone">
+                            <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
                         </div>
-			<div class="item">
-                            <img class="img-responsive" src="img/Thuraya-Skyphone/Skyphone-5.jpg" alt="Thuraya Skyphone">
+			<           div class="item">
+                            <img class="img-responsive" src="img/Roamsat/5.jpg" alt="Roamsat">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/Thuraya-Skyphone/Skyphone-4.jpg" alt="Thuraya Skyphone">
+                            <img class="img-responsive" src="img/Roamsat/10.jpg" alt="Roamsat">
                         </div>
                     </div>
                     
@@ -158,7 +158,7 @@
                 <h3>Описание модели</h3>
                 <p>Представляем полностью мобильный источник питания для спутниковой интернет-антенны Starlink. Первый и единственный специализированный универсальный источник питания и Wi-Fi без внешних силовых или сетевых кабелей, антенн, проводов, модемов и т. д. Все, что вам нужно, встроено и автономно заключено в сверхкомпактную и устойчивую к атмосферным воздействиям коробку из полиэтилена высокой плотности, обработанную на станке с ЧПУ. При весе всего 10 килограмм и размере с портфель, подключение к интернету вдали от цивилизации еще не было таким простым и быстрым.</p>
             </div>
-            
+
             <div class="col-md-4">
             <p><b>RoamSat</b> от <b>Race Proven Motors</b> - это полностью модифицированная тарелка <b>Starlink ROAM</b> (поставляется заказчиком), собранная, подключенная, протестированная и готовая к использованию!</p>
             </div>
