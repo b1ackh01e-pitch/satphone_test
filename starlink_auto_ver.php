@@ -177,13 +177,13 @@
             
                
 			<div class="col-md-8" align="center" style="margin-top: 10px">
-            	<img class="img-responsive" src="img/starlink_autoversion/6.png" alt="starlink_autoversion">
+            	<img class="img-responsive" src="img/starlink_autoversion/5.png" alt="starlink_autoversion">
             </div>
         </div>
         <!-- /.row -->
 
 		<div>
-		<h5>Купить автомобильную версию Starlink. Всегда в наличии! <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Любой заказ доставляем по территории Украины.</h5>
+		<h5>Купить спутниковый телефон Thuraya Skyphone. Всегда в наличии! <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. Любой заказ доставляем по территории Украины.</h5>
 		</div>
 
     </div>

@@ -182,7 +182,7 @@
             <div class="col-md-4 text-center">
             <a href="starlink_auto_ver.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/starlink_autoversion/1.png" alt="Starlink">
+                    <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="Starlink">
                     <div class="caption">
                         <h3><small><span class="label label-warning">Под заказ</span><br>Автомобильная версия Starlink</small></h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
