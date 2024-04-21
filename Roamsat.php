@@ -69,7 +69,7 @@
                         <div class="item active">
                             <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
                         </div>
-			<           div class="item">
+			           <div class="item">
                             <img class="img-responsive" src="img/Roamsat/5.jpg" alt="Roamsat">
                         </div>
                         <div class="item">
