@@ -69,19 +69,19 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img/starlink_autoversion/1.png" alt="Автомобильная версия Starlink">
+                            <img class="img-responsive" align="center" src="img/starlink_autoversion/1.png" alt="Автомобильная версия Starlink">
                         </div>
 			            <div class="item">
-                            <img class="img-responsive" src="img/starlink_autoversion/2.png" alt="Автомобильная версия Starlink">
+                            <img class="img-responsive" align="center" src="img/starlink_autoversion/2.png" alt="Автомобильная версия Starlink">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/starlink_autoversion/3.png" alt="Автомобильная версия Starlink">
+                            <img class="img-responsive" align="center" src="img/starlink_autoversion/3.png" alt="Автомобильная версия Starlink">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/starlink_autoversion/4.png" alt="Автомобильная версия Starlink">
+                            <img class="img-responsive" align="center" src="img/starlink_autoversion/4.png" alt="Автомобильная версия Starlink">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img/starlink_autoversion/5.png" alt="Автомобильная версия Starlink">
+                            <img class="img-responsive" align="center" src="img/starlink_autoversion/5.png" alt="Автомобильная версия Starlink">
                         </div>
                     </div>
                     
