@@ -58,6 +58,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
             <li data-target="#myCarousel" data-slide-to="1"></li>
             <li data-target="#myCarousel" data-slide-to="2"></li>
+            <li data-target="#myCarousel" data-slide-to="3"></li>
         </ol>
 
         <!-- Wrapper for slides -->
@@ -82,6 +83,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="carousel-caption">
                     <h2>Специальные решения</h2> 
             		<h4>Индивидуальные заказы специализированного спутникового оборудования с доставкой по всему миру. Возможность отгрузки прямо на судно.</h4>
+                </div>
+            </div>
+            <div class="item">
+                <div class="fill" style="background-image:url('img/slide5.jpg');"></div>
+                <div class="carousel-caption">
+                    <h2>Специальное предложение</h2> 
+            		<h4>Автомобильная версия StarLink</h4>
                 </div>
             </div>
         </div>
