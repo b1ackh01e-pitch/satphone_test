@@ -102,7 +102,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$1100</sup></span>
+                        <span class="price"><sup>$880</sup></span>
                         <span class="period"><strong>Цена в гривне расчитывается по курсу на дату покупки</strong></span>
                     </div>
                     <ul class="list-group">
@@ -121,7 +121,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$1050</sup></span>
+                        <span class="price"><sup>$840</sup></span>
                         <span class="period"><strong>Цена в гривне расчитывается по курсу на дату покупкиу</strong></span>
                     </div>
                     <ul class="list-group">
@@ -142,7 +142,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$1000</sup></span>
+                        <span class="price"><sup>$800</sup></span>
                         <span class="period"><strong>Цена в гривне расчитывается по курсу на дату покупки</strong></span>
                     </div>
                     <ul class="list-group">
