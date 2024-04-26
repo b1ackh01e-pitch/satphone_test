@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="keywords" content="">
 
-    <title>Спутниковый трекер Garmin inReach mini</title>
+    <title>Спутниковый трекер Garmin inReach Messenger</title>
 
     <link href="css/style.css" rel="stylesheet">
     <!-- Bootstrap Core CSS -->
@@ -40,14 +40,14 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				Спутниковый трекер Garmin inReach mini
+				Спутниковый трекер Garmin inReach Messenger
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
                     <li><a href="trackers.php">Спутниковые трекеры</a>
 					</li>
-                    <li class="active">Garmin inReach mini</li>
+                    <li class="active">Garmin inReach Messenger</li>
                 </ol>
             </div>
         </div>
@@ -64,24 +64,39 @@
                         <li data-target="#carousel-example-generic" data-slide-to="1"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="2"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="3"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="4"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="5"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="6"></li>
                     </ol>
 
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                   		<div class="item active">
-                            <img class="img-responsive" src="img/trackers/inreach-mini-1.jpg" alt="inReach mini">
+                            <img class="img-responsive" src="img/trackers/inreach-messenger.jpg" alt="inReach Messenger">
                         </div>
                         
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-mini-2.jpg" alt="inReach mini">
+                            <img class="img-responsive" src="img/trackers/inreach-messenger2.jpg" alt="inReach Messenger">
                         </div>
                         
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-mini-3.jpg" alt="inReach mini">
+                            <img class="img-responsive" src="img/trackers/inreach-messenger3.jpg" alt="inReach Messenger">
                         </div>
 
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-mini-4.jpg" alt="inReach mini">
+                            <img class="img-responsive" src="img/trackers/inreach-messenger4.jpg" alt="inReach Messenger">
+                        </div>
+                        
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/inreach-messenger5.jpg" alt="inReach Messenger">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/inreach-messenger8.jpg" alt="inReach Messenger">
+                        </div>
+                        
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/inreach-messenger9.jpg" alt="inReach Messenger">
                         </div>
                     </div>
                     
@@ -102,12 +117,11 @@
                             <h3 class="panel-title"><b>Цена</b></h3>
                         </div>
                         <div class="panel-body">
-                            <span class="price">600<sup>$</sup>
+                            <span class="price">450<sup>$</sup>
                         </div>
                         <ul class="list-group text-left">
-                       		<li class="list-group-item">Спутниковый трекер <br> <b>Garmin inReach mini</b></li>
-                       		<li class="list-group-item">Карабин и адаптер крепления</li>
-                            <li class="list-group-item">USB кабель</li>
+                       		<li class="list-group-item">Спутниковый трекер <br> <b>Garmin inReach Messenger</b></li>
+                            <li class="list-group-item">USB-кабель типа A–C</li>
                             <li class="list-group-item">Инструкция</li>
                             <li class="list-group-item text-center"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                             </li>
@@ -136,11 +150,10 @@
 
             <div class="col-md-4">
                 <h3>Описание модели</h3>
-                <p>Garmin InReach mini самый компактный спутниковый трэкер. Основной "фишкой" данного устройства являются именно его размеры - минимальные габариты и вес всего 120 грамм. При этом заявленная автономность работы не сильно уступает старшим моделям InReach SE и Explorer: 90 часов в режиме трэкинга раз в 10 минут и до 24 дней в режиме трэкинга раз в 30 минут.</p>
-                <p>Garmin InReach mini идеально подойдет для путешественников которым каждый грамм лишнего веса важен. Хоть по функциональности устройство достаточно ограничено, но все основные возможности трэкера доступны: навигация, трэкинг и даже возможность двухсторонней передачи текстовых сообщений. Работа через спутниковую сеть Iridium обеспечивает возможность работы по всей планете - от полюса до полюса.</p>
-                <p>Возможность подключать InReach mini к смартфону через Bluetooth позволяет использовать фирменное приложение Earthmate и получать даже непосредственно на монохромный экран трэкера погоду, минимальную навигацию и сообщения.</p>
-                <p>Трэкер оснащен кнопкой SOS для отправки сигнала о бедствии и координат на заранее введенные номера. Класс защиты MIL-STD-810F и водозащита по стандарту IPx7 позволяет использовать устройство в самых тяжелых условиях.</p>
-                <p>Все эти возможности доступны по достаточно доступным тарифам от 12$/месяц. В вариациях подписки на месяц или на год.</p>
+                <p>Представляем вам GPS Трекер inReach Messenger - ваш надежный спутниковый коммуникатор для поддержания связи в самых отдаленных уголках планеты. Когда вы находитесь вне зоны покрытия мобильных сетей, inReach Messenger становится вашим надежным союзником, обеспечивая двусторонний обмен текстовыми сообщениями с вашими близкими и друзьями. Этот компактный и прочный коммуникатор преодолевает ограничения обычных мобильных сетей, гарантируя надежную связь в любой ситуации.</p>
+                <p>С помощью мобильного приложения Garmin Messenger, вы можете легко отправлять текстовые сообщения через спутниковую или мобильную сеть, в зависимости от доступности. Более того, в случае экстренной ситуации, вы можете активировать интерактивный сигнал SOS и получить помощь от нашего координационного центра.</p>
+                <p>Качественный экран MIP inReach Messenger гарантирует ясное отображение и подтверждение доставки ваших сообщений. Вы также можете воспользоваться предустановленными шаблонами сообщений, чтобы быстро связаться с вашими контактами во время путешествий.</p>
+                <p>Благодаря автономной работе до 28 дней между сеансами подзарядки, inReach Messenger обеспечивает продолжительное использование даже в длительных экспедициях. Поддерживайте связь и оставайтесь связанными с миром ваших приключений с помощью inReach Messenger.</p>
                 <br>
                 <br>
                 <p class="lead"><a href="#" data-toggle="modal" data-target="#tarif">> Тарифы Garmin InReach</a></p>
