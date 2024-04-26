@@ -56,6 +56,17 @@
                         </div>
 
                         <div class="col-md-4 text-center">
+                            <a href="garmin-montana750i.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/trackers/Montana 750i/montana750i-prew.jpg" alt="Garmin Montana 750i">
+                                <div class="caption">
+                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin Montana 750i</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-4 text-center">
                             <a href="garmin-inreach-messenger.php">
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger-prew.jpg" alt="Garmin inReach Messenger">
