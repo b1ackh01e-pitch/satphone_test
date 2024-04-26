@@ -9,7 +9,7 @@
     <meta name="description" content="">
     <meta name="keywords" content="">
 
-    <title>Спутниковый трекер Garmin inReach mini</title>
+    <title>Спутниковый трекер Garmin Montana 750i</title>
 
     <link href="css/style.css" rel="stylesheet">
     <!-- Bootstrap Core CSS -->
@@ -40,14 +40,14 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				Спутниковый трекер Garmin inReach mini
+				Спутниковый трекер Garmin Montana 750i
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
                     <li><a href="trackers.php">Спутниковые трекеры</a>
 					</li>
-                    <li class="active">Garmin inReach mini</li>
+                    <li class="active">Garmin Montana 750i</li>
                 </ol>
             </div>
         </div>
@@ -64,24 +64,69 @@
                         <li data-target="#carousel-example-generic" data-slide-to="1"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="2"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="3"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="4"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="5"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="6"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="7"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="8"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="9"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="10"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="11"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="12"></li>
                     </ol>
 
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                   		<div class="item active">
-                            <img class="img-responsive" src="img/trackers/inreach-mini-1.jpg" alt="inReach mini">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-1.jpg" alt="Montana 750i">
                         </div>
                         
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-mini-2.jpg" alt="inReach mini">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-2.jpg" alt="Montana 750i">
                         </div>
                         
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-mini-3.jpg" alt="inReach mini">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-3.jpg" alt="Montana 750i">
                         </div>
 
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-mini-4.jpg" alt="inReach mini">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-4.jpg" alt="Montana 750i">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-5.jpg" alt="Montana 750i">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-6.jpg" alt="Montana 750i">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-7.jpg" alt="Montana 750i">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-8.jpg" alt="Montana 750i">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-9.jpg" alt="Montana 750i">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-10.jpg" alt="Montana 750i">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-11.jpg" alt="Montana 750i">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-12.jpg" alt="Montana 750i">
+                        </div>
+
+                        <div class="item">
+                            <img class="img-responsive" src="img/trackers/Montana 750i/montana750-13.jpg" alt="Montana 750i">
                         </div>
                     </div>
                     
@@ -102,11 +147,11 @@
                             <h3 class="panel-title"><b>Цена</b></h3>
                         </div>
                         <div class="panel-body">
-                            <span class="price">600<sup>$</sup>
+                            <span class="price">1500<sup>$</sup>
                         </div>
                         <ul class="list-group text-left">
-                       		<li class="list-group-item">Спутниковый трекер <br> <b>Garmin inReach mini</b></li>
-                       		<li class="list-group-item">Карабин и адаптер крепления</li>
+                       		<li class="list-group-item">Спутниковый трекер <br> <b>Garmin Montana 750i</b></li>
+                       		<li class="list-group-item">Литий-ионный аккумулятор</li>
                             <li class="list-group-item">USB кабель</li>
                             <li class="list-group-item">Инструкция</li>
                             <li class="list-group-item text-center"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
@@ -120,13 +165,13 @@
                         <h3 class="panel-title text-center">Характеристики</h3>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item">Габариты:5.17 x 9.90 x 2.61 cm, вес: 120 гр</li>
-                   		<li class="list-group-item">Автономность: до 24 дней без подзарядки</li>
-                        <li class="list-group-item">Класс защиты: IPX7 и MIL-STD-810F</li>
-                   		<li class="list-group-item">Сопряжение с смартфоном через Bluetooth</li>
-                        <li class="list-group-item">Кнопка SOS</li>
-                        <li class="list-group-item">Двухсторонний обмен текстовыми сообщениями</li>
-                        <li class="list-group-item">Трэкеинг и передача локации через портал MapShare®</li>
+                        <li class="list-group-item">Габариты: 9.19 х 18.3 х 3.27 cm, 410 г вместе с литий-ионным аккумулятором</li>
+                   		<li class="list-group-item">Автономность: до 18 часов в режиме GPS; до 330 часов работы в режиме экспедирования</li>
+                        <li class="list-group-item">Класс защиты: IPX7</li>
+                   		<li class="list-group-item">Сопряжение с смартфоном через USB и NMEA 0183</li>
+                        <li class="list-group-item">Тип дисплея: цветной, трансфлективный WVGA с двойной ориентацией, 480 х 800 пикселей</li>
+                        <li class="list-group-item">Камера: 8 мегапікселів</li>
+                        <li class="list-group-item">Маршруты: 250</li>
                         </li>
                     </ul>
                 </div>
@@ -136,11 +181,8 @@
 
             <div class="col-md-4">
                 <h3>Описание модели</h3>
-                <p>Garmin InReach mini самый компактный спутниковый трэкер. Основной "фишкой" данного устройства являются именно его размеры - минимальные габариты и вес всего 120 грамм. При этом заявленная автономность работы не сильно уступает старшим моделям InReach SE и Explorer: 90 часов в режиме трэкинга раз в 10 минут и до 24 дней в режиме трэкинга раз в 30 минут.</p>
-                <p>Garmin InReach mini идеально подойдет для путешественников которым каждый грамм лишнего веса важен. Хоть по функциональности устройство достаточно ограничено, но все основные возможности трэкера доступны: навигация, трэкинг и даже возможность двухсторонней передачи текстовых сообщений. Работа через спутниковую сеть Iridium обеспечивает возможность работы по всей планете - от полюса до полюса.</p>
-                <p>Возможность подключать InReach mini к смартфону через Bluetooth позволяет использовать фирменное приложение Earthmate и получать даже непосредственно на монохромный экран трэкера погоду, минимальную навигацию и сообщения.</p>
-                <p>Трэкер оснащен кнопкой SOS для отправки сигнала о бедствии и координат на заранее введенные номера. Класс защиты MIL-STD-810F и водозащита по стандарту IPx7 позволяет использовать устройство в самых тяжелых условиях.</p>
-                <p>Все эти возможности доступны по достаточно доступным тарифам от 12$/месяц. В вариациях подписки на месяц или на год.</p>
+                <p>Откройте для себя мир, оставаясь всегда на связи и фиксируя свои приключения. Портативный навигатор Montana 750i объединил в себе гибкость внедорожной навигации и маршрутизацию по дорогам с глобальными интерактивными и SOS-сообщениями с помощью спутниковой технологии inReach. Зафиксируйте свои невероятные путешествия с помощью встроенной 8-мегапиксельной камеры, автоматически накладывающей координаты на фотографии.</p>
+                <p>Управляйте навигацией и зафиксируйте приключения с помощью 8-мегапиксельной камеры, которая автоматически добавляет геотеги к фотографиям на карте. Путешествуйте безопасно и будьте всегда на связи благодаря обмену сообщениями inReach и круглосуточной экстренной помощью. Наслаждайтесь полноценной QWERTY-клавиатурой для легкого ввода сообщений и сенсорным экраном размером 5 дюймов с отличным качеством изображения даже на ярком солнце. Используйте совместимость с веб-сайтом Garmin Explore™ для управления треками, маршрутами и точками, а также для просмотра статистики на экране. Получайте последние прогнозы погоды и просматривайте метеорологический радар в реальном времени. Используйте поддержку систем глобальной навигации GNSS для надежной связи и навигации в сложных местах. Кроме того, пользуйтесь предварительно загруженными картами TopoActive Европы и возможностью скачивать спутниковые изображения BirdsEye непосредственно на ваш навигатор. Навигатор обеспечивает длительную автономную работу: до 18 часов в режиме GPS и до 330 часов в режиме экспедиции. </p>
                 <br>
                 <br>
                 <p class="lead"><a href="#" data-toggle="modal" data-target="#tarif">> Тарифы Garmin InReach</a></p>
