@@ -72,31 +72,31 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                   		<div class="item active">
-                            <img class="img-responsive" src="img/trackers/inreach-messenger.jpg" alt="inReach Messenger">
+                            <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger.jpg" alt="inReach Messenger">
                         </div>
                         
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-messenger2.jpg" alt="inReach Messenger">
+                            <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger2.jpg" alt="inReach Messenger">
                         </div>
                         
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-messenger3.jpg" alt="inReach Messenger">
+                            <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger3.jpg" alt="inReach Messenger">
                         </div>
 
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-messenger4.jpg" alt="inReach Messenger">
+                            <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger4.jpg" alt="inReach Messenger">
                         </div>
                         
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-messenger5.jpg" alt="inReach Messenger">
+                            <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger5.jpg" alt="inReach Messenger">
                         </div>
 
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-messenger8.jpg" alt="inReach Messenger">
+                            <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger8.jpg" alt="inReach Messenger">
                         </div>
                         
                         <div class="item">
-                            <img class="img-responsive" src="img/trackers/inreach-messenger9.jpg" alt="inReach Messenger">
+                            <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger9.jpg" alt="inReach Messenger">
                         </div>
                     </div>
                     
