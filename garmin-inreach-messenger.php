@@ -121,7 +121,7 @@
                         </div>
                         <ul class="list-group text-left">
                        		<li class="list-group-item">Спутниковый трекер <br> <b>Garmin inReach Messenger</b></li>
-                            <li class="list-group-item">USB-кабель типа A–C</li>
+                            <li class="list-group-item">USB-кабель Type-C</li>
                             <li class="list-group-item">Инструкция</li>
                             <li class="list-group-item text-center"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                             </li>
@@ -134,12 +134,12 @@
                         <h3 class="panel-title text-center">Характеристики</h3>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item">Габариты:5.17 x 9.90 x 2.61 cm, вес: 120 гр</li>
-                   		<li class="list-group-item">Автономность: до 24 дней без подзарядки</li>
-                        <li class="list-group-item">Класс защиты: IPX7 и MIL-STD-810F</li>
+                        <li class="list-group-item">Габариты:7.8 x 6.4 x 2.3 см и вес 113.9 г</li>
+                   		<li class="list-group-item">Автономность: до 28 дней без подзарядки</li>
+                        <li class="list-group-item">Класс защиты: IPX7</li>
                    		<li class="list-group-item">Сопряжение с смартфоном через Bluetooth</li>
                         <li class="list-group-item">Кнопка SOS</li>
-                        <li class="list-group-item">Двухсторонний обмен текстовыми сообщениями</li>
+                        <li class="list-group-item">160 x 68 пикселей, монохромный, трансфлективный memory-in-pixel (MIP) дисплей с отличной видимостью на солнце</li>
                         <li class="list-group-item">Трэкеинг и передача локации через портал MapShare®</li>
                         </li>
                     </ul>
