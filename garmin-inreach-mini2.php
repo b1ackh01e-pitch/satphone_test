@@ -203,6 +203,7 @@
                 <ul class="list-group">
                         <li class="list-group-item">Спутниковый коммуникатор inReach® Mini 2</li>
                    		<li class="list-group-item">Карабин</li>
+                        <li class="list-group-item">USB-кабель</li>
                         <li class="list-group-item">Инструкция</li>
                     </ul>
 
