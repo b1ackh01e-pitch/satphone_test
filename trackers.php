@@ -69,7 +69,7 @@
                         <div class="col-md-4 text-center">
                             <a href="garmin-inreach-mini2.php">
                             <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/InReach mini 2/inreachmini2-red_prew.jpg" alt="Garmin inreach mini 2">
+                                <img class="img-responsive" src="img/trackers/inreachmini2-red_prew.jpg" alt="Garmin inreach mini 2">
                                 <div class="caption">
                                     <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach mini 2</h3>
                                 </div>
