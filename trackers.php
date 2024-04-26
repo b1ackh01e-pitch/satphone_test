@@ -58,9 +58,9 @@
                         <div class="col-md-4 text-center">
                             <a href="garmin-inreach-mini.php">
                             <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/inreachmini2-red.jpg" alt="Garmin inreach mini 2">
+                                <img class="img-responsive" src="img/trackers/inreach-mini-prew" alt="Garmin inreach mini">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach mini 2</h3>
+                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach mini</h3>
                                 </div>
                             </div>
                             </a>
@@ -69,9 +69,9 @@
                         <div class="col-md-4 text-center">
                             <a href="garmin-inreach-mini2.php">
                             <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/inreach-mini-prew.jpg" alt="Garmin inreach mini">
+                                <img class="img-responsive" src="img/trackers/InReach mini 2/inreachmini2-red.jpg" alt="Garmin inreach mini 2">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach mini</h3>
+                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach mini 2</h3>
                                 </div>
                             </div>
                             </a>
