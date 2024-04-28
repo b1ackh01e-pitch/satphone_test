@@ -146,7 +146,7 @@
                 </div>
                 </a>
             </div>
-            <div class="col-md-4 text-center">
+            <!-- /BGAN Explorer 300/ <div class="col-md-4 text-center">
             <a href="BGAN-Explorer-300.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 300/prev.jpg" alt="">
@@ -156,7 +156,7 @@
                     </div>
                 </div>
                 </a>
-            </div>
+            </div>-->
             <div class="col-md-4 text-center">
             <a href="adaptis.php">
                 <div class="thumbnail">
