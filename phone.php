@@ -214,7 +214,7 @@
             <div class="col-md-4 text-center">
             <a href="Thuraya-skyphone.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductimage_1024x1024@2x.png" alt="Thuraya Skyphone">
+                    <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductprew-.png" alt="Thuraya Skyphone">
                     <div class="caption">
                          <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br>Thuraya Skyphone</h3>
                     </div>
