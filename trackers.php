@@ -119,7 +119,8 @@
                             </div>
                             </a>
                         </div>
-                        <div class="col-md-4 text-center">
+                        <!--DeLorme inReach
+                            <div class="col-md-4 text-center">
                             <a href="delorme.php">
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/delmore-1.jpg" alt="DeLorme inReach">
@@ -128,7 +129,7 @@
                                 </div>
                             </div>
                             </a>
-                        </div>
+                        </div>-->
                 </div>
 		</div>  
     </div>
