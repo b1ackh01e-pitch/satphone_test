@@ -44,93 +44,163 @@
             </div>	 
                 <div class="col-lg-12">
                 <hr>
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-inreach.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/garmin-inreach-prew.jpg" alt="Garmin Inreach">
-                                <div class="caption">
-                                    <h3><small><span class="label label-warning">$550</span><br>Iridium</small> <br>Garmin inReach</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
 
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-montana750i.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/Montana 750i/montana750i-prew.jpg" alt="Garmin Montana 750i">
-                                <div class="caption">
-                                    <h3><small><span class="label label-warning">$1500</span><br>Iridium</small> <br>Garmin Montana 750i</h3>
-                                </div>
-                            </div>
-                            </a>
+                <div class="col-md-4 text-center">
+                <a href="IsatPhone2.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/IsatPhone2/prev.jpg" alt="спутниковый телефон inmarsat isatphone">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br>Inmarsat IsatPhone 2</h3>
+                        
                         </div>
+                    </div>
+                    </a>
+                </div>
 
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-inreach-messenger.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger-prew.jpg" alt="Garmin inReach Messenger">
-                                <div class="caption">
-                                    <h3><small><span class="label label-warning">$450</span><br>Iridium</small> <br>Garmin inReach Messenger</h3>
-                                </div>
-                            </div>
-                            </a>
+                <div class="col-md-4 text-center">
+                <a href="Iridium-9555.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/Iridium 9555/prev-1.png" alt="спутниковый телефон iridium 9555">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Iridium 9555 </h3>
                         </div>
+                    </div>
+                    </a>
+                </div>
 
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-inreach-mini.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/inreach-mini-prew.jpg" alt="Garmin inreach mini">
-                                <div class="caption">
-                                    <h3><small><span class="label label-warning">$600</span><br>Iridium</small> <br>Garmin inReach mini</h3>
-                                </div>
-                            </div>
-                            </a>
+                <div class="col-md-4 text-center">
+                <a href="Iridium-9575-Extreme.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/9575 Extreme/prev.jpg" alt="спутниковый телефон iridium 9575">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
                         </div>
+                    </div>
+                    </a>
+                </div>
 
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-inreach-mini2.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/inreachmini2-red_prew.jpg" alt="Garmin inreach mini 2">
-                                <div class="caption">
-                                    <h3><small><span class="label label-warning">$800</span><br>Iridium</small> <br>Garmin inReach mini 2</h3>
-                                </div>
-                            </div>
-                            </a>
+                <div class="col-md-4 text-center">
+                <a href="Iridium-9575-push-to-talk.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/9575 Extreme/ptt-prev.jpeg" alt="спутниковый телефон iridium ptt">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон + рация</small> <br> Iridium 9575 PTT </h3>
                         </div>
+                    </div>
+                    </a>
+                </div>
 
-                        <div class="col-md-4 text-center">
-                            <a href="rockstar.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/rockstar-1.jpg" alt="Iridium RockSTAR">
-                                <div class="caption">
-                                    <h3><span class="label label-warning">$850</span><br>Iridium<br>RockSTAR</h3>
-                                </div>
-                            </div>
-                            </a>
+                <div class="col-md-4 text-center">
+                <a href="Iridium-go.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="спутниковый телефон Иридиум">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small> <br> Iridium Go </h3>
                         </div>
-                        <!--Shaut Nano
-                        <div class="col-md-4 text-center">
-                            <a href="shout-nano.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/shautnano-1.jpg" alt="Shaut Nano">
-                                <div class="caption">
-                                    <h3><small><span class="label label-default">Снят с производства</span><br>Iridium</small> <br>Shaut Nano TS</h3>
-                                </div>
-                            </div>
-                            </a>
+                    </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4 text-center">
+                <a href="x5-touch.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/x5/prew.png" alt="thuraya x5">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый смартфон</small> <br> Thuraya X5 Touch</h3>
                         </div>
-                        <!--DeLorme inReach
-                            <div class="col-md-4 text-center">
-                            <a href="delorme.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/delmore-1.jpg" alt="DeLorme inReach">
-                                <div class="caption">
-                                    <h3><small><span class="label label-default">Снять с производства</span><br>Iridium</small> <br>DeLorme inReach</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>-->
+                    </div>
+                    </a>
+                </div>
+
+
+                <div class="col-md-4 text-center">
+                <a href="Thuraya-XT-Dual.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/Thuraya XT dual/prev.jpg" alt="thuraya xt dual">
+                        <div class="caption">
+                            <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковый телефон</small> <br> Thuraya XT Dual </h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4 text-center">
+                <a href="thuraya-xt-lite.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="thuraya xt lite">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4 text-center">
+                <a href="thuraya-xt-pro-dual.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/xt-pro-dual/prew.png" alt="thuraya xt pro dual">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4 text-center">
+                <a href="thuraya-xt-pro.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/thuraya xt pro/prev.jpeg" alt="thuraya xt pro">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO </h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+
+                <div class="col-md-4 text-center">
+                    <a href="gsp-2900.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
+                        <div class="caption">
+                            <h3><small><span class="label label-default">Снят с производства</span><br>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4 text-center">
+                <a href="Thuraya-XT.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/Thuraya XT/prev.png" alt="thuraya xt">
+                        <div class="caption">
+                            <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковый телефон</small> <br> Thuraya XT </h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+
+                <div class="col-md-4 text-center">
+                <a href="Thuraya-skyphone.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductprew-.png" alt="Thuraya Skyphone">
+                        <div class="caption">
+                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br>Thuraya Skyphone</h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+                
+                <div class="col-md-4 text-center">
+                <a href="Satsleeve.php">
+                    <div class="thumbnail">
+                        <img class="img-responsive" src="img/Satsleeve/prev.jpg" alt="satsleeve">
+                        <div class="caption">
+                            <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
+                        </div>
+                    </div>
+                    </a>
+                </div>
                 </div>
 		</div>  
     </div>
