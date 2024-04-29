@@ -70,7 +70,10 @@
                         <!-- /.row -->
 
         <!-- Team Members -->
-        <div class="row"> 
+        <div class="row">
+              
+             <div class="col-lg-12">
+                <hr> 
 
                 <div class="col-md-4 text-center">
                 <a href="IsatPhone2.php">
@@ -245,7 +248,7 @@
         	        <h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, но если Вы хотите купить несколько штук, пожалуйста, уточняйте наличие у наших менеджеров. <br> Средний срок поставки любой позиции от 2 до 7 дней. Есть также услуга <a href="arenda.php">аренды спутниковых телефонов</a> и оборудования. <br> <br> <a href="phone-bu.php">Спутниковые телефоны б/у</a></h5><br>
         	        <h5><a href="iridium.php">Тарифы Iridium</a>, <a href="inmarsat.php">Тарифы Inmarsat</a>, <a href="thuraya.php">Тарифы Thuraya</a>, <a href="globalstar.php">Тарифы Globalstar</a>.</h5>
     		    </div>
-
+            </div>
         </div>
     </div>
     <!-- /.container -->
