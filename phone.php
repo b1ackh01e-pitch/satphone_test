@@ -6,17 +6,17 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Купить спутниковый телефон для связи по всей планете. Спутниковое оборудование операторов Iridium, Inmarsat и Thuraya">
-    <meta name="keywords" content="спутниковый телефон, iridium 9575, inmarsat, thuraya">
+    <meta name="description" content="спутниковые трекеры, трекер Garmin Iridium">
+    <meta name="keywords" content="Спутниковые трекеры позволяют использовать передачу данных, смс, геопозиции и вести текстовую переписку с любой точки планеты">
 
-   <title>Спутниковые телефоны Iridium, Inmarsat и Thuraya</title>
+   <title>Спутниковые трекеры Iridium</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
     <link href="css/modern-business.css" rel="stylesheet">
-
+	<link href="css/style.css" rel="stylesheet">
     <!-- Custom Fonts -->
     <link href="font-awesome-4.1.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -27,22 +27,11 @@
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
 
-    <style type="text/css">
-        @media(max-width:767px) {
-    .sat-info {
-      display: none;
-    }
-    }
-    </style>
-
 </head>
 
 <body>
  <?php include ("include/header.htm"); ?>
 
-                
-     
-       
     <!-- Page Content -->
     <div class="content">
         <div class="background-trackers"></div>
@@ -142,10 +131,6 @@
                             </div>
                             </a>
                         </div>-->
-                        <div style="margin-top: 3px" class="col-lg-12">
-        	                <h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, но если Вы хотите купить несколько штук, пожалуйста, уточняйте наличие у наших менеджеров. <br> Средний срок поставки любой позиции от 2 до 7 дней. Есть также услуга <a href="arenda.php">аренды спутниковых телефонов</a> и оборудования. <br> <br> <a href="phone-bu.php">Спутниковые телефоны б/у</a></h5><br>
-        	                <h5><a href="iridium.php">Тарифы Iridium</a>, <a href="inmarsat.php">Тарифы Inmarsat</a>, <a href="thuraya.php">Тарифы Thuraya</a>, <a href="globalstar.php">Тарифы Globalstar</a>.</h5>
-    		            </div>
                 </div>
 		</div>  
     </div>
@@ -154,7 +139,6 @@
       <?php include ("include/footer.htm"); ?>
 
 
-                       
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>
 
