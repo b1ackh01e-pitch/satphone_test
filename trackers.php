@@ -49,7 +49,7 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/garmin-inreach-prew.jpg" alt="Garmin Inreach">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach</h3>
+                                    <h3><small><span class="label label-warning">$550</span><br>Iridium</small> <br>Garmin inReach</h3>
                                 </div>
                             </div>
                             </a>
@@ -60,7 +60,7 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/Montana 750i/montana750i-prew.jpg" alt="Garmin Montana 750i">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin Montana 750i</h3>
+                                    <h3><small><span class="label label-warning">$1500</span><br>Iridium</small> <br>Garmin Montana 750i</h3>
                                 </div>
                             </div>
                             </a>
@@ -71,7 +71,7 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger-prew.jpg" alt="Garmin inReach Messenger">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach Messenger</h3>
+                                    <h3><small><span class="label label-warning">$450</span><br>Iridium</small> <br>Garmin inReach Messenger</h3>
                                 </div>
                             </div>
                             </a>
@@ -82,7 +82,7 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/inreach-mini-prew.jpg" alt="Garmin inreach mini">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach mini</h3>
+                                    <h3><small><span class="label label-warning">$600</span><br>Iridium</small> <br>Garmin inReach mini</h3>
                                 </div>
                             </div>
                             </a>
@@ -93,7 +93,7 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/inreachmini2-red_prew.jpg" alt="Garmin inreach mini 2">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach mini 2</h3>
+                                    <h3><small><span class="label label-warning">$800</span><br>Iridium</small> <br>Garmin inReach mini 2</h3>
                                 </div>
                             </div>
                             </a>
@@ -104,11 +104,12 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/rockstar-1.jpg" alt="Iridium RockSTAR">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>RockSTAR</h3>
+                                    <h3><small><span class="label label-warning">$850</span><br>Iridium</small> <br>RockSTAR</h3>
                                 </div>
                             </div>
                             </a>
                         </div>
+                        <!--Shaut Nano
                         <div class="col-md-4 text-center">
                             <a href="shout-nano.php">
                             <div class="thumbnail">
