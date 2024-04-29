@@ -190,7 +190,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
                         <div class="caption">
-                            <h3><small><span class="label label-default">Снят с производства</span><br>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
+                            <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковый телефон </small><br> Globalstar GSP-2900</h3>
                         </div>
                     </div>
                     </a>
@@ -228,7 +228,7 @@
                     </div>
                     </a>
                 </div>
-                
+
                 <div class="col-md-4 text-center">
                 <a href="GSP-1700.php">
                    <div class="thumbnail">
