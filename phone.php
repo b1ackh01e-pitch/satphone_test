@@ -32,7 +32,7 @@
     .sat-info {
       display: none;
     }
-}
+    }
     </style>
 
 </head>
@@ -40,45 +40,8 @@
 <body>
  <?php include ("include/header.htm"); ?>
 
-    <!-- Page Content -->
-    <div class="container">
-
-        <!-- Page Heading/Breadcrumbs -->
-        <div class="row">
-            <div class="col-lg-12">
-                <h1 class="page-header">
-                    <small>Спутниковые телефоны</small>
-                </h1>
-                <ol class="breadcrumb">
-                    <li><a href="/">Главная</a>
-                    </li>
-                    <li class="active">Спутниковые телефоны</li>
-                </ol>
-            </div>
-        </div>
-        <!-- /.row -->
-
-        <!-- Intro Content -->
-        <div class="row sat-info">
-            <div class="col-md-6">
-            <br>
-            <br>
-                <img class="img-responsive" src="img/stphone.jpg" alt="Спутниковая связь">
-            </div>
-            <div class="col-md-6"> 
-                <h2>О спутниковых телефонах</h2>
-                <p>Спутниковые телефоны - удобное и простое в использовании средство, позволяющее вам быть на связи в любое время, в любой точке планеты.</p>
-                <p>На данный момент сотовая сеть покрывает лишь около 10% поверхности Земли. Еще меньший процент покрытия в морском сегменте.</p>
-                <p>В деловых поездках, путешествиях, морских походах, в экстремальных условиях...легче перечислить где вам не пригодится спутниковый телефон. Спутниковую связь можно использовать в любой точке планеты и даже полярные зоны также охвачены сигналом (только у оператора Iridium). Единственным условием при котором вы получаете четкую и стабильную связь — необходимость чтобы антенна телефона "видела небо". В некоторых местах аппарат будет работать у окна в офисе, либо можно использовать внешнюю антенну.</p>
-                <p>Если Вы не уверены с выбором спутникового телефона — свяжитесь с нашими специалистами в телефонном режиме или оставьте заявку в онлайн форме, мы свяжемся с вами и подберем оборудование подходящее именно под ваши нужды и бюджет. Купить спутниковый телефон в Киеве.</p>
-                <p>Мы предлагаем сервис полного цикла, начиная с помощи в подборе спутникового телефона и дальнейшей помощи в использовании (напоминания о необходимости пополнения счета, открытия кредитных линий и т.п.). На все наши товары распространяется 1 год гарантии от производителя. Мы всегда идем на встречу нашим клиентам в форс-мажорных ситуациях, например, если перед поездкой ваш спутниковый телефон начал барахлить — мы предоставим вам другой, пока ваш находится в ремонте. </p>
-                <p><b>На территории Украины прослушать любой спутниковый телефон невозможно так как отсутствуют наземные станции сопряжения.</b></p>
-            </div>
-        </div>
-        <!-- /.row -->
-
-        <!-- Team Members -->
-        <div class="row">
+                <!-- Team Members -->
+                    <div class="row">
 
                 <div class="col-md-4 text-center">
                 <a href="IsatPhone2.php">
@@ -224,7 +187,7 @@
                     </div>
                     </a>
                 </div>
-                
+
                 <div class="col-md-4 text-center">
                 <a href="Satsleeve.php">
                     <div class="thumbnail">
@@ -249,14 +212,14 @@
 
 
                 <div style="margin-top: 3px" class="col-lg-12">
-        	        <h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, но если Вы хотите купить несколько штук, пожалуйста, уточняйте наличие у наших менеджеров. <br> Средний срок поставки любой позиции от 2 до 7 дней. Есть также услуга <a href="arenda.php">аренды спутниковых телефонов</a> и оборудования. <br> <br> <a href="phone-bu.php">Спутниковые телефоны б/у</a></h5><br>
-        	        <h5><a href="iridium.php">Тарифы Iridium</a>, <a href="inmarsat.php">Тарифы Inmarsat</a>, <a href="thuraya.php">Тарифы Thuraya</a>, <a href="globalstar.php">Тарифы Globalstar</a>.</h5>
-    		    </div>
-        </div> 
-    </div>
-    <!-- /.container -->
-        <!-- Footer -->
-   <?php include ("include/footer.htm"); ?>
+                    <h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, но если Вы хотите купить несколько штук, пожалуйста, уточняйте наличие у наших менеджеров. <br> Средний срок поставки любой позиции от 2 до 7 дней. Есть также услуга <a href="arenda.php">аренды спутниковых телефонов</a> и оборудования. <br> <br> <a href="phone-bu.php">Спутниковые телефоны б/у</a></h5><br>
+                    <h5><a href="iridium.php">Тарифы Iridium</a>, <a href="inmarsat.php">Тарифы Inmarsat</a>, <a href="thuraya.php">Тарифы Thuraya</a>, <a href="globalstar.php">Тарифы Globalstar</a>.</h5>
+                </div>
+                </div> 
+                </div>
+                <!-- /.container -->
+                <!-- Footer -->
+                <?php include ("include/footer.htm"); ?> 
 
 
     <!-- jQuery Version 1.11.0 -->
@@ -264,17 +227,7 @@
 
     <!-- Bootstrap Core JavaScript -->
     <script src="js/bootstrap.min.js"></script>
-
-            <!-- <div class="col-md-4 text-center">
-            <a href="GSP-1700.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/GSP-1700/prev.jpg" alt="globalstar gsp-1700">
-                    <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> GSP-1700 Globalstar </h3>
-                    </div>
-                </div>
-                </a>
-            </div> -->
+    
 </body>
 
 </html>
