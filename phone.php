@@ -118,34 +118,16 @@
                             </div>
                             </a>
                         </div>
-                        <!--Shaut Nano
-                        <div class="col-md-4 text-center">
-                            <a href="shout-nano.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/shautnano-1.jpg" alt="Shaut Nano">
-                                <div class="caption">
-                                    <h3><small><span class="label label-default">Снят с производства</span><br>Iridium</small> <br>Shaut Nano TS</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
-                        <!--DeLorme inReach
-                            <div class="col-md-4 text-center">
-                            <a href="delorme.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/delmore-1.jpg" alt="DeLorme inReach">
-                                <div class="caption">
-                                    <h3><small><span class="label label-default">Снять с производства</span><br>Iridium</small> <br>DeLorme inReach</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>-->
+                        <div style="margin-top: 3px" class="col-lg-12">
+        	                <h5>Мы всегда стараемся держать в наличии самые популярные модели: Iridium 9575 Extreme, 9555, Iridium GO, Inmarsat iSatPhone 2, Inmarsat iSatHub iSavi, Thuraya XT, Thuraya Satsleeve, но если Вы хотите купить несколько штук, пожалуйста, уточняйте наличие у наших менеджеров. <br> Средний срок поставки любой позиции от 2 до 7 дней. Есть также услуга <a href="arenda.php">аренды спутниковых телефонов</a> и оборудования. <br> <br> <a href="phone-bu.php">Спутниковые телефоны б/у</a></h5><br>
+        	                <h5><a href="iridium.php">Тарифы Iridium</a>, <a href="inmarsat.php">Тарифы Inmarsat</a>, <a href="thuraya.php">Тарифы Thuraya</a>, <a href="globalstar.php">Тарифы Globalstar</a>.</h5>
+    		            </div>
                 </div>
-		</div>  
+        </div> 
     </div>
     <!-- /.container -->
         <!-- Footer -->
-      <?php include ("include/footer.htm"); ?>
+   <?php include ("include/footer.htm"); ?> 
 
 
     <!-- jQuery Version 1.11.0 -->
