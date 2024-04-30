@@ -9,7 +9,7 @@
     <meta name="description" content="спутниковые трекеры, трекер Garmin Iridium">
     <meta name="keywords" content="Спутниковые трекеры позволяют использовать передачу данных, смс, геопозиции и вести текстовую переписку с любой точки планеты">
 
-   <title>Спутниковые трекеры Iridium</title>
+    <title>Спутниковые телефоны Iridium, Inmarsat и Thuraya</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
