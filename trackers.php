@@ -32,6 +32,18 @@
 <body>
  <?php include ("include/header.htm"); ?>
 
+
+ <script>
+//document.getElementById("demo").innerHTML = "Hello JavaScript!";
+
+price_garmin_msgr = '$450';
+price_garmin_mini = '$550';
+price_garmin_mini2 = '$650';
+
+</script>
+
+
+
     <!-- Page Content -->
     <div class="content">
         <div class="background-trackers"></div>
@@ -71,7 +83,7 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger-prew.jpg" alt="Garmin inReach Messenger">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">$450</span><br>Iridium</small> <br>Garmin inReach Messenger</h3>
+                                    <h3><small><span class="label label-warning">price_garmin_msgr</span><br>Iridium</small> <br>Garmin inReach Messenger</h3>
                                 </div>
                             </div>
                             </a>
