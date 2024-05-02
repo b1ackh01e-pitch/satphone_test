@@ -78,7 +78,7 @@ document.getElementById("1").id = "450";
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger-prew.jpg" alt="Garmin inReach Messenger">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">$385</span><br>Iridium</small> <br>Garmin inReach Messenger</h3>
+                                    <h3><small><span class="label label-warning">$385</span><br>Iridium</small> <br>Garmin Messenger</h3>
                                 </div>
                             </div>
                             </a>
