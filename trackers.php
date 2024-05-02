@@ -51,7 +51,7 @@ document.getElementById("1").id = "450";
             </div>	 
                 <div class="col-lg-12">
                 <hr>
-                        <!--<div class="col-md-4 text-center">
+                        <div class="col-md-4 text-center">
                             <a href="garmin-inreach.php">
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/garmin-inreach-prew.jpg" alt="Garmin Inreach">
@@ -60,7 +60,7 @@ document.getElementById("1").id = "450";
                                 </div>
                             </div>
                             </a>
-                        </div> -->
+                        </div>
 
                         <div class="col-md-4 text-center">
                             <a href="garmin-montana750i.php">
@@ -105,7 +105,7 @@ document.getElementById("1").id = "450";
                             </div>
                             </a>
                         </div>
-                        <!--
+                        
                         <div class="col-md-4 text-center">
                             <a href="rockstar.php">
                             <div class="thumbnail">
@@ -116,7 +116,7 @@ document.getElementById("1").id = "450";
                             </div>
                             </a>
                         </div>
-                        Shaut Nano
+                        <!--Shaut Nano
                         <div class="col-md-4 text-center">
                             <a href="shout-nano.php">
                             <div class="thumbnail">
