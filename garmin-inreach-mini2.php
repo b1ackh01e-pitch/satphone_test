@@ -142,7 +142,7 @@
                             <h3 class="panel-title"><b>Цена</b></h3>
                         </div>
                         <div class="panel-body">
-                            <span class="price">800<sup>$</sup>
+                            <span class="price">570<sup>$</sup>
                         </div>
                         <ul class="list-group text-left">
                        		<li class="list-group-item">Спутниковый трекер <br> <b>Garmin inReach mini 2</b></li>
