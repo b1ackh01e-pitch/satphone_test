@@ -159,7 +159,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="thuraya xt lite">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$1150</span><br>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
+                            <h3><small><span class="label label-warning">$900</span><br>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
                         </div>
                     </div>
                     </a>
