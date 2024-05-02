@@ -51,7 +51,7 @@ document.getElementById("1").id = "450";
             </div>	 
                 <div class="col-lg-12">
                 <hr>
-                        <div class="col-md-4 text-center">
+                        <!--<div class="col-md-4 text-center">
                             <a href="garmin-inreach.php">
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/garmin-inreach-prew.jpg" alt="Garmin Inreach">
@@ -60,14 +60,14 @@ document.getElementById("1").id = "450";
                                 </div>
                             </div>
                             </a>
-                        </div>
+                        </div> -->
 
                         <div class="col-md-4 text-center">
                             <a href="garmin-montana750i.php">
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/Montana 750i/montana750i-prew.jpg" alt="Garmin Montana 750i">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">$1500</span><br>Iridium</small> <br>Garmin Montana 750i</h3>
+                                    <h3><small><span class="label label-warning">$1050</span><br>Iridium</small> <br>Garmin Montana 750i</h3>
                                 </div>
                             </div>
                             </a>
@@ -105,7 +105,7 @@ document.getElementById("1").id = "450";
                             </div>
                             </a>
                         </div>
-
+                        <!--
                         <div class="col-md-4 text-center">
                             <a href="rockstar.php">
                             <div class="thumbnail">
@@ -116,7 +116,7 @@ document.getElementById("1").id = "450";
                             </div>
                             </a>
                         </div>
-                        <!--Shaut Nano
+                        Shaut Nano
                         <div class="col-md-4 text-center">
                             <a href="shout-nano.php">
                             <div class="thumbnail">
@@ -127,7 +127,7 @@ document.getElementById("1").id = "450";
                             </div>
                             </a>
                         </div>
-                        <!--DeLorme inReach
+                        DeLorme inReach
                             <div class="col-md-4 text-center">
                             <a href="delorme.php">
                             <div class="thumbnail">
