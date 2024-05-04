@@ -52,12 +52,8 @@
         </div>
         <!-- /.row -->
 
-        <!-- Portfolio Item Row -->
-        <div class="row">
-
-
-        <div class="col-md-8" align="center" style="margin-top: 10px">
-
+        <!-- Portfolio Item Row --> 
+        <div class="row"> 
             <div class="col-md-8">
                 <div id="carousel-example-generic" class="carousel slide" align="center" data-ride="carousel">
                     <!-- Indicators -->
