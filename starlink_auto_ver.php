@@ -163,9 +163,9 @@
                 </div>
             </div>
         
-            </div>
-     
-            <div class="col-md-4">
+        </div>
+     <!-- 
+            <div class="col-md-4" align="center" style="margin-top: 10px">
                 <h3>Что делает SpotDrive - автомобильную версию Starlink особенно привлекательной?</h3><br>
                 <p>Представляем вам решение для обеспечения связи даже в самых отдаленных и недоступных уголках нашей планеты - автомобильную версию Starlink! Данная антенна позволяет путешествовать безопасно и оставаться на связи даже в труднодоступных местах, где обычные сети не работают.</p><br>
                 <h3>Как использовать SpotDrive - автомобильную версия Starlink?</h3><br>
@@ -196,8 +196,8 @@
 			
         </div>
         
- <!-- 
-    <div class="col-md-8" align="center" style="margin-top: 10px">
+ 
+                <div class="col-md-8" align="center" style="margin-top: 10px">
             	<img class="img-responsive" src="img/starlink_autoversion/5.png" alt="starlink_autoversion">
                 </div>
 
