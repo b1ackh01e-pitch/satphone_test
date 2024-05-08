@@ -111,7 +111,7 @@ document.getElementById("1").id = "450";
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/rockstar-1.jpg" alt="Iridium RockSTAR">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">$850</span><br>Iridium</small><br>RockSTAR</h3>
+                                    <h3><small><span class="label label-warning">$775</span><br>Iridium</small><br>RockSTAR</h3>
                                 </div>
                             </div>
                             </a>
