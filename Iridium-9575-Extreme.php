@@ -142,7 +142,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><sup></sup>1850<sup>$</sup></span>
-                        <span class="period"><strong> </strong></span>
+                        <span class="period">Анонимное подключение в США</span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
