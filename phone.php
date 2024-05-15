@@ -226,7 +226,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Satsleeve/prev.jpg" alt="satsleeve">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$1500</span><br>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
+                            <h3><small><span class="label label-warning">$1100</span><br>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
                         </div>
                     </div>
                     </a>
