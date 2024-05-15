@@ -204,7 +204,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Thuraya XT/prev.png" alt="thuraya xt">
                         <div class="caption">
-                            <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковый телефон</small> <br> Thuraya XT </h3>
+                            <h3><small><span class="label label-warning">$590</span><br>Спутниковый телефон</small> <br> Thuraya XT </h3>
                         </div>
                     </div>
                     </a>
