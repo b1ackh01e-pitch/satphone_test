@@ -92,10 +92,10 @@
                 <div class="col-md-4">
                 <div class="panel panel-default text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title">1 шт <br /> <span class="label label-info">для iPhone 5/6</span></h3>
+                        <h3 class="panel-title">1 шт <br /> <span class="label label-info">для Samsung или iPhone<</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>800<sup>$</sup></span>
+                        <span class="price"><sup></sup>1650<sup>$</sup></span>
                         <span class="period"><strong>Анонимное подключение в АОЭ</strong></span>
                     </div>
                     <ul class="list-group">
@@ -111,11 +111,11 @@
             <div class="col-md-4">
                 <div class="panel panel-default text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"> 1 шт <br /> <span class="label label-info">для Samsung Galaxy S3/S4</span></h3>
+                        <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-info">для Samsung или iPhone</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>700<sup>$</sup></span>
-                        <span class="period"><strong>Анонимное подключение в АОЭ</strong></span>
+                        <span class="price"><sup></sup>1575<sup>$</sup></span>
+                        <span class="period"><strong>Цена в гривне расчитывается по текущему курсу</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
@@ -134,8 +134,8 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><sup></sup>1500<sup>$</sup></span>
+                        <span class="period"><strong>Вместе — дешевле</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
