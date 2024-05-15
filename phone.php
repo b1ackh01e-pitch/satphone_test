@@ -136,7 +136,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/x5/prew.png" alt="thuraya x5">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$590</span><br>Спутниковый смартфон</small> <br> Thuraya X5 Touch</h3>
+                            <h3><small><span class="label label-warning">$1950</span><br>Спутниковый смартфон</small> <br> Thuraya X5 Touch</h3>
                         </div>
                     </div>
                     </a>
