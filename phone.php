@@ -80,7 +80,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/IsatPhone2/prev.jpg" alt="спутниковый телефон inmarsat isatphone">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$1450</span><br>Спутниковый телефон</small> <br>Inmarsat IsatPhone 2</h3>
+                            <h3><span class="label label-warning">$1450</span><br><small>Спутниковый телефон</small> <br>Inmarsat IsatPhone 2</h3>
                         
                         </div>
                     </div>
@@ -92,7 +92,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Iridium 9555/prev-1.png" alt="спутниковый телефон iridium 9555">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$1650</span><br>Спутниковый телефон</small> <br> Iridium 9555 </h3>
+                            <h3><span class="label label-warning">$1650</span><br><small>Спутниковый телефон</small> <br> Iridium 9555 </h3>
                         </div>
                     </div>
                     </a>
@@ -103,7 +103,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/9575 Extreme/prev.jpg" alt="спутниковый телефон iridium 9575">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$1850</span><br>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
+                            <h3><span class="label label-warning">$1850</span><br><small>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
                         </div>
                     </div>
                     </a>
@@ -114,7 +114,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/9575 Extreme/ptt-prev.jpeg" alt="спутниковый телефон iridium ptt">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$2200</span><br>Спутниковый телефон + рация</small> <br> Iridium 9575 PTT </h3>
+                            <h3><span class="label label-warning">$2200</span><br><small>Спутниковый телефон + рация</small> <br> Iridium 9575 PTT </h3>
                         </div>
                     </div>
                     </a>
@@ -125,7 +125,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="спутниковый телефон Иридиум">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$1850</span><br>Спутниковый терминал </small> <br> Iridium Go </h3>
+                            <h3><span class="label label-warning">$1850</span><br><small>Спутниковый терминал </small> <br> Iridium Go </h3>
                         </div>
                     </div>
                     </a>
@@ -136,7 +136,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/x5/prew.png" alt="thuraya x5">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$1950</span><br>Спутниковый смартфон</small> <br> Thuraya X5 Touch</h3>
+                            <h3><span class="label label-warning">$1950</span><br><small>Спутниковый смартфон</small> <br> Thuraya X5 Touch</h3>
                         </div>
                     </div>
                     </a>
@@ -148,7 +148,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Thuraya XT dual/prev.jpg" alt="thuraya xt dual">
                         <div class="caption">
-                            <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковый телефон</small> <br> Thuraya XT Dual </h3>
+                            <h3><span class="label label-default">Снят с производства</span><br><small>Спутниковый телефон</small> <br> Thuraya XT Dual </h3>
                         </div>
                     </div>
                     </a>
@@ -159,7 +159,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Thuraya XT Lite/prev.jpg" alt="thuraya xt lite">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$900</span><br>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
+                            <h3><span class="label label-warning">$900</span><br><small>Спутниковый телефон</small> <br> Thuraya XT Lite </h3>
                         </div>
                     </div>
                     </a>
@@ -170,7 +170,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/xt-pro-dual/prew.png" alt="thuraya xt pro dual">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
+                            <h3><span class="label label-warning">Под заказ</span><br><small>Спутниковый телефон</small> <br> Thuraya XT PRO DUAL</h3>
                         </div>
                     </div>
                     </a>
@@ -181,7 +181,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/thuraya xt pro/prev.jpeg" alt="thuraya xt pro">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$1650</span><br>Спутниковый телефон</small> <br> Thuraya XT PRO </h3>
+                            <h3><span class="label label-warning">$1650</span><br><small>Спутниковый телефон</small> <br> Thuraya XT PRO </h3>
                         </div>
                     </div>
                     </a>
@@ -193,7 +193,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
                         <div class="caption">
-                            <h3><small><span class="label label-default">Снят с производства</span><br>Спутниковый телефон </small><br> Globalstar GSP-2900</h3>
+                            <h3><span class="label label-default">Снят с производства</span><br><small>Спутниковый телефон </small><br> Globalstar GSP-2900</h3>
                         </div>
                     </div>
                     </a>
@@ -204,7 +204,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Thuraya XT/prev.png" alt="thuraya xt">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$590</span><br>Спутниковый телефон</small> <br> Thuraya XT </h3>
+                            <h3><span class="label label-warning">$590</span><br><small>Спутниковый телефон</small> <br> Thuraya XT </h3>
                         </div>
                     </div>
                     </a>
@@ -215,7 +215,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Thuraya-Skyphone/thurayaskyphoneproductprew-.png" alt="Thuraya Skyphone">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$2000</span><br>Спутниковый телефон</small> <br>Thuraya Skyphone</h3>
+                            <h3><span class="label label-warning">$2000</span><br><small>Спутниковый телефон</small> <br>Thuraya Skyphone</h3>
                         </div>
                     </div>
                     </a>
@@ -226,7 +226,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Satsleeve/prev.jpg" alt="satsleeve">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">$1100</span><br>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
+                            <h3><span class="label label-warning">$1100</span><br><small>Спутниковая накладка</small> <br> Thuraya SatSleeve </h3>
                         </div>
                     </div>
                     </a>
@@ -237,7 +237,7 @@
                    <div class="thumbnail">
                        <img class="img-responsive" src="img/GSP-1700/prev.jpg" alt="globalstar gsp-1700">
                         <div class="caption">
-                        <h3><small><span class="label label-warning">$800</span><br>Спутниковый телефон</small> <br> GSP-1700 Globalstar </h3>
+                        <h3><span class="label label-warning">$800</span><br><small>Спутниковый телефон</small> <br> GSP-1700 Globalstar </h3>
                         </div>
                      </div>
                     </a>
