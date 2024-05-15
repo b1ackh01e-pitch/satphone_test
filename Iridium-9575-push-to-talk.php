@@ -130,7 +130,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><h4><del>2400 $</del></h4><sup></sup>2310<sup>$</sup></span>
-                        <span class="period">Полный набор</span>
+                        <span class="period"><strong>Полный набор</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Iridium 9555 PTT</li>
