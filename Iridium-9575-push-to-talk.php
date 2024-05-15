@@ -129,7 +129,7 @@
                         <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>Iridium 9555 + Pelican Case</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>2310 $</del></h4><sup></sup><sup>$</sup></span>
+                        <span class="price"><h4><del>2400 $</del></h4><sup></sup>2310<sup>$</sup></span>
                         <span class="period">Полный набор</span>
                     </div>
                     <ul class="list-group">
@@ -151,7 +151,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>2200 $</del></h4><sup></sup><sup>$</sup></span>
+                        <span class="price"><h4><del>2300 $</del></h4><sup></sup>2200<sup>$</sup></span>
                         <span class="period"><strong>Цена по запросу</strong></span>
                     </div>
                     <ul class="list-group">
