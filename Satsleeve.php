@@ -40,14 +40,14 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				Спутниковая накладка Thuraya SatSleeve
+				Спутниковая накладка Thuraya SatSleeve +
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
                     <li><a href="phone.php">Спутниковые телефоны</a>
 					</li>
-                    <li class="active">Спутниковая накладка Thuraya SatSleeve</li>
+                    <li class="active">Спутниковая накладка Thuraya SatSleeve +</li>
                 </ol>
             </div>
         </div>
@@ -95,7 +95,7 @@
                         <h3 class="panel-title">1 шт <br /> <span class="label label-info">для Samsung или iPhone<</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1650<sup>$</sup></span>
+                        <span class="price"><sup></sup>1200<sup>$</sup></span>
                         <span class="period"><strong>Анонимное подключение в АОЭ</strong></span>
                     </div>
                     <ul class="list-group">
@@ -114,7 +114,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-info">для Samsung или iPhone</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1575<sup>$</sup></span>
+                        <span class="price"><sup></sup>1150<sup>$</sup></span>
                         <span class="period"><strong>Цена в гривне расчитывается по текущему курсу</strong></span>
                     </div>
                     <ul class="list-group">
@@ -134,7 +134,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1500<sup>$</sup></span>
+                        <span class="price"><sup></sup>1100<sup>$</sup></span>
                         <span class="period"><strong>Вместе — дешевле</strong></span>
                     </div>
                     <ul class="list-group">
@@ -156,13 +156,13 @@
      
             <div class="col-md-4">
                 <h3>Описание модели</h3>
-                <p class="lead"><a href="satsleeve-hotspot.php">Обновленная модель Thuraya SatSleeve Hotspot >>></a></p>
-                <p>Спутниковая накладка <b>Thuraya SatSleeve</b> - это быстрый и удобный способ превратить iPhone (есть также версия для Samsung Galaxy) в спутниковый телефон с полноценными функциями смартфона.</p>
+                <p class="lead"><a href="satsleeve-hotspot.php">Обновленная модель Thuraya SatSleeve + >>></a></p>
+                <p>Спутниковая накладка <b>Thuraya SatSleeve +</b> - это быстрый и удобный способ превратить iPhone (есть также версия для Samsung Galaxy) в спутниковый телефон с полноценными функциями смартфона.</p>
                 <p>В то время как iPhone поддерживает связь только в условиях наличия станций мобильных операторов, Thuraya SatSleeve позволит пользоваться услугами  самой современной спутниковой связью даже в самых удаленных уголках планеты.</p>
- 				<p><b>SatSleeve</b> предоставляет доступ к телефонным звонкам, электронной почте, мгновенным сообщениям, необходимым приложениям и социальным сетям в спутниковом режиме, в более чем 140 странах в зоне покрытия сети Турайя. Обратите внимание на <a href="thuraya.php">тарифы Thuraya</a> очень часто они дешевле, чем использования роуминговой связи. </p>
- 				<p><b>Thuraya SatSleeve</b> будет полезна не только тем, чья работа связана с нахождением в отдаленных районах, но и просто любителям активного отдыха, тем, кого манят заснеженные вершины Гималаев и пустыня Сахара. Оставайтесь на связи с родными и коллегами в путешествиях и командировках, вместе с Турайя.</p>
-				<p>С <b>Thuraya SatSleeve</b> вы всегда будете на связи и обеспечите себе безопасность в любых экстремальных условиях. <br>
-                <br><a href="https://www.youtube.com/watch?v=AvpJjaPX_Ks" target="_blank">Видео обзор Thuraya Satsleeve</a></p> 
+ 				<p><b>SatSleeve +</b> предоставляет доступ к телефонным звонкам, электронной почте, мгновенным сообщениям, необходимым приложениям и социальным сетям в спутниковом режиме, в более чем 140 странах в зоне покрытия сети Турайя. Обратите внимание на <a href="thuraya.php">тарифы Thuraya</a> очень часто они дешевле, чем использования роуминговой связи. </p>
+ 				<p><b>Thuraya SatSleeve +</b> будет полезна не только тем, чья работа связана с нахождением в отдаленных районах, но и просто любителям активного отдыха, тем, кого манят заснеженные вершины Гималаев и пустыня Сахара. Оставайтесь на связи с родными и коллегами в путешествиях и командировках, вместе с Турайя.</p>
+				<p>С <b>Thuraya SatSleeve +</b> вы всегда будете на связи и обеспечите себе безопасность в любых экстремальных условиях. <br>
+                <br><a href="https://www.youtube.com/watch?v=AvpJjaPX_Ks" target="_blank">Видео обзор Thuraya Satsleeve +</a></p> 
                 
             </div>
             <div class="col-md-4">
@@ -184,7 +184,7 @@
         <!-- /.row -->
 
 		<div>
-		<h5>Купить спутниковый адаптер-чехол Thuraya SatSleeve в Киеве, Одессе. Бесплатная доставка по Украине. <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. </h5>
+		<h5>Купить спутниковый адаптер-чехол Thuraya SatSleeve + в Киеве, Одессе. Бесплатная доставка по Украине. <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год. </h5>
 		</div>
 
     </div>
