@@ -152,7 +152,7 @@
                     </div>
                     <div class="panel-body">
                         <span class="price"><h4><del>2300 $</del></h4><sup></sup>2200<sup>$</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="period"><strong>Полный набор</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
