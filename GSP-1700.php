@@ -94,7 +94,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>500<sup>$</sup></span>
+                        <span class="price"><sup></sup>880<sup>$</sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> <small>Покажите где и получите дешевле найденного!</small></span>
                     </div>
                     <ul class="list-group">
@@ -113,7 +113,7 @@
                         <h3 class="panel-title"><span class="label label-success">Полный комплект</span> <br> <br> <b>GSP-1700 + 500 min + GIK-1700</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1350<sup>$</sup></span>
+                        <span class="price"><sup></sup>840<sup>$</sup></span>
                         <span class="period"><strong>Вместе — дешевле</strong></span>
                     </div>
                     <ul class="list-group">
@@ -135,8 +135,8 @@
                         <h3 class="panel-title"><span class="label label-success">Любимый клиент</span> <br> <br> 5 шт и более</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><sup></sup>800<sup>$</sup></span>
+                        <span class="period"><strong>Вместе — дешевле</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
