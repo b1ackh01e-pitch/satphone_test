@@ -114,7 +114,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/9575 Extreme/ptt-prev.jpeg" alt="спутниковый телефон iridium ptt">
                         <div class="caption">
-                            <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый телефон + рация</small> <br> Iridium 9575 PTT </h3>
+                            <h3><small><span class="label label-warning">$2200</span><br>Спутниковый телефон + рация</small> <br> Iridium 9575 PTT </h3>
                         </div>
                     </div>
                     </a>
