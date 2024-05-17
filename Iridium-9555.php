@@ -135,7 +135,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1850 $</del></h4><sup></sup>1650<sup>$</sup></span>
+                        <span class="price"><h4><del>1830 $</del></h4><sup></sup>1630<sup>$</sup></span>
                         <span class="period"><strong>Полный набор</strong></span>
                     </div>
                     <ul class="list-group">
