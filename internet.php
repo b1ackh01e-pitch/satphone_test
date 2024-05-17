@@ -63,7 +63,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Инмарсат">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
+                        <h3><span class="label label-warning">Под заказ</span><small><br>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
                        <span><small>Скорость до 384 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -74,7 +74,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="Иридиум">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small> <br> Iridium Go </h3>
+                        <h3><span class="label label-warning">$1400</span><small><br>Спутниковый терминал </small> <br> Iridium Go </h3>
                         <span><small>Email + погодные данные + голосовая связь</small></span>
                     </div>
                 </div>
@@ -85,7 +85,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br>BGAN Explorer 500</h3>
+                        <h3><span class="label label-warning">$1500</span><small><br>Спутниковый терминал </small><br>BGAN Explorer 500</h3>
                         <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -96,7 +96,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-510-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
+                        <h3><span class="label label-warning">$4200</span><small><br>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
                         <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -107,7 +107,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 700/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br> BGAN Explorer 700 </h3>
+                        <h3><span class="label label-warning">$3500</span><small><br>Спутниковый терминал </small><br> BGAN Explorer 700 </h3>
                         <span><small>Скорость до 492 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -118,7 +118,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-710-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
+                        <h3><span class="label label-warning">$6400</span><small><br>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
                         <span><small>Скорость до 650 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -129,7 +129,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/mcd-4800/mcd-prew.png" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал </small> <br> MCD-4800 The football </h3>
+                        <h3><span class="label label-warning">$13000</span><small><br>Спутниковый терминал </small> <br> MCD-4800 The football </h3>
                        <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -140,7 +140,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Thuraya IP/prev.jpg" alt="Турая">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый модем </small> <br> Thuraya IP </h3>
+                        <h3><span class="label label-warning">$2650</span><small><br>Спутниковый модем </small> <br> Thuraya IP </h3>
                         <span><small>Скорость до 444 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -151,7 +151,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 300/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-default">Снять с производства</span><br>Спутниковый терминал </small><br>BGAN Explorer 300</h3>
+                        <h3><span class="label label-default">Снять с производства</span><small><br>Спутниковый терминал </small><br>BGAN Explorer 300</h3>
                         <span><small>Скорость до 384 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -162,7 +162,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Adaptis/20.jpg" alt="">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small><br>Starlink Adaptis</h3>
+                        <h3><span class="label label-warning">$550</span><small><br>Спутниковый терминал</small><br>Starlink Adaptis</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
@@ -173,7 +173,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый терминал</small><br>Roamsat: автономный мобильный Starlink</h3>
+                        <h3><span class="label label-warning">$4050</span><small><br>Спутниковый терминал</small><br>Roamsat: автономный мобильный Starlink</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
@@ -184,7 +184,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="Starlink">
                     <div class="caption">
-                        <h3><small><span class="label label-warning">Под заказ</span><br>Спутниковый модем</small><br>Автомобильная версия Starlink</h3>
+                        <h3><span class="label label-warning">$800</span><small><br>Спутниковый модем</small><br>Автомобильная версия Starlink</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
