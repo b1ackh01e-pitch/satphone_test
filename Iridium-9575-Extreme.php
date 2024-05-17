@@ -141,7 +141,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1850<sup>$</sup></span>
+                        <span class="price"><sup></sup>1830<sup>$</sup></span>
                         <span class="period">Анонимное подключение в США</span>
                     </div>
                     <ul class="list-group">
