@@ -80,7 +80,7 @@
                 </div>
                 </a>
             </div>
-           <div class="col-md-4 text-center">
+           <!--<div class="col-md-4 text-center">
             <a href="BGAN-Explorer-500.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="">
@@ -90,7 +90,7 @@
                     </div>
                 </div>
                 </a>
-            </div>
+            </div> -->
             <div class="col-md-4 text-center">
             <a href="BGAN-Explorer-510.php">
                 <div class="thumbnail">
