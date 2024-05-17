@@ -184,7 +184,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="Starlink">
                     <div class="caption">
-                        <h3><span class="label label-warning">$800</span><small><br>Спутниковый модем</small><br>Автомобильная версия Starlink</h3>
+                        <h3><span class="label label-warning">$800</span><small><br>Спутниковый модем</small><br>SpotDrive: Автомобильная версия Starlink</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
