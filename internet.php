@@ -168,16 +168,7 @@
                 </div>
                 </a>
             </div>
-            <div class="col-md-4 text-center">
-            <a href="Roamsat.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
-                    <div class="caption">
-                        <h3><span class="label label-warning">$4050</span><small><br>Спутниковый терминал</small><br>Roamsat: автономный мобильный Starlink</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
-                    </div>
-                </div>
-                </a>
+
             </div>
             <div class="col-md-4 text-center">
             <a href="starlink_auto_ver.php">
@@ -190,7 +181,16 @@
                 </div>
                 </a>
             </div>
-          
+            <div class="col-md-4 text-center">
+            <a href="Roamsat.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$4050</span><small><br>Спутниковый терминал</small><br>Roamsat: автономный мобильный Starlink</h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
            </div>
                 <div class="col-lg-12"><p class="lead">На сайте представлены только самые популярные модели спутниковых терминалов. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div> 
      </div> 
