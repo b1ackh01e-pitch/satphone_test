@@ -63,7 +63,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Инмарсат">
                     <div class="caption">
-                        <h3><span class="label label-warning">Под заказ</span><small><br>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
+                        <h3><span class="label label-warning">$1900</span><small><br>Спутниковый терминал</small> <br> Inmarsat iSatHub iSavi </h3>
                        <span><small>Скорость до 384 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
