@@ -54,22 +54,22 @@
 
         <!-- Team Members -->
         <div class="row">
-         <div class="col-md-4 text-center">
+        <!--  <div class="col-md-4 text-center">
         <a href="bgan540.php">
             <div class="thumbnail">
                 <img class="img-responsive" src="img/bgan540/prew.png" alt="bgan 540 m2m">
                 <div class="caption">
-                    <h3><small>Спутниковый терминал</small><br> BGAN Explorer 540 M2M</h3>
+                    <h3><span class="label label-warning">$5490</span><small><br>Спутниковый  терминал </small><br>BGAN Explorer 540 M2M</h3>
                 </div>
             </div>
             </a>
-        </div>
+        </div>-->
         <div class="col-md-4 text-center">
         <a href="gsp-2900.php">
             <div class="thumbnail">
                 <img class="img-responsive" src="img/water/gsp-2900-prev.png" alt="Globalstar">
                 <div class="caption">
-                    <h3><small>Стационарный спутниковый телефон </small><br> Globalstar GSP-2900</h3>
+                    <h3><span class="label label-warning">$1100</span><small><br>Стационарный спутниковый телефон</small><br>Globalstar GSP-2900</h3>
                 </div>
             </div>
             </a>
@@ -79,7 +79,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Isathub/prev.jpg" alt="Инмарсат">
                     <div class="caption">
-                        <h3><small>Мобильный спутниковый терминал </small><br> Inmarsat iSatHub iSavi</h3>
+                        <h3><span class="label label-warning">$1900</span><small><br>Мобильный спутниковый терминал </small><br>Inmarsat iSatHub iSavi</h3>
                     </div>
                 </div>
                 </a>
@@ -89,12 +89,12 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="Иридиум">
                     <div class="caption">
-                        <h3><small>Мобильный спутниковый терминал </small><br> Iridium Go </h3>
+                        <h3><span class="label label-warning">$1850</span><small><br>Мобильный спутниковый терминал </small><br> Iridium Go </h3>
                     </div>
                 </div>
                 </a>
             </div>
-            <div class="col-md-4 text-center">
+            <!-- <div class="col-md-4 text-center">
             <a href="BGAN-Explorer-300.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 300/prev.jpg" alt="">
@@ -103,13 +103,13 @@
                     </div>
                 </div>
                 </a>
-            </div>
+            </div>-->
            <div class="col-md-4 text-center">
             <a href="BGAN-Explorer-500.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 500/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 500</h3>
+                        <h3><span class="label label-warning">$1500</span><small><br>Спутниковый терминал </small><br> BGAN Explorer 500 </h3>
                     </div>
                 </div>
                 </a>
@@ -119,7 +119,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-510-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small><br>BGAN Explorer 510</h3>
+                        <h3><span class="label label-warning">$4200</span><small><br>Спутниковый терминал </small><br> BGAN Explorer 510 </h3>
                     </div>
                 </div>
                 </a>
@@ -129,7 +129,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/BGAN Explorer 700/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small><br> BGAN Explorer 700 </h3>
+                        <h3><span class="label label-warning">$3500</span><small><br>Спутниковый терминал </small><br> BGAN Explorer 700 </h3>
                     </div>
                 </div>
                 </a>
@@ -139,7 +139,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/explorer-710-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
+                        <h3><span class="label label-warning">$6400</span><small><br>Спутниковый терминал </small><br> BGAN Explorer 710 </h3>
                     </div>
                 </div>
                 </a>
@@ -150,8 +150,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/mcd-4800/mcd-prew.png" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал</small> <br> MCD-4800 The football </h3>
-                       
+                        <h3><span class="label label-warning">$13000</span><small><br>Спутниковый терминал </small><br> MCD-4800 The football </h3>
                     </div>
                 </div>
                 </a>
@@ -172,3 +171,4 @@
 </body>
 
 </html>
+7
