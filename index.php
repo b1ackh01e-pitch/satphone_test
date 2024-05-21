@@ -86,13 +86,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
             </div>
             <div class="item">
-                <div class="fill" style="background-image:url('img/slide5.jpg');"></div>
+                <div class="fill" onclick="imgWindow()" style="background-image:url('img/slide5.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Специальное предложение</h2> 
             		<h4><a href="starlink_auto_ver.php" style="color: white;">Автомобильная версия StarLink</a></h4>
                 </div>
             </div>
         </div>
+        
+ 
+
+<script>
+ function imgWindow() {
+  window.open("https://satphone.com.ua/starlink_auto_ver.php") }
+</script>
 
         <!-- Controls -->
         <a class="left carousel-control" href="#myCarousel" data-slide="prev">
