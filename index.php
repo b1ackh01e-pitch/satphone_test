@@ -89,7 +89,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <div class="fill" style="background-image:url('img/slide5.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Специальное предложение</h2> 
-            		<h4>Автомобильная версия StarLink</h4>
+            		<h4><a href="starlink_auto_ver.php" style="color: white;">Автомобильная версия StarLink</a></h4>
                 </div>
             </div>
         </div>
