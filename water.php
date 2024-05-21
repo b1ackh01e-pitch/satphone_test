@@ -61,7 +61,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/water/sailor_4300/prew.png" alt="">
                     <div class="caption">
-                        <h3><small>Морской терминал Iridium Certus</small><br>Cobham Sailor 4300</h3>
+                        <h3><span class="label label-warning">$8300</span><small><br>Спутниковый морской терминал Iridium Certus</small><br>Cobham Sailor 4300</h3>
                         <span><small>Скорость до 700 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -72,7 +72,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Pilot/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал Iridium</small> <br> Iridium Pilot </h3>
+                        <h3><span class="label label-warning">$7550</span><small><br>Спутниковый терминал</small><br>Iridium Pilot</h3>
                         <span><small>Скорость до 134 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -83,7 +83,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/water/sailor250-prev.png" alt="">
                     <div class="caption">
-                        <h3><small>Морской терминал Inmarsat FBB</small><br> Cobham Sailor 150</h3>
+                        <h3><span class="label label-warning">$6450</span><small><br>Спутниковый морской терминал Inmarsat FBB</small><br>Cobham Sailor 150</h3>
                         <span><small>Скорость до 150 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -94,7 +94,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/water/sailor150-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Морской терминал Inmarsat FBB</small><br> Cobham Sailor 250</h3>
+                        <h3><span class="label label-warning">$11500</span><small><br>Спутниковый морской терминал Inmarsat FBB</small><br>Cobham Sailor 250</h3>
                         <span><small>Скорость до 284 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -104,8 +104,8 @@
             <a href="sailor-500.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/water/sailor500-prev.jpg" alt="">
-                    <div class="caption">
-                        <h3><small>Морской терминал Inmarsat FBB</small><br> Cobham Sailor 500</h3>
+                     <div class="caption">
+                        <h3><span class="label label-warning">$19500</span><small><br>Спутниковый морской терминал Inmarsat FBB</small><br>Cobham Sailor 500</h3>
                         <span><small>Скорость до 432 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
@@ -116,8 +116,8 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/mcd-4800/mcd-prew.png" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал </small> <br> MCD-4800 The football </h3>
-                       <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
+                        <h3><span class="label label-warning">$13000</span><small><br>Спутниковый терминал</small><br>MCD-4800 The football</h3>
+                        <span><small>Скорость до 464 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
@@ -127,7 +127,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/vsat/vsat600prew.jpg" alt="VSAT SAILOR 600">
                     <div class="caption">
-                        <h3><small>VSAT THOR 7</small> <br>Sailor 600 Ka</h3>
+                        <h3><span class="label label-warning">$34495</span><small><br>Спутниковый морской терминал VSAT THOR 7</small><br>CSailor 600 Ka</h3>
                         <span><small>Скорость до 20 мбит/сек, безлимитные тарифы</small></span>
                     </div>
                 </div>
@@ -138,7 +138,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/vsat/vsat900prew.jpg" alt="VSAT THOR 7 SAILOR 900">
                     <div class="caption">
-                        <h3><small>VSAT THOR 7</small> <br>Sailor 900 Ka</h3>
+                        <h3><span class="label label-warning">$51495</span><small><br>Спутниковый морской терминал VSAT THOR 7</small><br>CSailor 900 Ka</h3>
                         <span><small>Скорость до 24 мбит/сек, безлимитные тарифы</small></span>
                     </div>
                 </div>
@@ -149,7 +149,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Aurora/prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Морской WiFi Терминал</small><br> Iridium Aurora</h3>
+                        <h3><span class="label label-warning">$2100</span><small><br>Спутниковый Морской WiFi Терминал</small><br>Iridium Aurora</h3>
                         <span><small>Скорость 2.4 кбит/сек + голосовая связь и трекинг</small></span>
                     </div>
                 </div>
@@ -160,7 +160,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/water/sailorfleet-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Морской терминал</small><br> Cobham Sailor Fleet One</h3>
+                        <h3><span class="label label-warning">$5490</span><small><br>Спутниковый морской терминал Inmarsat FBB</small><br>Cobham Sailor Fleet One</h3>
                         <span><small>Скорость до 100 кбит/сек + голосовая связь</small></span>
                     </div>
                 </div>
