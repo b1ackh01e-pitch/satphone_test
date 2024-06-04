@@ -53,17 +53,6 @@
 
         <!-- Team Members -->
         <div class="row">
-            <div class="col-md-4 text-center">
-            <a href="adaptis.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Adaptis/20.jpg" alt="">
-                    <div class="caption">
-                        <h3><span class="label label-warning">$550</span><small><br>Спутниковый терминал</small><br>Starlink Adaptis</h3>
-                        <span><small>Скорость зависит от терминала</small></span>
-                    </div>
-                </div>
-                </a>
-            </div>
 
             </div>
             <div class="col-md-4 text-center">
@@ -88,6 +77,18 @@
                 </div>
                 </a>
            </div>
+           <div class="col-md-4 text-center">
+            <a href="adaptis.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Adaptis/20.jpg" alt="">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$550</span><small><br>Спутниковый терминал</small><br>Starlink Adaptis</h3>
+                        <span><small>Скорость зависит от терминала</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+
                 <div class="col-lg-12"><p class="lead">На сайте представлены только самые популярные модели спутниковых терминалов Starlink. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div> 
      </div> 
 
