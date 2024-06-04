@@ -6,17 +6,17 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="спутниковые трекеры, трекер Garmin Iridium">
-    <meta name="keywords" content="Спутниковые трекеры позволяют использовать передачу данных, смс, геопозиции и вести текстовую переписку с любой точки планеты">
+    <meta name="description" content="Мобильный спутниковый интернет, связь, спутниковые терминалы от Starlink">
+    <meta name="keywords" content="спутниковый модем, спутниковый роутер, спутниковая связь, спутниковый интернет, мобильный спутниковый интернет, спутниковый wifi, спутниковый терминал">
 
-   <title>Спутниковые трекеры Iridium</title>
+   <title>Спутниковая связь, спутниковый интернет Starlink</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
 
     <!-- Custom CSS -->
     <link href="css/modern-business.css" rel="stylesheet">
-	<link href="css/style.css" rel="stylesheet">
+
     <!-- Custom Fonts -->
     <link href="font-awesome-4.1.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
 
@@ -30,128 +30,79 @@
 </head>
 
 <body>
- <?php include ("include/header.htm"); ?>
-
-
-<script> 
-document.getElementById("1").id = "450";
-</script>
-
-
+   <?php include ("include/header.htm"); ?>
 
     <!-- Page Content -->
-    <div class="content">
-        <div class="background-trackers"></div>
-    </div>
     <div class="container">
+
+        <!-- Page Heading/Breadcrumbs -->
         <div class="row">
             <div class="col-lg-12">
-                <h1 class="page-header">Спутниковые трекеры</h1>
-                <p>Персональные спутниковые трекеры позволяют отправлять данные, геопозицию или подать сигнал о бедствии. Спутниковые трекеры работают по всей планете, отличаются длительной автономной работой и высокой степенью защиты от негативных воздействий внешней среды. Отправлясь в отдаленные районы, где нет покрытия стационарных и сотовых сетей — спутниковый трекер является неотъемлемым атрибутом подобной поездки. Более того, некоторые модели трекеров позволяют не только отправлять координаты и мелкие пакеты данных, но и использовать двухстороннюю текстовую связь. Спутниковый трекер может быть отличной альтернативой спутниковому телефону из-за сравнительно меньшей стоимости как оборудования, так и услуг.</p>
-            </div>	 
-                <div class="col-lg-12">
-                <hr>
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-inreach.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/garmin-inreach-prew.jpg" alt="Garmin Inreach">
-                                <div class="caption">
-                                    <h3><span class="label label-warning">$550</span><small><br>Iridium</small> <br>Garmin inReach</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
+                <h1 class="page-header">
+                    Спутниковый интернет Starlink
+                </h1>
+                <ol class="breadcrumb">
+                    <li><a href="/">Главная</a>
+                    </li>
+                    <li class="active">Спутниковый интернет Starlink</li>
+                </ol>
+            </div>
+        </div>
+        <!-- /.row -->
 
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-montana750i.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/Montana 750i/montana750i-prew.jpg" alt="Garmin Montana 750i">
-                                <div class="caption">
-                                    <h3><span class="label label-warning">$1050</span><small><br>Iridium</small> <br>Garmin Montana 750i</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
 
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-inreach-messenger.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger-prew.jpg" alt="Garmin inReach Messenger">
-                                <div class="caption">
-                                    <h3><span class="label label-warning">$385</span><small><br>Iridium</small> <br>Garmin Messenger</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
-
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-inreach-mini.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/inreach-mini-prew.jpg" alt="Garmin inreach mini">
-                                <div class="caption">
-                                    <h3><span class="label label-warning">$340</span><small><br>Iridium</small> <br>Garmin inReach mini</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
-
-                        <div class="col-md-4 text-center">
-                            <a href="garmin-inreach-mini2.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/inreachmini2-red_prew.jpg" alt="Garmin inreach mini 2">
-                                <div class="caption">
-                                    <h3><span class="label label-warning">$570</span><small><br>Iridium</small> <br>Garmin inReach mini 2</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
-                        
-                        <div class="col-md-4 text-center">
-                            <a href="rockstar.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/rockstar-1.jpg" alt="Iridium RockSTAR">
-                                <div class="caption">
-                                    <h3><span class="label label-warning">$775</span><small><br>Iridium</small><br>RockSTAR</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
-                        <!--Shaut Nano
-                        <div class="col-md-4 text-center">
-                            <a href="shout-nano.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/shautnano-1.jpg" alt="Shaut Nano">
-                                <div class="caption">
-                                    <h3><span class="label label-default">Снят с производства</span><small><br>Iridium</small> <br>Shaut Nano TS</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>
-                        DeLorme inReach
-                            <div class="col-md-4 text-center">
-                            <a href="delorme.php">
-                            <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/delmore-1.jpg" alt="DeLorme inReach">
-                                <div class="caption">
-                                    <h3><span class="label label-default">Снять с производства</span><small><br>Iridium</small> <br>DeLorme inReach</h3>
-                                </div>
-                            </div>
-                            </a>
-                        </div>-->
+        <!-- Team Members -->
+        <div class="row">
+            <div class="col-md-4 text-center">
+            <a href="adaptis.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Adaptis/20.jpg" alt="">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$550</span><small><br>Спутниковый терминал</small><br>Starlink Adaptis</h3>
+                        <span><small>Скорость зависит от терминала</small></span>
+                    </div>
                 </div>
-		</div>  
+                </a>
+            </div>
+
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="starlink_auto_ver.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="Starlink">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$800</span><small><br>Спутниковый модем</small><br>SpotDrive: Автомобильная версия Starlink</h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="Roamsat.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$4050</span><small><br>Спутниковый терминал</small><br>Roamsat: автономный мобильный Starlink</h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+           </div>
+                <div class="col-lg-12"><p class="lead">На сайте представлены только самые популярные модели спутниковых терминалов Starlink. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div> 
+     </div> 
+
     </div>
     <!-- /.container -->
         <!-- Footer -->
-      <?php include ("include/footer.htm"); ?>
 
+        <?php include ("include/footer.htm"); ?>
 
     <!-- jQuery Version 1.11.0 -->
     <script src="js/jquery-1.11.0.js"></script>
 
     <!-- Bootstrap Core JavaScript -->
     <script src="js/bootstrap.min.js"></script>
-    
+
 </body>
 
 </html>
