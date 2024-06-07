@@ -53,7 +53,6 @@
 
         <!-- Team Members -->
         <div class="row">
-            </div>
             <div class="col-md-4 text-center">
             <a href="starlink_gen3.php">
                 <div class="thumbnail">
