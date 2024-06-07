@@ -53,12 +53,22 @@
 
         <!-- Team Members -->
         <div class="row">
-
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="starlink_gen3.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img\starlink\gen3\1.png" alt="Starlink">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$700</span><small><br>Терминал для спутникового интернета</small><br>Starlink GEN 3/V3</h3>
+                        <span><small></small></span>
+                    </div>
+                </div>
+                </a>
             </div>
             <div class="col-md-4 text-center">
             <a href="starlink_auto_ver.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="Starlink">
+                    <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="SpotDrive">
                     <div class="caption">
                         <h3><span class="label label-warning">$800</span><small><br>Спутниковый модем</small><br>SpotDrive: Автомобильная версия Starlink</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
@@ -80,7 +90,7 @@
            <div class="col-md-4 text-center">
             <a href="adaptis.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/Adaptis/20.jpg" alt="">
+                    <img class="img-responsive" src="img/Adaptis/20.jpg" alt="Adaptis">
                     <div class="caption">
                         <h3><span class="label label-warning">$550</span><small><br>Спутниковый терминал</small><br>Starlink Adaptis</h3>
                         <span><small>Скорость зависит от терминала</small></span>
