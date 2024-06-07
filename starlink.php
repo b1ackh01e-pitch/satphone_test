@@ -59,7 +59,7 @@
                     <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink">
                     <div class="caption">
                         <h3><span class="label label-warning">$700</span><small><br>Терминал для спутникового интернета</small><br>Starlink GEN 3/V3</h3>
-                        <span><small></small></span>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
                 </a>
