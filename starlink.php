@@ -56,7 +56,7 @@
             <div class="col-md-4 text-center">
             <a href="starlink_gen3.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen3\1.png" alt="Starlink">
+                    <img class="img-responsive" src="img\starlink\gen3\1.jpg" alt="Starlink">
                     <div class="caption">
                         <h3><span class="label label-warning">$700</span><small><br>Терминал для спутникового интернета</small><br>Starlink GEN 3/V3</h3>
                         <span><small></small></span>
