@@ -67,16 +67,16 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img\starlink\gen3\1.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\gen2\1.jpg" alt="Starlink Gen3">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen3\2.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\gen2\2.jpg" alt="Starlink Gen3">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen3\3.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\gen2\3.jpg" alt="Starlink Gen3">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen3\4.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\gen2\4.jpg" alt="Starlink Gen3">
                         </div>
                     </div>
                     
@@ -97,7 +97,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>800 $</del></h4><sup></sup>740<sup>$</sup></span>
+                        <span class="price"><h4><del>700 $</del></h4><sup></sup>660<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -116,7 +116,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>770 $</del></h4><sup></sup>720<sup>$</sup></span>
+                        <span class="price"><h4><del>680 $</del></h4><sup></sup>630<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -137,7 +137,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>750 $</del></h4><sup></sup>700<sup>$</sup></span>
+                        <span class="price"><h4><del>650 $</del></h4><sup></sup>600<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
