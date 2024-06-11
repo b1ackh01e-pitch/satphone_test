@@ -65,6 +65,17 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="starlink_gen3.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img\starlink\gen2\first.jpg" alt="Starlink">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$600</span><small><br>Терминал для спутникового интернета</small><br>Starlink<br> Generation 2</h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="starlink_auto_ver.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="SpotDrive">
