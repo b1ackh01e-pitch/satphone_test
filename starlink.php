@@ -56,7 +56,7 @@
             <div class="col-md-4 text-center">
             <a href="starlink_gen3.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink">
+                    <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink V3">
                     <div class="caption">
                         <h3><span class="label label-warning">$700</span><small><br>Терминал для спутникового интернета</small><br>Starlink<br> Generation 3</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
@@ -65,9 +65,9 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="starlink_gen3.php">
+            <a href="starlink_gen2.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen2\first.jpg" alt="Starlink">
+                    <img class="img-responsive" src="img\starlink\gen2\first.jpg" alt="Starlink V2">
                     <div class="caption">
                         <h3><span class="label label-warning">$600</span><small><br>Терминал для спутникового интернета</small><br>Starlink<br> Generation 2</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
