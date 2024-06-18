@@ -71,7 +71,6 @@
                         <li data-target="#carousel-example-generic" data-slide-to="9"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="10"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="11"></li>
-                        <li data-target="#carousel-example-generic" data-slide-to="12"></li>
                     </ol>
 
                     <!-- Wrapper for slides -->
