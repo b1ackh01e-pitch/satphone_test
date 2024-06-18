@@ -113,7 +113,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Adaptis/20.jpg" alt="Adaptis">
                     <div class="caption">
-                        <h3><span class="label label-warning">$550</span><small><br>Спутниковый терминал</small><br>Starlink Adaptis</h3>
+                        <h3><span class="label label-warning">$550</span><small><br>Спутниковый терминал</small><br>Adaptis - модификация Starlink для путешествий</h3>
                         <span><small>Скорость зависит от терминала</small></span>
                     </div>
                 </div>
