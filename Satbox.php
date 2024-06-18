@@ -60,6 +60,17 @@
                     <!-- Indicators -->
                     <ol class="carousel-indicators">
                         <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="1"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="2"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="3"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="4"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="5"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="6"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="7"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="8"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="9"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="10"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="11"></li>
                     </ol>
 
                     <!-- Wrapper for slides -->
@@ -67,37 +78,37 @@
                         <div class="item active">
                             <img class="img-responsive" src="img/Satbox_starlink/1.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/2.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/3.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/4.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/5.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/6.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/7.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/8.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/9.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/10.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/11.jpg" alt="Satbox">
                         </div>
-                        <div class="item active">
+                        <div class="item">
                             <img class="img-responsive" src="img/Satbox_starlink/12.jpg" alt="Satbox">
                         </div>
                     </div>
