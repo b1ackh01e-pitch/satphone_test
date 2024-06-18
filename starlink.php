@@ -76,7 +76,7 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="satbox.php">
+            <a href="Satbox.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Satbox_starlink/first.jpg" alt="Satbox">
                     <div class="caption">
