@@ -76,6 +76,17 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="satbox.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Satbox_starlink/1.jpg" alt="Satbox">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$2900</span><small><br>Терминал для спутникового интернета</small><br>Satbox - модифицированный Starlink на АКБ</h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="starlink_auto_ver.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="SpotDrive">
