@@ -101,7 +101,7 @@
                         <h3 class="panel-title">1 шт <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body" itemprop="offers">
-                        <span class="price" itemprop="price" content="1900.00"><sup></sup>1970<sup itemprop="priceCurrency" content="USD">$</sup></span>
+                        <span class="price" itemprop="price" content="1790.00"><sup></sup>1790<sup itemprop="priceCurrency" content="USD">$</sup></span>
                         <span class="period"><strong>Анонимное подключение в США</strong></span>
                     </div>
                     <ul class="list-group">
@@ -120,7 +120,7 @@
                         <h3 class="panel-title">2-4 шт <span class="label label-success">Полный набор</span> <br> <br> <b>Iridium 9575 + 300 min</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1880<sup>$</sup></span>
+                        <span class="price"><sup></sup>1710<sup>$</sup></span>
                         <span class="period">Анонимное подключение в США</span>
                     </div>
                     <ul class="list-group">
@@ -141,7 +141,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1790<sup>$</sup></span>
+                        <span class="price"><sup></sup>1630<sup>$</sup></span>
                         <span class="period">Анонимное подключение в США</span>
                     </div>
                     <ul class="list-group">
