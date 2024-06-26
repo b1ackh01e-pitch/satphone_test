@@ -103,7 +103,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/9575 Extreme/prev.jpg" alt="спутниковый телефон iridium 9575">
                         <div class="caption">
-                            <h3><span class="label label-warning">$1850</span><br><small>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
+                            <h3><span class="label label-warning">$1630</span><br><small>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
                         </div>
                     </div>
                     </a>
