@@ -104,32 +104,14 @@
                 <p>Сам режим PTT представляет из себя полноценную функцию спутниковой рации. Пользователю предоставляется личный кабинет, в котором распеределяются активные устройства на группы и зоны использования (стоимость абонентской платы зависит от количества устройств и размера необходимой зоны. Сама плата за минуты эфирного времени отсутсвует.</p>
              </div>
 
-             <div class="col-md-4">
-                <div class="panel panel-default text-center">
-                    <div class="panel-heading">
-                        <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
-                    </div>
-                    <div class="panel-body" itemprop="offers">
-                        <span class="price" itemprop="price" content="1350.00"><sup></sup>2420<sup itemprop="priceCurrency" content="USD">$</sup></span>
-                        <span class="period"><b>Анонимное подключение в США</b></span>
-                    </div>
-                    <ul class="list-group">
-                   		<li class="list-group-item">Качественный сервис</li>
-                   		<li class="list-group-item">Своевременная доставка</li>
-                        <li class="list-group-item">Тех. поддержка</li>
-                        <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
-                        </li>
-                    </ul>
-                </div>
-            </div>
+
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
                         <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>Iridium 9555 + Pelican Case</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>2400 $</del></h4><sup></sup>2310<sup>$</sup></span>
+                        <span class="price"><h4><del>2400 $</del></h4><sup></sup>2200<sup>$</sup></span>
                         <span class="period"><strong>Полный набор</strong></span>
                     </div>
                     <ul class="list-group">
@@ -148,10 +130,29 @@
             <div class="col-md-4">
                 <div class="panel panel-primary text-center">
                     <div class="panel-heading">
+                        <h3 class="panel-title">2-4 шт<span class="label label-success">Любимый клиент</span></h3>
+                    </div>
+                    <div class="panel-body">
+                        <span class="price"><h4><del>2250 $</del></h4><sup></sup>2090<sup>$</sup></span>
+                        <span class="period"><strong>Полный набор</strong></span>
+                    </div>
+                    <ul class="list-group">
+                   		<li class="list-group-item">Качественный сервис</li>
+                   		<li class="list-group-item">Своевременная доставка</li>
+                        <li class="list-group-item">Тех. поддержка</li>
+                        <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="panel panel-primary text-center">
+                    <div class="panel-heading">
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>2300 $</del></h4><sup></sup>2200<sup>$</sup></span>
+                        <span class="price"><h4><del>2100 $</del></h4><sup></sup>1980<sup>$</sup></span>
                         <span class="period"><strong>Полный набор</strong></span>
                     </div>
                     <ul class="list-group">
