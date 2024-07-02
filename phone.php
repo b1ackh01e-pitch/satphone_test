@@ -92,7 +92,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Iridium 9555/prev-1.png" alt="спутниковый телефон iridium 9555">
                         <div class="caption">
-                            <h3><span class="label label-warning">$1440</span><br><small>Спутниковый телефон</small> <br> Iridium 9555 </h3>
+                            <h3><span class="label label-warning">$1510</span><br><small>Спутниковый телефон</small> <br> Iridium 9555 </h3>
                         </div>
                     </div>
                     </a>
