@@ -108,14 +108,14 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>Iridium 9555 + Pelican Case</b></h3>
+                        <h3 class="panel-title"><span class="label label-danger">Акция</span> <br> <br> <b>Iridium 9575 + Pelican Case</b></h3>
                     </div>
                     <div class="panel-body">
                         <span class="price"><h4><del>2400 $</del></h4><sup></sup>2200<sup>$</sup></span>
                         <span class="period"><strong>Полный набор</strong></span>
                     </div>
                     <ul class="list-group">
-                        <li class="list-group-item">Iridium 9555 PTT</li>
+                        <li class="list-group-item">Iridium 9575 PTT</li>
                         <li class="list-group-item"><b><a href="pelican-case.php">Pelican Case</a></b></li>
                         <li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
