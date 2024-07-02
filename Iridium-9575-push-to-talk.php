@@ -117,10 +117,9 @@
                     <ul class="list-group">
                         <li class="list-group-item">Iridium 9555 PTT</li>
                         <li class="list-group-item"><b><a href="pelican-case.php">Pelican Case</a></b></li>
-                        <li class="list-group-item"><b>Сим-карта в подарок</b></li>
                         <li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
-                        <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
+                        <li class="list-group-item">Тех. поддержка
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
                         <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
