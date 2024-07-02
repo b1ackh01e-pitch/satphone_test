@@ -113,7 +113,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1650 $</del></h4><sup></sup>1520<sup>$</sup></span>
+                        <span class="price"><h4><del>1650 $</del></h4><sup></sup>1570<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -128,13 +128,13 @@
                     </ul>
                 </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-md-4">  
                 <div class="panel panel-primary text-center">
                     <div class="panel-heading">
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1650 $</del></h4><sup></sup>1450<sup>$</sup></span>
+                        <span class="price"><h4><del>1650 $</del></h4><sup></sup>1540<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
