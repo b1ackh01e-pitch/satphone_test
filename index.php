@@ -3,14 +3,6 @@
 
 <head>
 
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-W9T4VX8');</script>
-<!-- End Google Tag Manager -->
-
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -58,19 +50,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
             <li data-target="#myCarousel" data-slide-to="1"></li>
             <li data-target="#myCarousel" data-slide-to="2"></li>
+            <li data-target="#myCarousel" data-slide-to="3"></li>
         </ol>
 
         <!-- Wrapper for slides -->
         <div class="carousel-inner">
             <div class="item active">
-                <div class="fill" style="background-image:url('img/slidex.jpeg');"></div>
+                <div class="fill" onclick="satPhones()" style="background-image:url('img/slidex.jpeg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковый телефон</h2>
                     <h4>У нас можно купить <a href="phone.php" style="color: white;">спутниковый телефон</a> по лучшим ценам в Украине. <br> Подбор, сервис, поддержка. Доставка по всему миру.</h4>
                 </div>
             </div>
             <div class="item">
-                <div class="fill" style="background-image:url('img/slideint2.jpg');"></div>
+                <div class="fill" onclick="satInternet()" style="background-image:url('img/slideint2.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Спутниковый интернет</h2>
                     <h4>Оборудование спутниковой связи, спутниковые модемы, спутниковый интернет. Будьте online в любом месте на планете.</h4>
@@ -78,13 +71,32 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
             </div>
             <div class="item">
-                <div class="fill" style="background-image:url('img/slide3.jpg');"></div>
+                <div class="fill" onclick="satEquipment()" style="background-image:url('img/slide3.jpg');"></div>
                 <div class="carousel-caption">
                     <h2>Специальные решения</h2> 
             		<h4>Индивидуальные заказы специализированного спутникового оборудования с доставкой по всему миру. Возможность отгрузки прямо на судно.</h4>
                 </div>
             </div>
+            <div class="item">
+                <div class="fill" onclick="spotDrive()" style="background-image:url('img/slide5.jpg');"></div>
+                <div class="carousel-caption">
+                    <h2>Специальное предложение</h2> 
+            		<h4><a href="starlink_auto_ver.php" style="color: white;">Автомобильная версия StarLink</a></h4>
+                </div>
+            </div>
         </div>
+  
+
+<script>
+ function satPhones() {
+  window.open("https://satphone.com.ua/phone.php") }
+ function satInternet() {
+  window.open("https://satphone.com.ua/internet.php") }
+  function satEquipment() {
+  window.open("https://satphone.com.ua/wae.php") }
+  function spotDrive() {
+  window.open("https://satphone.com.ua/starlink_auto_ver.php") }
+</script>
 
         <!-- Controls -->
         <a class="left carousel-control" href="#myCarousel" data-slide="prev">

@@ -54,13 +54,24 @@
 
         <!-- Team Members -->
         <div class="row">
+ 
+            <div class="col-md-4 text-center">
+            <a href="BGAN-Explorer-323.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/bgan-323/323-prew.jpg" alt="">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$8500</span><small><br>Спутниковый терминал для транспорта</small><br>BGAN Explorer 323</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+
             <div class="col-md-4 text-center">
             <a href="bgan-explorer-325.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/acc/explorer-325-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал для транспорта</small> <br> BGAN Explorer 325 </h3>
-                       
+                        <h3><span class="label label-warning">$8900</span><small><br>Спутниковый терминал для транспорта</small><br>BGAN Explorer 325</h3>
                     </div>
                 </div>
                 </a>
@@ -71,20 +82,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/bgan-727/727-prew.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал для транспорта</small> <br> BGAN Explorer 727 </h3>
-                       
-                    </div>
-                </div>
-                </a>
-            </div>
-
-            <div class="col-md-4 text-center">
-            <a href="BGAN-Explorer-323.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/bgan-323/323-prew.jpg" alt="">
-                    <div class="caption">
-                        <h3><small>Спутниковый терминал для транспорта</small> <br> BGAN Explorer 323 </h3>
-                       
+                        <h3><span class="label label-warning">$15700</span><small><br>Спутниковый терминал для транспорта</small><br>BGAN Explorer 727</h3>
                     </div>
                 </div>
                 </a>
@@ -95,8 +93,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/earth/Hughes-9450-prev.jpg" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал для транспорта </small> <br> Hughes 9450-C11 </h3>
-                       
+                        <h3><span class="label label-warning">$9900</span><small><br>Спутниковый терминал для транспорта</small><br>Hughes 9450-C11</h3>
                     </div>
                 </div>
                 </a>
@@ -107,8 +104,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/mcd-4800/mcd-prew.png" alt="">
                     <div class="caption">
-                        <h3><small>Спутниковый терминал</small> <br> MCD-4800 The football </h3>
-                       
+                        <h3><span class="label label-warning">$13000</span><small><br>Спутниковый терминал</small><br>MCD-4800 The football</h3>
                     </div>
                 </div>
                 </a>

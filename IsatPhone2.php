@@ -93,7 +93,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body" itemprop="offers">
-                        <span class="price" itemprop="price" content="1100.00"><sup></sup>1200<sup itemprop="priceCurrency" content="USD">$</sup></span>
+                        <span class="price" itemprop="price" content="1600.00"><sup></sup>1600<sup itemprop="priceCurrency" content="USD">$</sup></span>
                         <br>
                         <span class="period"><strong>Анонимное подключение в Англии</strong></span>
                     </div>
@@ -113,8 +113,8 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><h4><del>1650 $</del></h4><sup></sup>1570<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
@@ -128,14 +128,14 @@
                     </ul>
                 </div>
             </div>
-            <div class="col-md-4">
+            <div class="col-md-4">  
                 <div class="panel panel-primary text-center">
                     <div class="panel-heading">
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><h4><del>1650 $</del></h4><sup></sup>1540<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>

@@ -95,20 +95,64 @@
                 </div>
                 <br />
                 <br />
-                <div class="col-md-6 col-md-offset-3">
-                <div class="panel panel-primary text-center">
+                <div class="col-md-4">
+                <div class="panel panel-default text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title">Купить</h3>
+                        <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>3500<sup></sup></span>
-                        <span class="period"><b>Уточняйте актуальную цену.</b> Из-за сезонности спроса на подобное оборудование и различных поставщиков, иногда цена может ощутимо меняться в меньшую сторону.</span>
+                        <span class="price"><h4><del>4700 $</del></h4><sup></sup>4600<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="panel panel-info text-center">
+                    <div class="panel-heading">
+                        <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
+                    </div>
+                    <div class="panel-body">
+                        <span class="price"><h4><del>4500 $</del></h4><sup></sup>4400<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
+                    </div>
+                    <ul class="list-group">
+                        <li class="list-group-item">Качественный сервис</li>
+                   		<li class="list-group-item">Своевременная доставка</li>
+                   		<li class="list-group-item">Хорошие скидки</li>
+                        <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
+                        <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
+                        <li class="list-group-item">Возможность открытия кредитной линии</li>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="panel panel-primary text-center">
+                    <div class="panel-heading">
+                        <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
+                    </div>
+                    <div class="panel-body">
+                        <span class="price"><h4><del>4300 $</del></h4><sup></sup>4200<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
+                    </div>
+                    <ul class="list-group">
+                        <li class="list-group-item">Качественный сервис</li>
+                   		<li class="list-group-item">Своевременная доставка</li>
+                   		<li class="list-group-item"><strong>Внушительные</strong> скидки</li>
+                        <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
+                        <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
+                        <li class="list-group-item">Возможность открытия кредитной линии</li>
+                        <li class="list-group-item">"Дружба" с менеджером</li>
+                        <li class="list-group-item">Гибкие подходы к решению проблем</li>
                         <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
                     </ul>

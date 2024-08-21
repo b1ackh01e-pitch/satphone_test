@@ -94,8 +94,8 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$4450</sup></span>
-                        <span class="period"><strong>Цена в гривне расчитывается по курсу на дату покупки</strong></span>
+                        <span class="price"><h4><del>4750 $</del></h4><sup></sup>4500<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
                    		<li class="list-group-item">Качественный сервис</li>
@@ -113,8 +113,8 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$4250</sup></span>
-                        <span class="period"><strong>Цена в гривне расчитывается по курсу на дату покупкиу</strong></span>
+                        <span class="price"><h4><del>4500 $</del></h4><sup></sup>4250<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
@@ -134,8 +134,8 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$4050</sup></span>
-                        <span class="period"><strong>Цена в гривне расчитывается по курсу на дату покупки</strong></span>
+                        <span class="price"><h4><del>4200 $</del></h4><sup></sup>4050<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>

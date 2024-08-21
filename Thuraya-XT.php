@@ -94,7 +94,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>800<sup>$</sup></span>
+                        <span class="price"><h4><del>850 $</del></h4><sup></sup>650<sup>$</sup></span>
                         <span class="period"><strong>Анонимное подключение в ОАЭ</strong></span>
                     </div>
                     <ul class="list-group">
@@ -113,8 +113,8 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><h4><del>750 $</del></h4><sup></sup>620<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>
@@ -134,8 +134,8 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><h4><del>700 $</del></h4><sup></sup>590<sup>$</sup></span>
+                        <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>

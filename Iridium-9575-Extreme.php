@@ -98,10 +98,10 @@
                 <div class="col-md-4">
                 <div class="panel panel-default text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title">Iridium</h3> <span class="label label-success">Стандарт</span></h3>
+                        <h3 class="panel-title">1 шт <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body" itemprop="offers">
-                        <span class="price" itemprop="price" content="1900.00"><sup></sup>1600<sup itemprop="priceCurrency" content="USD">$</sup></span>
+                        <span class="price" itemprop="price" content="1790.00"><sup></sup>1790<sup itemprop="priceCurrency" content="USD">$</sup></span>
                         <span class="period"><strong>Анонимное подключение в США</strong></span>
                     </div>
                     <ul class="list-group">
@@ -117,11 +117,11 @@
             <div class="col-md-4">
                 <div class="panel panel-info text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title"><span class="label label-success">Полный набор</span> <br> <br> <b>Iridium 9575 + 300 min</b></h3>
+                        <h3 class="panel-title">1 шт <span class="label label-success">Полный набор</span> <br> <br> <b>Iridium 9575 + ваучер на 300 минут</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>2400<sup>$</sup></span>
-                        <span class="period"></span>
+                        <span class="price"><sup></sup>2490<sup>$</sup></span>
+                        <span class="period">Анонимное подключение в США</span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item"><b>Сим-карта в подарок</b></li>
@@ -141,8 +141,8 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
-                        <span class="period"><strong>Цена по запросу</strong></span>
+                        <span class="price"><sup></sup>1700<sup>$</sup></span>
+                        <span class="period">Анонимное подключение в США</span>
                     </div>
                     <ul class="list-group">
                         <li class="list-group-item">Качественный сервис</li>

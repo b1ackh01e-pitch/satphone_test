@@ -32,6 +32,13 @@
 <body>
  <?php include ("include/header.htm"); ?>
 
+
+<script> 
+document.getElementById("1").id = "450";
+</script>
+
+
+
     <!-- Page Content -->
     <div class="content">
         <div class="background-trackers"></div>
@@ -49,7 +56,29 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/garmin-inreach-prew.jpg" alt="Garmin Inreach">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach</h3>
+                                    <h3><span class="label label-warning">$550</span><small><br>Iridium</small> <br>Garmin inReach</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-4 text-center">
+                            <a href="garmin-montana750i.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/trackers/Montana 750i/montana750i-prew.jpg" alt="Garmin Montana 750i">
+                                <div class="caption">
+                                    <h3><span class="label label-warning">$1050</span><small><br>Iridium</small> <br>Garmin Montana 750i</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+
+                        <div class="col-md-4 text-center">
+                            <a href="garmin-inreach-messenger.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/trackers/InReach msngr/inreach-messenger-prew.jpg" alt="Garmin inReach Messenger">
+                                <div class="caption">
+                                    <h3><span class="label label-warning">$385</span><small><br>Iridium</small> <br>Garmin Messenger</h3>
                                 </div>
                             </div>
                             </a>
@@ -60,42 +89,55 @@
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/inreach-mini-prew.jpg" alt="Garmin inreach mini">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>Garmin inReach mini</h3>
+                                    <h3><span class="label label-warning">$340</span><small><br>Iridium</small> <br>Garmin inReach mini</h3>
                                 </div>
                             </div>
                             </a>
                         </div>
 
                         <div class="col-md-4 text-center">
-                            <a href="rockstar.php">
+                            <a href="garmin-inreach-mini2.php">
                             <div class="thumbnail">
-                                <img class="img-responsive" src="img/trackers/rockstar-1.jpg" alt="Iridium RockSTAR">
+                                <img class="img-responsive" src="img/trackers/inreachmini2-red_prew.jpg" alt="Garmin inreach mini 2">
                                 <div class="caption">
-                                    <h3><small><span class="label label-warning">Под заказ 7 дней</span><br>Iridium</small> <br>RockSTAR</h3>
+                                    <h3><span class="label label-warning">$570</span><small><br>Iridium</small> <br>Garmin inReach mini 2</h3>
                                 </div>
                             </div>
                             </a>
                         </div>
+                        
+                        <div class="col-md-4 text-center">
+                            <a href="rockstar.php">
+                            <div class="thumbnail">
+                                <img class="img-responsive" src="img/trackers/rockstar-1.jpg" alt="Iridium RockSTAR">
+                                <div class="caption">
+                                    <h3><span class="label label-warning">$775</span><small><br>Iridium</small><br>RockSTAR</h3>
+                                </div>
+                            </div>
+                            </a>
+                        </div>
+                        <!--Shaut Nano
                         <div class="col-md-4 text-center">
                             <a href="shout-nano.php">
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/shautnano-1.jpg" alt="Shaut Nano">
                                 <div class="caption">
-                                    <h3><small><span class="label label-default">Снят с производства</span><br>Iridium</small> <br>Shaut Nano TS</h3>
+                                    <h3><span class="label label-default">Снят с производства</span><small><br>Iridium</small> <br>Shaut Nano TS</h3>
                                 </div>
                             </div>
                             </a>
                         </div>
-                        <div class="col-md-4 text-center">
+                        DeLorme inReach
+                            <div class="col-md-4 text-center">
                             <a href="delorme.php">
                             <div class="thumbnail">
                                 <img class="img-responsive" src="img/trackers/delmore-1.jpg" alt="DeLorme inReach">
                                 <div class="caption">
-                                    <h3><small><span class="label label-default">Снять с производства</span><br>Iridium</small> <br>DeLorme inReach</h3>
+                                    <h3><span class="label label-default">Снять с производства</span><small><br>Iridium</small> <br>DeLorme inReach</h3>
                                 </div>
                             </div>
                             </a>
-                        </div>
+                        </div>-->
                 </div>
 		</div>  
     </div>
