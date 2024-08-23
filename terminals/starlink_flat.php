@@ -67,16 +67,16 @@
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img\starlink\gen2\1.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\flat\1.png" alt="Starlink Flat">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen2\2.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\flat\2.jpg" alt="Starlink Flat">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen2\3.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\flat\3.jpg" alt="Starlink Flat">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen2\4.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\flat\4.jpg" alt="Starlink Flat">
                         </div>
                     </div>
                     

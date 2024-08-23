@@ -56,10 +56,9 @@
         <div class="col-md-4 text-center">
             <a href="terminals/starlink_mini.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink V3">
+                    <img class="img-responsive" src="img\starlink\mini\first.png" alt="Starlink Mini">
                     <div class="caption">
-                        <h3><span class="label label-warning">$1000</span><small><br>Терминал для спутникового интернета</small><br>Starlink<br> Generation 3</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                        <h3><span class="label label-warning">$1000</span><small><br> Mini (предзаказ)</h3>
                     </div>
                 </div>
                 </a>
@@ -67,10 +66,9 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_acturated.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen2\first.jpg" alt="Starlink V2">
+                    <img class="img-responsive" src="img\starlink\gen2\first.png" alt="Starlink Gen2">
                     <div class="caption">
-                        <h3><span class="label label-warning">$500</span><small><br>Терминал для спутникового интернета</small><br>Starlink<br> Generation 2</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    <h3><span class="label label-warning">$500</span><small><br> Gen2</h3>
                     </div>
                 </div>
                 </a>
@@ -79,21 +77,19 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_standart.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink V3">
+                    <img class="img-responsive" src="img\starlink\gen3\first.png" alt="Starlink Gen3">
                     <div class="caption">
-                        <h3><span class="label label-warning">$600</span><small><br>Терминал для спутникового интернета</small><br>Starlink<br> Generation 3</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    <h3><span class="label label-warning">$600</span><small><br> Gen3</h3>
                     </div>
                 </div>
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="terminals/starlink_highres.php">
+            <a href="terminals/starlink_highperf.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen2\first.jpg" alt="Starlink V2">
+                    <img class="img-responsive" src="img\starlink\highperf\first.png" alt="Starlink High Perfomance">
                     <div class="caption">
-                        <h3><span class="label label-warning">$3800</span><small><br>Терминал для спутникового интернета</small><br>Starlink<br> Generation 2</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    <h3><span class="label label-warning">$3500</span><small><br> High Perfomance</h3>
                     </div>
                 </div>
                 </a>
@@ -102,10 +98,9 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_flat.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink V3">
+                    <img class="img-responsive" src="img\starlink\flat\first.jpg" alt="Starlink V3">
                     <div class="caption">
-                        <h3><span class="label label-warning">$3500</span><small><br>Терминал для спутникового интернета</small><br>Starlink<br> Generation 3</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    <h3><span class="label label-warning">$3800</span><small><br> High Perfomance Flat</h3>
                     </div>
                 </div>
                 </a>
@@ -113,10 +108,9 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_corporate.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen2\first.jpg" alt="Starlink V2">
+                    <img class="img-responsive" src="img\starlink\corporate\first.jpg" alt="Starlink Corporate">
                     <div class="caption">
-                        <h3><span class="label label-warning">$4500</span><small><br>Терминал для спутникового интернета</small><br>Starlink<br> Generation 2</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    <h3><span class="label label-warning">$4500</span><small><br> Corporate</h3>
                     </div>
                 </div>
                 </a>

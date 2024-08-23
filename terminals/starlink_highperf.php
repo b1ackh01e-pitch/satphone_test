@@ -61,22 +61,18 @@
                         <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="1"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="2"></li>
-                        <li data-target="#carousel-example-generic" data-slide-to="3"></li>
                     </ol>
 
                     <!-- Wrapper for slides -->
                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img\starlink\gen2\1.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\gen2\1.png" alt="Starlink HighPerf">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen2\2.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\gen2\2.jpeg" alt="Starlink HighPerf">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen2\3.jpg" alt="Starlink Gen3">
-                        </div>
-                        <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen2\4.jpg" alt="Starlink Gen3">
+                            <img class="img-responsive" src="img\starlink\gen2\3.jpeg" alt="Starlink HighPerf">
                         </div>
                     </div>
                     
