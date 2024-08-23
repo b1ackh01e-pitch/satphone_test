@@ -66,7 +66,7 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_acturated.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen2\first.jpg" alt="Starlink Gen2">
+                    <img class="img-responsive" src="img\starlink\gen2\first.JPG" alt="Starlink Gen2">
                     <div class="caption">
                     <h3><span class="label label-warning">$500</span><small><br> Gen2</h3>
                     </div>
@@ -87,7 +87,7 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_highperf.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\highperf\first.jpg" alt="Starlink High Perfomance">
+                    <img class="img-responsive" src="img\starlink\highperf\first.JPG" alt="Starlink High Perfomance">
                     <div class="caption">
                     <h3><span class="label label-warning">$3800</span><small><br> High Perfomance</h3>
                     </div>
@@ -98,7 +98,7 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_flat.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\flat\first.jpg" alt="Starlink V3">
+                    <img class="img-responsive" src="img\starlink\flat\first.JPG" alt="Starlink V3">
                     <div class="caption">
                     <h3><span class="label label-warning">$3500</span><small><br> High Perfomance Flat</h3>
                     </div>
