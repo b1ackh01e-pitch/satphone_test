@@ -56,7 +56,7 @@
         <div class="col-md-4 text-center">
             <a href="terminals/starlink_mini.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\mini\first.png" alt="Starlink Mini">
+                    <img class="img-responsive" src="img\starlink\mini\first.jpg" alt="Starlink Mini">
                     <div class="caption">
                         <h3><span class="label label-warning">$1000</span><small><br> Mini (предзаказ)</h3>
                     </div>
@@ -66,7 +66,7 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_acturated.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen2\first.png" alt="Starlink Gen2">
+                    <img class="img-responsive" src="img\starlink\gen2\first.jpg" alt="Starlink Gen2">
                     <div class="caption">
                     <h3><span class="label label-warning">$500</span><small><br> Gen2</h3>
                     </div>
@@ -87,7 +87,7 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_highperf.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\highperf\first.png" alt="Starlink High Perfomance">
+                    <img class="img-responsive" src="img\starlink\highperf\first.jpg" alt="Starlink High Perfomance">
                     <div class="caption">
                     <h3><span class="label label-warning">$3800</span><small><br> High Perfomance</h3>
                     </div>
@@ -98,7 +98,7 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_flat.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\flat\first.png" alt="Starlink V3">
+                    <img class="img-responsive" src="img\starlink\flat\first.jpg" alt="Starlink V3">
                     <div class="caption">
                     <h3><span class="label label-warning">$3500</span><small><br> High Perfomance Flat</h3>
                     </div>
@@ -108,7 +108,7 @@
             <div class="col-md-4 text-center">
             <a href="terminals/starlink_corporate.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\corporate\first.png" alt="Starlink Corporate">
+                    <img class="img-responsive" src="img\starlink\corporate\first.jpg" alt="Starlink Corporate">
                     <div class="caption">
                     <h3><span class="label label-warning">$4500</span><small><br> Corporate</h3>
                     </div>
