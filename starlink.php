@@ -89,7 +89,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img\starlink\highperf\first.png" alt="Starlink High Perfomance">
                     <div class="caption">
-                    <h3><span class="label label-warning">$3500</span><small><br> High Perfomance</h3>
+                    <h3><span class="label label-warning">$3800</span><small><br> High Perfomance</h3>
                     </div>
                 </div>
                 </a>
@@ -100,7 +100,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img\starlink\flat\first.png" alt="Starlink V3">
                     <div class="caption">
-                    <h3><span class="label label-warning">$3800</span><small><br> High Perfomance Flat</h3>
+                    <h3><span class="label label-warning">$3500</span><small><br> High Perfomance Flat</h3>
                     </div>
                 </div>
                 </a>
