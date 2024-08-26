@@ -88,7 +88,7 @@
                 </div>
                 <br />
                 <br />
-              <!--  <div class="col-md-4">
+              <div class="col-md-4">
                 <div class="panel panel-default text-center">
                     <div class="panel-heading">
                         <h3 class="panel-title">1 шт</h3>
@@ -150,11 +150,11 @@
                         </li>
                     </ul>
                 </div>
-            </div> -->
+            </div>
         
         </div>
       
-       <!-- <div class="col-md-4">
+        <div class="col-md-4">
         <h3>ПРИМЕНЕНИЕ</h3><p><br></p><p>Оптимальный выбор для опытных пользователей, бизнеса и корпоративного применения. Обеспечивает лучшую скорость при высоких температурах, может подключаться к большему количеству спутников и устойчив к экстремальным условиям.</p><h3>ЧТО В КОРОБКЕ</h3><p><br></p><p>В комплекте Starlink есть все необходимое для подключения к сети за считанные минуты.</p><ul><li>Терминал Starlink</li><li>База</li><li>Источник питания</li><li>Роутер</li><li>Кабель Starlink, 25 м (82 фута)</li><li>Кабель Ethernet, 5 м (16,5 фута)</li><li>Кабель роутера, 2 м (6,5 фута)</li><li>Кабель переменного тока (Источник питания), 1,8 м (6 футов)</li><li>Кабель переменного тока (Роутер), 1,8 м (6 футов)</li></ul>
        </div>
     </div>
@@ -166,7 +166,7 @@
                 <!--<div class="col-md-8" align="center" style="margin-top: 10px">
             	<img class="img-responsive" src="img/starlink_autoversion/5.png" alt="starlink_autoversion">
                 </div>-->
-        </div>-->
+        </div>
 
         </div>
     <!-- /.container -->
