@@ -167,7 +167,7 @@
                 </div>-->
         </div>-->
 
-    </div>
+        </div>
     <!-- /.container -->
         <!-- Footer -->
 
@@ -180,11 +180,11 @@
     <!-- Bootstrap Core JavaScript -->
     <script src="js/bootstrap.min.js"></script>
     
-            <script>$(function() {
+               <script>$(function() {
             	$("input[name=tovar]").val(document.title);
             	$("input[name=tovar_url]").val(document.URL);
             });
-    </script>
+            </script>
 
     <script type="text/javascript">
 $(document).ready(function() {
