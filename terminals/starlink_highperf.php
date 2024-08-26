@@ -165,7 +165,7 @@
                 <!--<div class="col-md-8" align="center" style="margin-top: 10px">
             	<img class="img-responsive" src="img/starlink_autoversion/5.png" alt="starlink_autoversion">
                 </div>-->
- 
+        </div>
 
     </div>
     <!-- /.container -->
