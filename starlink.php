@@ -54,6 +54,16 @@
         <!-- Team Members -->
         <div class="row">
         <div class="col-md-4 text-center">
+            <a href="starlink_mini.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img\starlink\mini\first.jpg" alt="Starlink Mini">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$1000</span><small><br> Mini (предзаказ)</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="starlink_highperf.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img\starlink\highperf\first.JPG" alt="Starlink High Perfomance">
@@ -64,41 +74,46 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="starlink_auto_ver.php">
+            <a href="starlink_flat.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="SpotDrive">
+                    <img class="img-responsive" src="img\starlink\flat\first.JPG" alt="Starlink V3">
                     <div class="caption">
-                        <h3><span class="label label-warning">$800</span><small><br>Спутниковый модем</small><br>SpotDrive: Автомобильная версия Starlink</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    <h3><span class="label label-warning">$3500</span><small><br> High Perfomance Flat</h3>
                     </div>
                 </div>
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="Roamsat.php">
+            <a href="starlink_corporate.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/Roamsat/6.jpg" alt="Roamsat">
+                    <img class="img-responsive" src="img\starlink\corporate\first.jpg" alt="Starlink Corporate">
                     <div class="caption">
-                        <h3><span class="label label-warning">$4050</span><small><br>Спутниковый терминал</small><br>Roamsat: автономный мобильный Starlink</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
-                    </div>
-                </div>
-                </a>
-           </div>
-           <div class="col-md-4 text-center">
-            <a href="adaptis.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Adaptis/20.jpg" alt="Adaptis">
-                    <div class="caption">
-                        <h3><span class="label label-warning">$550</span><small><br>Спутниковый терминал</small><br>Adaptis - модификация Starlink для путешествий</h3>
-                        <span><small>Скорость зависит от терминала</small></span>
+                    <h3><span class="label label-warning">$4500</span><small><br> Corporate</h3>
                     </div>
                 </div>
                 </a>
             </div>
-
-                <div class="col-lg-12"><p class="lead">На сайте представлены только самые популярные модели спутниковых терминалов Starlink. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p></div> 
-     </div> 
+            <div class="col-md-4 text-center">
+            <a href="starlink_acturated.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img\starlink\gen2\first.JPG" alt="Starlink Gen2">
+                    <div class="caption">
+                    <h3><span class="label label-warning">$500</span><small><br> Gen2</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="starlink_standart.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink Gen3">
+                    <div class="caption">
+                    <h3><span class="label label-warning">$600</span><small><br> Gen3</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+        </div> 
 
     </div>
     <!-- /.container -->
