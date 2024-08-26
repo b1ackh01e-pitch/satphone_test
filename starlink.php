@@ -64,27 +64,6 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
-            <a href="terminals/starlink_acturated.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen2\first.JPG" alt="Starlink Gen2">
-                    <div class="caption">
-                    <h3><span class="label label-warning">$500</span><small><br> Gen2</h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="row">
-            <div class="col-md-4 text-center">
-            <a href="terminals/starlink_standart.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink Gen3">
-                    <div class="caption">
-                    <h3><span class="label label-warning">$600</span><small><br> Gen3</h3>
-                    </div>
-                </div>
-                </a>
-            </div>
-            <div class="col-md-4 text-center">
             <a href="terminals/starlink_highperf.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img\starlink\highperf\first.JPG" alt="Starlink High Perfomance">
@@ -115,7 +94,27 @@
                 </div>
                 </a>
             </div>
-                
+            <div class="col-md-4 text-center">
+            <a href="terminals/starlink_acturated.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img\starlink\gen2\first.JPG" alt="Starlink Gen2">
+                    <div class="caption">
+                    <h3><span class="label label-warning">$500</span><small><br> Gen2</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="row">
+            <div class="col-md-4 text-center">
+            <a href="terminals/starlink_standart.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink Gen3">
+                    <div class="caption">
+                    <h3><span class="label label-warning">$600</span><small><br> Gen3</h3>
+                    </div>
+                </div>
+                </a>
+            </div>
             
             <!-- <div class="col-lg-12">
                 <p class="lead">На сайте представлены только самые популярные модели спутниковых терминалов Starlink. Если Вы ищете что-то конкретное или не уверены в выборе, <a href="contact.php">свяжитесь с нами</a>, наши условия и цены Вам понравятся! </p>
