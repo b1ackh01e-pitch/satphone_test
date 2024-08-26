@@ -7,10 +7,10 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Купить Starlink ЛУЧШАЯ ЦЕНА. Описание, характеристики. Аренда.">
-    <meta name="author" content="купить спутниковый телефон, Thuraya, Thuraya Skyphone, Турайя, Турая, спутниковый телефон украина, купить спутниковый телефон в одессе, спутниковый телефон киев купить">
+    <meta name="description" content="">
+    <meta name="keywords" content="thuraya ip, thuraya, спутниковый интернет, мобильный спутниковый интернет">
 
-    <title>Высокоскоростной (High Perfomance)</title>
+    <title>Adaptis – cпутниковый интернет Starlink для автомобиля</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -28,11 +28,10 @@
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
 
-    </head>
+</head>
 
 <body>
-<?php include ("include/header.htm"); ?>
-
+ <?php include ("include/header.htm"); ?>
     <!-- Page Content -->
     <div class="container">
 
@@ -40,40 +39,109 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				Высокоскоростной (High Perfomance)
+				Спутниковый модем Adaptis
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li><a href="starlink.php">Starlink</a>
-					</li>
-                    <li class="active">Высокоскоростной (High Perfomance)</li>
+                    <li><a href="internet.php">Спутниковый интернет</a>
+                    </li>
+                    <li class="active">Спутниковый модем Adaptis</li>
                 </ol>
             </div>
         </div>
         <!-- /.row -->
 
-          <!-- Portfolio Item Row --> 
-          <div class="row"> 
+        <!-- Portfolio Item Row -->
+        <div class="row">
+
             <div class="col-md-8">
-                <div id="carousel-example-generic" class="carousel slide" align="center" data-ride="carousel">
+                <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
                     <!-- Indicators -->
                     <ol class="carousel-indicators">
                         <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="1"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="2"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="3"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="4"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="5"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="6"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="7"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="8"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="9"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="10"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="11"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="12"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="13"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="14"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="15"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="16"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="17"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="18"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="19"></li>
                     </ol>
 
-                     <!-- Wrapper for slides -->
-                     <div class="carousel-inner">
+                    <!-- Wrapper for slides -->
+                    <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img\starlink\gen2\1.png" alt="Starlink HighPerf">
+                            <img class="img-responsive" src="img/Adaptis/20.jpg" alt="Adaptis">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen2\2.jpeg" alt="Starlink HighPerf">
+                            <img class="img-responsive" src="img/Adaptis/2.jpg" alt="Adaptis">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\gen2\3.jpeg" alt="Starlink HighPerf">
+                            <img class="img-responsive" src="img/Adaptis/3.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/4.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/5.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/6.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/7.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/8.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/9.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/10.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/11.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/12.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/13.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/14.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/15.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/16.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/17.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/18.jpg" alt="Adaptis">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/Adaptis/19.jpg" alt="Adaptis">
+                        </div>
+			<div class="item">
+                            <img class="img-responsive" src="img/Adaptis/1.jpg" alt="Adaptis">
                         </div>
                     </div>
                     

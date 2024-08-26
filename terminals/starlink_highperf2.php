@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,7 +10,7 @@
     <meta name="description" content="Купить Starlink ЛУЧШАЯ ЦЕНА. Описание, характеристики. Аренда.">
     <meta name="author" content="купить спутниковый телефон, Thuraya, Thuraya Skyphone, Турайя, Турая, спутниковый телефон украина, купить спутниковый телефон в одессе, спутниковый телефон киев купить">
 
-    <title>Плоский высокоскоростной (High Perfomance Flat)</title>
+    <title>Высокоскоростной (High Perfomance)</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -27,7 +28,7 @@
         <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
     <![endif]-->
 
-</head>
+    </head>
 
 <body>
 <?php include ("include/header.htm"); ?>
@@ -39,21 +40,21 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				Плоский высокоскоростной (High Perfomance Flat)
+				Высокоскоростной (High Perfomance)
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
                     <li><a href="starlink.php">Starlink</a>
 					</li>
-                    <li class="active">Плоский высокоскоростной (High Perfomance Flat)</li>
+                    <li class="active">Высокоскоростной (High Perfomance)</li>
                 </ol>
             </div>
         </div>
         <!-- /.row -->
 
-        <!-- Portfolio Item Row --> 
-        <div class="row"> 
+          <!-- Portfolio Item Row --> 
+          <div class="row"> 
             <div class="col-md-8">
                 <div id="carousel-example-generic" class="carousel slide" align="center" data-ride="carousel">
                     <!-- Indicators -->
@@ -61,22 +62,18 @@
                         <li data-target="#carousel-example-generic" data-slide-to="0" class="active"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="1"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="2"></li>
-                        <li data-target="#carousel-example-generic" data-slide-to="3"></li>
                     </ol>
 
-                    <!-- Wrapper for slides -->
-                    <div class="carousel-inner">
+                     <!-- Wrapper for slides -->
+                     <div class="carousel-inner">
                         <div class="item active">
-                            <img class="img-responsive" src="img\starlink\flat\1.png" alt="Starlink Flat">
+                            <img class="img-responsive" src="img\starlink\gen2\1.png" alt="Starlink HighPerf">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\flat\2.jpg" alt="Starlink Flat">
+                            <img class="img-responsive" src="img\starlink\gen2\2.jpeg" alt="Starlink HighPerf">
                         </div>
                         <div class="item">
-                            <img class="img-responsive" src="img\starlink\flat\3.jpg" alt="Starlink Flat">
-                        </div>
-                        <div class="item">
-                            <img class="img-responsive" src="img\starlink\flat\4.jpg" alt="Starlink Flat">
+                            <img class="img-responsive" src="img\starlink\gen2\3.jpeg" alt="Starlink HighPerf">
                         </div>
                     </div>
                     
@@ -97,7 +94,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>4500 $</del></h4><sup></sup>4000<sup>$</sup></span>
+                        <span class="price"><h4><del>800 $</del></h4><sup></sup>600<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -116,7 +113,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>4250 $</del></h4><sup></sup>3750<sup>$</sup></span>
+                        <span class="price"><h4><del>750 $</del></h4><sup></sup>580<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -137,7 +134,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>4000 $</del></h4><sup></sup>3500<sup>$</sup></span>
+                        <span class="price"><h4><del>700 $</del></h4><sup></sup>550<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -147,7 +144,7 @@
                         <li class="list-group-item">Тех. поддержка <strong>24/7</strong></li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
                         <li class="list-group-item">Возможность открытия кредитной линии</li>
-                        <li class="list-group-item">Персональный подход менеджера</li>
+                        <li class="list-group-item">"Дружба" с менеджером</li>
                         <li class="list-group-item">Гибкие подходы к решению проблем</li>
                         <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
                         </li>
@@ -155,21 +152,45 @@
                 </div>
             </div>
         
-        </div>
-      
-        <div class="col-md-4">
-        <h3>ПРИМЕНЕНИЕ</h3><p><br></p><p>Подходит для применения в системах перевозок и в сложных условиях. Имея широкое поле зрения и расширенные возможности GPS, он может подключаться к большинству спутников, обеспечивая стабильную связь в пути. Аппаратное оборудование предназначено для постоянной установки и более устойчиво к экстремальным условиям. В настоящее время это единственная специализированная антенна для использования терминала в пути в одобренных странах.</p><h3>ЧТО В КОРОБКЕ</h3><p><br></p><p>В комплекте Starlink есть все необходимое для подключения к сети за считанные минуты.</p><ul><li>Терминал Starlink</li><li>Клиновое крепление Wedge Mount</li><li>Источник питания</li><li>Крепление источника питания</li><li>Кабель Starlink, 25 м (82 фута)</li><li>Кабель Ethernet, 5 м (16,5 фута)</li><li>Кабель переменного тока (Источник питания), 1,8 м (6 футов)</li></ul>
-       </div>
-    </div>
-    <div class="col-md-12">
-            <h3>ТЕРМИНАЛ STARLINK</h3><p><br></p><ul><li><strong>Антенна:</strong> Электронная фазированная антенная решетка</li><li><strong>Ориентация:</strong> Фиксированное</li><li><strong>Экологический рейтинг:</strong> IP56</li><li><strong>Возможность таяния снега:</strong> До 75 мм/ч</li><li><strong>Рабочая температура:</strong> От -30°C до 50°C</li><li><strong>Поле зрения:</strong> 140°</li><li><strong>Среднее потребление энергии:</strong> 110–150 Вт</li><li><strong>Ветровая нагрузка:</strong> Возможность применения: 280 км/ч+ (174 мили/ч+)</li><li><strong>Крепление:</strong> Комплект для клинового крепления Wedge Mount (в комплекте)</li></ul><p><strong>Размеры:</strong></p><p><strong><br></strong></p><ul><li>575 мм (22,6 дюйма)</li><li>511 мм (20,1 дюйма)</li><li>41 мм (1,6 дюйма)</li></ul><h3>ИСТОЧНИК ПИТАНИЯ ТЕРМИНАЛА STARLINK</h3><p><br></p><ul><li><strong>Экологический рейтинг:</strong> IP56</li><li><strong>Рабочая температура:</strong> От -30°C до 50°C</li><li><strong>Заземление:</strong> Специальный терминал заземления</li><li><strong>Крепление:</strong> Настенное крепление в комплекте</li></ul><p><strong>Размеры:</strong></p><p><strong><br></strong></p><ul><li>133 мм (5,2 дюйма)</li><li>288 мм (11,3 дюйма)</li><li>46 мм (1,8 дюйма)</li></ul><h3>РЕСУРСЫ</h3><p><br></p><ul><li>Технические характеристики продукта</li><li>Руководства по настройке</li><li>Приложение Starlink (iOS)</li><li>Приложение Starlink (Android)</li><li>Поддержка</li><li>Трехмерные модели продукта</li></ul><h3>КРЕПЛЕНИЯ И АКСЕССУАРЫ</h3><p><br></p><p>Крепления, предназначенные для постоянной установки на мачте для избегания помех, можно будет приобрести в магазине Starlink, как только ваш Starlink будет готов к отправке. Также доступны кабели большей длины, mesh-узлы и адаптеры Ethernet.</p>
             </div>
-        
- 
-                <!--<div class="col-md-8" align="center" style="margin-top: 10px">
-            	<img class="img-responsive" src="img/starlink_autoversion/5.png" alt="starlink_autoversion">
-                </div>-->
- 
+            
+          
+
+            <div class="col-md-4">
+                <h3>Описание модели</h3>
+                <p>Легко установить</p>
+                <p>Без лишних проводов в салоне транспортного средства</p>
+                <p>Удобное надежное крепление</p>
+                <p>Можно использовать во время движения</p>
+                <p>Работает от сети транспортного средства аккумулятора</p>
+                <p>Для всех видов транспорта</p>
+            </div>
+            <div class="col-md-4">
+                <h3>Технические характеристики:</h3>
+                <ul>
+                	<li>Вес с аккумулятором составляет 1,3 кг.</li>
+                	<li>‍Длина: 580 мм</li>
+                  <li>Ширина: 370 мм</li>
+                  <li>Общая высота (основной блок + опоры): 67 мм</li>
+                  <li>Высота корпуса: 26 мм</li>
+                  <li>Клиренс 1 (от корпуса до крыши авто): 30 мм</li>
+                  <li>Клиренс 2 (от порта до крыши авто): 10 мм</li>
+                  <li>Тип опор: шарнирные опоры с неодимовыми магнитами</li>
+                  <li>Диаметр магнитов: 4x66 мм</li>
+                  <li>Тип пластика: ABS пластик 3 мм</li>
+                  <li>Порт данных: RJ45 type B</li>
+                  <li>Соединение частей: винтовое</li>
+                  <li>Экологический рейтинг: IP67</li>
+                  <li>Температура: от – 30° до 60°</li>
+                </ul>
+            </div>
+
+        </div>
+        <!-- /.row -->
+
+		<div>
+		<h5>Купить спутниковый модем Adaptis. Бесплатная доставка по всей Украине. <br> На всю нашу продукцию распространяется гарантия производителя сроком на 1 год.</h5>
+		</div>
 
     </div>
     <!-- /.container -->
@@ -184,11 +205,11 @@
     <!-- Bootstrap Core JavaScript -->
     <script src="js/bootstrap.min.js"></script>
     
-            <script>$(function() {
+               <script>$(function() {
             	$("input[name=tovar]").val(document.title);
             	$("input[name=tovar_url]").val(document.URL);
             });
-    </script>
+            </script>
 
     <script type="text/javascript">
 $(document).ready(function() {
