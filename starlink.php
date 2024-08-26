@@ -32,34 +32,33 @@
 <body>
    <?php include ("include/header.htm"); ?>
 
-    <!-- Page Content -->
-    <div class="container">
+   <!-- Page Content -->
+   <div class="container">
 
-        <!-- Page Heading/Breadcrumbs -->
-        <div class="row">
-            <div class="col-lg-12">
-                <h1 class="page-header">
-                    Модификации Starlink
-                </h1>
-                <ol class="breadcrumb">
-                    <li><a href="/">Главная</a>
-                    </li>
-                    <li class="active">Модификации Starlink</li>
-                </ol>
-            </div>
-        </div>
-        <!-- /.row -->
+<!-- Page Heading/Breadcrumbs -->
+<div class="row">
+    <div class="col-lg-12">
+        <h1 class="page-header">
+            Спутниковый интернет Starlink
+        </h1>
+        <ol class="breadcrumb">
+            <li><a href="/">Главная</a>
+            </li>
+            <li class="active">Спутниковый интернет Starlink</li>
+        </ol>
+    </div>
+</div>
+<!-- /.row -->
 
 
         <!-- Team Members -->
         <div class="row">
-            <div class="col-md-4 text-center">
-            <a href="Satbox.php">
+        <div class="col-md-4 text-center">
+            <a href="starlink_highperf.php">
                 <div class="thumbnail">
-                    <img class="img-responsive" src="img/Satbox_starlink/first.jpg" alt="Satbox">
+                    <img class="img-responsive" src="img\starlink\highperf\first.JPG" alt="Starlink High Perfomance">
                     <div class="caption">
-                        <h3><span class="label label-warning">$2900</span><small><br>Терминал для спутникового интернета</small><br>Satbox - модифицированный Starlink на АКБ</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    <h3><span class="label label-warning">$3800</span><small><br> High Perfomance</h3>
                     </div>
                 </div>
                 </a>
