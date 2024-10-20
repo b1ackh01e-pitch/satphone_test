@@ -1,0 +1,2 @@
+<?php
+echo "<html><body><h1>Test HTML</h1></body></html>";
