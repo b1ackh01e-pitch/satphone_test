@@ -94,7 +94,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1350<sup>$</sup></span>
+                        <span class="price"><sup></sup>2150<sup>$</sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group">
@@ -115,7 +115,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
+                        <span class="price"><sup></sup>2050<sup>$</sup></span>
                         <span class="period"><strong>Цена по запросу</strong></span>
                     </div>
                     <ul class="list-group">
@@ -136,7 +136,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup>$</sup>--<sup>--</sup></span>
+                        <span class="price"><sup></sup>1950<sup>$</sup></span>
                         <span class="period"><strong>Цена по запросу</strong></span>
                     </div>
                     <ul class="list-group">
