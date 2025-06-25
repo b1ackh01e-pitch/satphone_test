@@ -74,7 +74,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/Iridium Go/prev.jpg" alt="Иридиум">
                     <div class="caption">
-                        <h3><span class="label label-warning">$1850</span><small><br>Спутниковый терминал </small> <br> Iridium Go </h3>
+                        <h3><span class="label label-warning">$1290</span><small><br>Спутниковый терминал </small> <br> Iridium Go </h3>
                         <span><small>Email + погодные данные + голосовая связь</small></span>
                     </div>
                 </div>
