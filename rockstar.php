@@ -97,7 +97,7 @@
                         <h3 class="panel-title"><b>Цена</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>-<sup>$</sup></span>
+                        <span class="price"><sup></sup><sup>$</sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group text-left">
