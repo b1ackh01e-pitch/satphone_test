@@ -91,10 +91,10 @@
                 <div class="col-md-4">
                 <div class="panel panel-default text-center">
                     <div class="panel-heading">
-                        <h3 class="panel-title">1 шт</h3>
+                        <h3 class="panel-title">Цена</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>880<sup>$</sup></span>
+                        <span class="price"><sup></sup>-<sup>$</sup></span>
                         <span class="period"><strong>Нашли дешевле?</strong> <small>Покажите где и получите дешевле найденного!</small></span>
                     </div>
                     <ul class="list-group">
@@ -102,12 +102,12 @@
                    		<li class="list-group-item">Своевременная доставка</li>
                         <li class="list-group-item">Тех. поддержка</li>
                         <li class="list-group-item">Напоминание о необходимости пополнения счета</li>
-                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
+                        <li class="list-group-item"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Нет в наличии</button>
                         </li>
                     </ul>
                 </div>
             </div>
-            <div class="col-md-4">
+            <!--<div class="col-md-4">
                 <div class="panel panel-primary text-center">
                     <div class="panel-heading">
                         <h3 class="panel-title"><span class="label label-success">Полный комплект</span> <br> <br> <b>GSP-1700 + 500 min + GIK-1700</b></h3>
@@ -151,7 +151,7 @@
                         </li>
                     </ul>
                 </div>
-            </div>
+            </div> -->
         
             </div>
 
