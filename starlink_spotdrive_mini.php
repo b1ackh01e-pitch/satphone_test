@@ -39,14 +39,14 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				SpotDrive MINI - Автомобільна версія Starlink Mini (Starlink + корпус з магнітами)
+				SpotDrive MINI - Автомобильная версия Starlink Mini (Starlink + корпус с магнитами)
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
                     <li><a href="starlink_modified.php">Модификации Starlink</a>
 					</li>
-                    <li class="active">SpotDrive MINI - Автомобільна версія Starlink Mini (Starlink + корпус з магнітами)</li>
+                    <li class="active">SpotDrive MINI - Автомобильная версия Starlink Mini (Starlink + корпус с магнитами)</li>
                 </ol>
             </div>
         </div>
