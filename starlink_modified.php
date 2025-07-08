@@ -59,7 +59,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/starlink_autoversion/mini/1.png" alt="SpotDrive">
                     <div class="caption">
-                        <h3><span class="label label-warning">$525</span><small><br>Спутниковый модем</small><br>SpotDrive MINI - Автомобільна версія Starlink Mini</h3>
+                        <h3><span class="label label-warning">$525</span><small><br>Спутниковый модем</small><br>SpotDrive - Автомобільна версія Starlink Mini</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
