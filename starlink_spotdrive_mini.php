@@ -63,6 +63,11 @@
                         <li data-target="#carousel-example-generic" data-slide-to="2"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="3"></li>
                         <li data-target="#carousel-example-generic" data-slide-to="4"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="5"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="6"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="7"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="8"></li>
+                        <li data-target="#carousel-example-generic" data-slide-to="9"></li>
                     </ol>
 
                     <!-- Wrapper for slides -->
@@ -81,6 +86,21 @@
                         </div>
                         <div class="item">
                             <img class="img-responsive" src="img/starlink_autoversion/mini/5.png" alt="Автомобильная версия Starlink - SpotDrive MINI">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/starlink_autoversion/mini/6.png" alt="Автомобильная версия Starlink - SpotDrive MINI">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/starlink_autoversion/mini/7.png" alt="Автомобильная версия Starlink - SpotDrive MINI">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/starlink_autoversion/mini/8.png" alt="Автомобильная версия Starlink - SpotDrive MINI">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/starlink_autoversion/mini/9.png" alt="Автомобильная версия Starlink - SpotDrive MINI">
+                        </div>
+                        <div class="item">
+                            <img class="img-responsive" src="img/starlink_autoversion/mini/10.png" alt="Автомобильная версия Starlink - SpotDrive MINI">
                         </div>
                     </div>
                     
