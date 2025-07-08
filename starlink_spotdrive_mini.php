@@ -39,7 +39,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <h3 class="page-header">
-				SpotDrive MINI - Автомобільна версія Starlink Mini (Starlink + корпус з магнітами)tDrive - Автомобильная версия Starlink
+				SpotDrive MINI - Автомобільна версія Starlink Mini (Starlink + корпус з магнітами)
                 </h3>
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
