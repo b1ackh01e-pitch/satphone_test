@@ -53,17 +53,7 @@
 
         <!-- Team Members -->
         <div class="row">
-            <div class="col-md-4 text-center">
-            <a href="Satbox.php">
-                <div class="thumbnail">
-                    <img class="img-responsive" src="img/Satbox_starlink/first.jpg" alt="Satbox">
-                    <div class="caption">
-                        <h3><span class="label label-warning">$2900</span><small><br>Терминал для спутникового интернета</small><br>Satbox - модифицированный Starlink на АКБ</h3>
-                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
-                    </div>
-                </div>
-                </a>
-            </div>
+            
             <div class="col-md-4 text-center">
             <a href="starlink_spotdrive_mini.php">
                 <div class="thumbnail">
@@ -81,6 +71,17 @@
                     <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="SpotDrive">
                     <div class="caption">
                         <h3><span class="label label-warning">$800</span><small><br>Спутниковый модем</small><br>SpotDrive: Автомобильная версия Starlink</h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
+            <a href="Satbox.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/Satbox_starlink/first.jpg" alt="Satbox">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$2900</span><small><br>Терминал для спутникового интернета</small><br>Satbox - модифицированный Starlink на АКБ</h3>
                         <span><small>Скорость зависит от терминала + голосовая связь</small></span>
                     </div>
                 </div>
