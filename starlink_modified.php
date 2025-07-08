@@ -66,6 +66,17 @@
                 </a>
             </div>
             <div class="col-md-4 text-center">
+            <a href="starlink_spotdrive_gen3.php">
+                <div class="thumbnail">
+                    <img class="img-responsive" src="img/starlink_autoversion/gen3/1.png" alt="SpotDrive">
+                    <div class="caption">
+                        <h3><span class="label label-warning">$630</span><small><br>Спутниковый модем</small><br>SpotDrive 3 автомобильная версия Starlink gen3 rev4</h3>
+                        <span><small>Скорость зависит от терминала + голосовая связь</small></span>
+                    </div>
+                </div>
+                </a>
+            </div>
+            <div class="col-md-4 text-center">
             <a href="starlink_auto_ver.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img/starlink_autoversion/6.png" alt="SpotDrive">
