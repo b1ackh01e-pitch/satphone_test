@@ -69,7 +69,7 @@ a{
         </div>
             <div class="col-md-8">
                 <!-- Embedded Google Map -->
-                <iframe class="contact-map" src="https://www.google.com/maps/d/embed?mid=zL5uP6C9sx6o.kTQfUMvL4psA" width="740" height="480"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2147.4829439728996!2d30.5073839!3d50.4365687!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf0c672dca4d%3A0xa70b4f92576f6046!2z0KHRg9C_0YPRgtC90LjQutC-0LLRliDRgtC10LvQtdGE0L7QvdC4INCh0LDRgtGE0L7QvQ!5e1!3m2!1suk!2sua!4v1757688545549!5m2!1suk!2sua" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             <!-- Contact Details Column -->
             <div class="col-md-4">
