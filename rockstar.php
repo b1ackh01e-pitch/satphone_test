@@ -97,7 +97,7 @@
                         <h3 class="panel-title"><b>Цена</b></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>775<sup>$</sup></span>
+                        <span class="price"><sup></sup><sup>$</sup></span>
                         <span class="period"><strong></strong></span>
                     </div>
                     <ul class="list-group text-left">
@@ -105,7 +105,7 @@
                    		<li class="list-group-item">Зарядное устройство USB с международным комплектом вилок</li>
                         <li class="list-group-item">USB кабель 30 см</li>
                         <li class="list-group-item">Инструкция</li>
-                        <li class="list-group-item text-center"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Заказать</button>
+                        <li class="list-group-item text-center"><button class="btn btn-primary" data-toggle="modal" data-target="#modal">Нет в наличии</button>
                         </li>
                     </ul>
                 </div>

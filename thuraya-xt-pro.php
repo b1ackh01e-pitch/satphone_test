@@ -94,7 +94,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>2000 $</del></h4><sup></sup>1820<sup>$</sup></span>
+                        <span class="price"><h4><del>1650 $</del></h4><sup></sup>1500<sup>$</sup></span>
                         <span class="period"><strong>Анонимное подключение в ОАЭ</strong></span>
                     </div>
                     <ul class="list-group">
@@ -113,7 +113,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1900 $</del></h4><sup></sup>1730<sup>$</sup></span>
+                        <span class="price"><h4><del>1590 $</del></h4><sup></sup>1480<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -134,7 +134,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1800$</del></h4><sup></sup>1650<sup>$</sup></span>
+                        <span class="price"><h4><del>1540$</del></h4><sup></sup>1450<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">

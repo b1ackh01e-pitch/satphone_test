@@ -50,6 +50,7 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
+					
                     <li class="active">Iridium</li>
                     <li style="float:right"><a href="balans.php">Пополнить счет Iridium</a></li>
                     <li style="float:right"><a href="iridium-product.php">Оборудование Iridium</a></li>
@@ -138,7 +139,7 @@
 						</tr>
 						<tr>
 						<td> 600 </td>
-						<td> 850 $ </td>
+						<td> 930 $ </td>
 						<td> 360 (1 год) </td>
 						</tr>
 						<tr>
@@ -153,6 +154,8 @@
 						</tr>
 						</table>
 						<br>
+						<p>Стоимость без НДС.</p>
+						
 						<p>Минуты указаны для звонков с телефона Iridium на любые стационарные и мобильные телефоны по всему миру. При звонках внутри сети Iridium, тарификация в 2 раза дешевле — в два раза больше минут.</p>
 						<p><u><span style="font-size: 14pt;"><b>*</b></span>Ваучеры без возможности продления (остаток сгорает, даже если пополнить новым ваучером до окончании предыдущего).</u></p>
 						<table class="bordered" align='center' width='80%'>

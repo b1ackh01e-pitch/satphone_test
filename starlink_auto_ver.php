@@ -9,7 +9,7 @@
     <meta name="description" content="Купить Автомобильная версия Starlink ЛУЧШАЯ ЦЕНА. Описание, характеристики. Аренда.">
     <meta name="author" content="купить спутниковый телефон, Thuraya, Thuraya Skyphone, Турайя, Турая, спутниковый телефон украина, купить спутниковый телефон в одессе, спутниковый телефон киев купить">
 
-    <title>Спутниковый телефон Thuraya SKYPHONE</title>
+    <title>Spotdrive Starlink</title>
 
     <!-- Bootstrap Core CSS -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
@@ -44,7 +44,7 @@
                 <ol class="breadcrumb">
                     <li><a href="/">Главная</a>
                     </li>
-                    <li><a href="phone.php">Спутниковые телефоны</a>
+                    <li><a href="starlink_modified.php">Модификации Starlink</a>
 					</li>
                     <li class="active">SpotDrive - Автомобильная версия Starlink</li>
                 </ol>

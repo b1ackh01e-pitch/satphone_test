@@ -46,7 +46,7 @@
                     </li>
                     <li><a href="starlink.php">Starlink</a>
 					</li>
-                    <li class="active">Мini (предзаказ)</li>
+                    <li class="active">Мini</li>
                 </ol>
             </div>
         </div>
@@ -97,7 +97,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1300 $</del></h4><sup></sup>1200<sup>$</sup></span>
+                        <span class="price"><h4><del>420 $</del></h4><sup></sup>400<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -116,7 +116,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1200 $</del></h4><sup></sup>1100<sup>$</sup></span>
+                        <span class="price"><h4><del>400 $</del></h4><sup></sup>380<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -137,7 +137,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1100 $</del></h4><sup></sup>1000<sup>$</sup></span>
+                        <span class="price"><h4><del>380 $</del></h4><sup></sup>360<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
