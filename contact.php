@@ -69,7 +69,7 @@ a{
         </div>
             <div class="col-md-8">
                 <!-- Embedded Google Map -->
-                <iframe class="contact-map" src="https://www.google.com/maps/d/embed?mid=zL5uP6C9sx6o.kTQfUMvL4psA" width="740" height="480"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1496.5632802117382!2d30.509987467992016!3d50.43631597673109!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4cf0c672dca4d%3A0xa70b4f92576f6046!2sSuputnykovi%20Telefony%20Satfon!5e0!3m2!1sen!2sua!4v1758059699810!5m2!1sen!2sua" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             <!-- Contact Details Column -->
             <div class="col-md-4">
@@ -85,9 +85,10 @@ a{
                 <p>
                     <b>Киев</b>: ул. Владимирская 83
                 </p>
+        <!-- Contact Form  
                 <p>
-                    <b>Одесса</b>: ул. Канатная 57-А
-                </p>
+                          <b>Одесса</b>: ул. Канатная 57-А
+                </p> -->
                 <p><i class="fa fa-envelope-o"></i> 
                     <abbr title="Email"></abbr>: <a href="mailto:info@satphone.com.ua">info@satphone.com.ua</a>
                 </p>
