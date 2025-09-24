@@ -83,7 +83,7 @@
                 </div>
                 </a>
             </div>
-            <div class="col-md-4 text-center">
+            <!-- <div class="col-md-4 text-center">
             <a href="starlink_corporate.php">
                 <div class="thumbnail">
                     <img class="img-responsive" src="img\starlink\corporate\first.jpg" alt="Starlink Corporate">
@@ -92,7 +92,7 @@
                     </div>
                 </div>
                 </a>
-            </div>
+            </div>-->
             <div class="col-md-4 text-center">
             <a href="starlink_acturated.php">
                 <div class="thumbnail">
