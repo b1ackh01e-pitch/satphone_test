@@ -58,7 +58,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img\starlink\mini\first.jpg" alt="Starlink Mini">
                     <div class="caption">
-                        <h3><span class="label label-warning">$1000</span><small><br> Mini (предзаказ)</h3>
+                        <h3><span class="label label-warning">$380</span><small><br> Mini (предзаказ)</h3>
                     </div>
                 </div>
                 </a>
@@ -98,7 +98,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img\starlink\gen2\first.JPG" alt="Starlink Gen2">
                     <div class="caption">
-                    <h3><span class="label label-warning">$500</span><small><br> Gen2</h3>
+                    <h3><span class="label label-warning">$690</span><small><br> Gen2</h3>
                     </div>
                 </div>
                 </a>
@@ -108,7 +108,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img\starlink\gen3\first.jpg" alt="Starlink Gen3">
                     <div class="caption">
-                    <h3><span class="label label-warning">$600</span><small><br> Gen3</h3>
+                    <h3><span class="label label-warning">$450</span><small><br> Gen3</h3>
                     </div>
                 </div>
                 </a>
