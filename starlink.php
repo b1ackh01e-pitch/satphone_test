@@ -58,7 +58,7 @@
                 <div class="thumbnail">
                     <img class="img-responsive" src="img\starlink\mini\first.jpg" alt="Starlink Mini">
                     <div class="caption">
-                        <h3><span class="label label-warning">$380</span><small><br> Mini (предзаказ)</h3>
+                        <h3><span class="label label-warning">$380</span><small><br> Mini</h3>
                     </div>
                 </div>
                 </a>
