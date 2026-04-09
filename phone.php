@@ -80,7 +80,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/IsatPhone2/prev.jpg" alt="спутниковый телефон inmarsat isatphone">
                         <div class="caption">
-                            <h3><span class="label label-warning">$1540</span><br><small>Спутниковый телефон</small> <br>Inmarsat IsatPhone 2</h3>
+                            <h3><span class="label label-warning">$1450</span><br><small>Спутниковый телефон</small> <br>Inmarsat IsatPhone 2</h3>
                         
                         </div>
                     </div>
