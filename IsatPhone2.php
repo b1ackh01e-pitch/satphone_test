@@ -93,7 +93,7 @@
                         <h3 class="panel-title">1 шт</h3>
                     </div>
                     <div class="panel-body" itemprop="offers">
-                        <span class="price"><h4><del>1570 $</del></h4><sup></sup>1470<sup>$</sup></span>
+                        <span class="price"><h4><del>1570 $</del></h4><sup></sup>1450<sup>$</sup></span>
                         <br>
                         <span class="period"><strong>Анонимное подключение в Англии</strong></span>
                     </div>
@@ -113,7 +113,7 @@
                         <h3 class="panel-title"> 2-4 шт <br /> <span class="label label-success">Скидки</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1550 $</del></h4><sup></sup>1450<sup>$</sup></span>
+                        <span class="price"><h4><del>1550 $</del></h4><sup></sup>1440<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
@@ -134,7 +134,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><h4><del>1520 $</del></h4><sup></sup>1420<sup>$</sup></span>
+                        <span class="price"><h4><del>1520 $</del></h4><sup></sup>1430<sup>$</sup></span>
                         <span class="period"><strong>Полный комплект</strong></span>
                     </div>
                     <ul class="list-group">
