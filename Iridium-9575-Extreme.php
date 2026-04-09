@@ -101,7 +101,7 @@
                         <h3 class="panel-title">1 шт <span class="label label-success">Стандарт</span></h3>
                     </div>
                     <div class="panel-body" itemprop="offers">
-                        <span class="price" itemprop="price" content="1790.00"><sup></sup>1790<sup itemprop="priceCurrency" content="USD">$</sup></span>
+                        <span class="price" itemprop="price" content="1690.00"><sup></sup>1690<sup itemprop="priceCurrency" content="USD">$</sup></span>
                         <span class="period"><strong>Анонимное подключение в США</strong></span>
                     </div>
                     <ul class="list-group">
@@ -141,7 +141,7 @@
                         <h3 class="panel-title">5 шт и более <span class="label label-success">Любимый клиент</span></h3>
                     </div>
                     <div class="panel-body">
-                        <span class="price"><sup></sup>1700<sup>$</sup></span>
+                        <span class="price"><sup></sup>1650<sup>$</sup></span>
                         <span class="period">Анонимное подключение в США</span>
                     </div>
                     <ul class="list-group">
