@@ -92,7 +92,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/Iridium 9555/prev-1.png" alt="спутниковый телефон iridium 9555">
                         <div class="caption">
-                            <h3><span class="label label-warning">$1510</span><br><small>Спутниковый телефон</small> <br> Iridium 9555 </h3>
+                            <h3><span class="label label-warning">$1440</span><br><small>Спутниковый телефон</small> <br> Iridium 9555 </h3>
                         </div>
                     </div>
                     </a>
@@ -103,7 +103,7 @@
                     <div class="thumbnail">
                         <img class="img-responsive" src="img/9575 Extreme/prev.jpg" alt="спутниковый телефон iridium 9575">
                         <div class="caption">
-                            <h3><span class="label label-warning">$1700</span><br><small>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
+                            <h3><span class="label label-warning">$1690</span><br><small>Спутниковый телефон</small> <br> Iridium 9575 Extreme </h3>
                         </div>
                     </div>
                     </a>
