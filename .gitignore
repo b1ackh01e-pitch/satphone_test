@@ -1,0 +1,9 @@
+.env
+config.local.php
+*.local.php
+mailer/credentials.php
+upload/*
+files/*.zip
+files/*.pdf
+*.log
+.DS_Store
